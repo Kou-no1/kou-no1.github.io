@@ -202,4 +202,11 @@
     <priority>0.7</priority>
   </url>
 
+  <!-- 家庭向け：なわとびカード紹介 -->
+  <url>
+    <loc>https://manabitane.jp/guide/nawatobi-card/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
 </urlset>
