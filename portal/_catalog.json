@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-03",
+  "timeZone": "Asia/Tokyo",
+  "items": [
+    {
+      "id": "nawatobi-card",
+      "name": "デジたるなわとびカード",
+      "description": "とんだ回数と練習日を記録。カレンダーとグラフで親子で振り返れます。",
+      "subjects": [
+        "体育"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小1〜6",
+      "audiences": [
+        "家庭"
+      ],
+      "appUrl": "https://manabitane.jp/nawatobi-card/",
+      "guideUrl": "https://manabitane.jp/guide/nawatobi-card/",
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/guide/nawatobi-card/assets/app-icon.png",
+          "alt": "デジたるなわとびカードのアイコン",
+          "sourceUrl": "https://manabitane.jp/guide/nawatobi-card/assets/app-icon.png"
+        },
+        {
+          "kind": "screenshot",
+          "path": "/guide/nawatobi-card/assets/home-a.webp",
+          "alt": "おすすめのとび方と段位が並ぶホーム画面。記録は架空の例です。",
+          "sourceUrl": "https://manabitane.jp/guide/nawatobi-card/assets/home-a.webp"
+        }
+      ],
+      "aliases": [
+        "なわとび",
+        "縄跳び",
+        "跳び縄",
+        "なわとびカード",
+        "デジタルなわとびカード",
+        "二重跳び",
+        "運動",
+        "なわとび練習"
+      ],
+      "publishedOn": "2026-12-02",
+      "updatedOn": "2026-12-02",
+      "changeSummary": "跳び方のお手本へのリンクを追加。",
+      "seasonalFeature": {
+        "name": "冬",
+        "months": [
+          12,
+          1,
+          2
+        ],
+        "priority": 1,
+        "art": {
+          "path": "/portal/assets/winter.jpg",
+          "alt": "赤いセーターの子どもが、冬の木々の間でなわとびをしているイラスト"
+        },
+        "description": "とべた回数も、練習した日も。親子で残す、冬のなわとび記録。"
+      },
+      "recommended": true,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "家庭向けの用途、実画面、外部お手本へのリンクについて",
+          "url": "https://github.com/Kou-no1/kou-no1.github.io/blob/55dd05fb13491b24a8cc5a4655ae552957d49b52/guide/nawatobi-card/index.html"
+        },
+        {
+          "label": "体育・小学1〜6年生、冬のおすすめの表記",
+          "url": "https://github.com/Kou-no1/kou-no1.github.io/blob/55dd05fb13491b24a8cc5a4655ae552957d49b52/guide/index.html"
+        },
+        {
+          "label": "現行URLでの最初の配信成功",
+          "url": "https://api.github.com/repos/Kou-no1/nawatobi-card/deployments/8212336746/statuses"
+        },
+        {
+          "label": "現行版の配信成功",
+          "url": "https://api.github.com/repos/Kou-no1/nawatobi-card/deployments/8214413943/statuses"
+        },
+        {
+          "label": "v1.1.0の変更内容",
+          "url": "https://github.com/Kou-no1/nawatobi-card/commit/d3ef88c09e81b4298ec57b9a3ebea1f0cb454020"
+        }
+      ],
+      "quickLabel": "なわとび",
+      "quickOrder": 1,
+      "legacyGuideUrl": null
+    },
+    {
+      "id": "keisan-no-hoshi",
+      "name": "けいさんのほし",
+      "description": "たし算から九九、小数・分数まで。練習したい計算の星を選んで挑戦できます。",
+      "subjects": [
+        "算数"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小1〜3中心・小5・6発展",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.github.io/keisan-no-hoshi/",
+      "guideUrl": "https://manabitane.jp/guide/keisan-no-hoshi/",
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/guide/keisan-no-hoshi/assets/app-icon-192.webp",
+          "alt": "けいさんのほしのアイコン",
+          "sourceUrl": "https://manabitane.jp/guide/keisan-no-hoshi/assets/app-icon-192.webp"
+        },
+        {
+          "kind": "screenshot",
+          "path": "/guide/keisan-no-hoshi/assets/app-play.webp",
+          "alt": "計算でモンスターに挑む「あそぶ」モードの画面",
+          "sourceUrl": "https://manabitane.jp/guide/keisan-no-hoshi/assets/app-play.webp"
+        }
+      ],
+      "aliases": [
+        "計算の星",
+        "計算のほし",
+        "九九",
+        "掛け算",
+        "分数",
+        "けいさん",
+        "たし算",
+        "ひき算",
+        "かけ算",
+        "わり算",
+        "小数",
+        "くく",
+        "たしざん",
+        "ひきざん",
+        "かけざん",
+        "わりざん"
+      ],
+      "publishedOn": "2026-10-05",
+      "updatedOn": null,
+      "changeSummary": "現行URLで配信開始。",
+      "seasonalFeature": null,
+      "recommended": true,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公開先、家庭利用、端末内記録、旧版との使い分け",
+          "url": "https://github.com/Kou-no1/kou-no1.github.io/blob/55dd05fb13491b24a8cc5a4655ae552957d49b52/guide/keisan-no-hoshi/index.html"
+        },
+        {
+          "label": "主な対象と高学年向け機能（仕様内の対象年齢を参照）",
+          "url": "https://github.com/manabitane/keisan-no-hoshi/blob/31249ccd95692ff0c1fe9b00ca6470ca2b9388d0/docs/SPEC.md"
+        },
+        {
+          "label": "授業での計算練習用の教材名・利用場面。既存リンクは旧版",
+          "url": "https://manabitane.jp/apli_portal/"
+        },
+        {
+          "label": "現行URLでの最初の配信成功",
+          "url": "https://api.github.com/repos/manabitane/keisan-no-hoshi/deployments/6856460186/statuses"
+        }
+      ],
+      "quickLabel": "けいさん",
+      "quickOrder": 2,
+      "legacyGuideUrl": "https://manabitane.jp/guide/keisan-no-hoshi/#existing-record"
+    },
+    {
+      "id": "todofuken",
+      "name": "パズルでおぼえる「都道府県」",
+      "description": "県の形を置きながら名前と位置を練習。紹介ページでは歌と組み合わせた覚え方も読めます。",
+      "subjects": [
+        "社会"
+      ],
+      "grades": [
+        4
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小4",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/todofuken/",
+      "guideUrl": "https://manabitane.jp/guide/todofuken.html",
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/guide/assets/puzzle.png",
+          "alt": "都道府県パズルのアイコン",
+          "sourceUrl": "https://manabitane.jp/guide/assets/puzzle.png"
+        }
+      ],
+      "aliases": [
+        "都道府県の歌・パズル",
+        "都道府県パズル",
+        "社会",
+        "地図",
+        "県庁所在地",
+        "47都道府県の歌",
+        "とどうふけん",
+        "県名",
+        "とどうふけんのうた",
+        "とどうふけんパズル"
+      ],
+      "publishedOn": null,
+      "updatedOn": "2026-10-07",
+      "changeSummary": "アプリの制作クレジットを更新。",
+      "seasonalFeature": null,
+      "recommended": true,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "小4社会の対象、家庭・授業での利用例、ガイドから歌の動画への導線",
+          "url": "https://github.com/Kou-no1/kou-no1.github.io/blob/55dd05fb13491b24a8cc5a4655ae552957d49b52/guide/todofuken.html"
+        },
+        {
+          "label": "本体入口と記録の扱い",
+          "url": "https://github.com/Kou-no1/todofuken/blob/72e0ad28289b80fd9d9d253c422e8c514963bf66/README.md"
+        },
+        {
+          "label": "地図データ・フォントのライセンス",
+          "url": "https://github.com/Kou-no1/todofuken/blob/72e0ad28289b80fd9d9d253c422e8c514963bf66/THIRD_PARTY_NOTICES.md"
+        },
+        {
+          "label": "紹介素材の地図利用表示",
+          "url": "https://github.com/Kou-no1/kou-no1.github.io/blob/55dd05fb13491b24a8cc5a4655ae552957d49b52/guide/assets/map-notice.txt"
+        },
+        {
+          "label": "更新版の配信成功",
+          "url": "https://api.github.com/repos/Kou-no1/todofuken/deployments/6905686666/statuses"
+        },
+        {
+          "label": "制作クレジット表記の更新",
+          "url": "https://github.com/Kou-no1/todofuken/commit/72e0ad28289b80fd9d9d253c422e8c514963bf66"
+        }
+      ],
+      "quickLabel": "都道府県",
+      "quickOrder": 3,
+      "legacyGuideUrl": null
+    },
+    {
+      "id": "sekaiisan",
+      "name": "世界遺産ちきゅうぎ（試作）",
+      "description": "地球儀を回して世界遺産を探す試作教材。位置や特徴を調べたり、日本からの距離を比べたりできます。",
+      "subjects": [
+        "社会",
+        "理科"
+      ],
+      "grades": [
+        5,
+        6
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小5・6社会／小6理科",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/sekaiisan/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/sekaiisan-icon.png",
+          "alt": "地球儀に赤いピンが立つアプリアイコン",
+          "sourceUrl": "https://manabitane.jp/sekaiisan/apple-touch-icon.png"
+        }
+      ],
+      "aliases": [
+        "世界遺産",
+        "地球儀",
+        "せかいいさん",
+        "ちきゅうぎ",
+        "せかいいさんちきゅうぎ"
+      ],
+      "publishedOn": "2026-12-03",
+      "updatedOn": "2026-12-03",
+      "changeSummary": "世界の遺産を調べられるようになりました。",
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "試作の明記、学年と単元、公開先、入力の扱い、素材別の出典",
+          "url": "https://github.com/Kou-no1/sekaiisan/blob/d30e22194e9f2993860327969a408b5e7d491be4/README.md"
+        },
+        {
+          "label": "児童ポータルの社会に掲載",
+          "url": "https://manabitane.jp/manabinotobira/"
+        },
+        {
+          "label": "現行URLでの最初の配信成功",
+          "url": "https://api.github.com/repos/Kou-no1/sekaiisan/deployments/8242543147/statuses"
+        },
+        {
+          "label": "更新版の配信成功",
+          "url": "https://api.github.com/repos/Kou-no1/sekaiisan/deployments/8243471375/statuses"
+        },
+        {
+          "label": "世界の遺産追加",
+          "url": "https://github.com/Kou-no1/sekaiisan/commit/d30e22194e9f2993860327969a408b5e7d491be4"
+        }
+      ],
+      "subjectGrades": {
+        "社会": [
+          5,
+          6
+        ],
+        "理科": [
+          6
+        ]
+      },
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null
+    }
+  ]
+}
