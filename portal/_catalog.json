@@ -93,7 +93,12 @@
       ],
       "quickLabel": "なわとび",
       "quickOrder": 1,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/nawatobi-card.mp4",
+        "poster": "/portal/assets/demos/nawatobi-card.webp",
+        "label": "なわとび20回を記録し、練習日と記録を確認する"
+      }
     },
     {
       "id": "keisan-no-hoshi",
@@ -176,7 +181,12 @@
       ],
       "quickLabel": "けいさん",
       "quickOrder": 2,
-      "legacyGuideUrl": "https://manabitane.jp/guide/keisan-no-hoshi/#existing-record"
+      "legacyGuideUrl": "https://manabitane.jp/guide/keisan-no-hoshi/#existing-record",
+      "demo": {
+        "src": "/portal/assets/demos/keisan-no-hoshi.mp4",
+        "poster": "/portal/assets/demos/keisan-no-hoshi.webp",
+        "label": "たしざんの星で問題を解き、正解を確かめる"
+      }
     },
     {
       "id": "todofuken",
@@ -251,7 +261,12 @@
       ],
       "quickLabel": "都道府県",
       "quickOrder": 3,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/todofuken.mp4",
+        "poster": "/portal/assets/demos/todofuken.webp",
+        "label": "地方別パズルで栃木県のピースを関東地図にはめる"
+      }
     },
     {
       "id": "sekaiisan",
@@ -328,7 +343,12 @@
       },
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/sekaiisan.mp4",
+        "poster": "/portal/assets/demos/sekaiisan.webp",
+        "label": "自然遺産の知床を選んで、特徴と札幌からの距離を調べる"
+      }
     },
     {
       "id": "kotoba-no-tane",
@@ -394,7 +414,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/kotoba-no-tane.mp4",
+        "poster": "/portal/assets/demos/kotoba-no-tane.webp",
+        "label": "「星」を選び、なぞり書きの練習用紙を作る操作例"
+      }
     },
     {
       "id": "kanken",
@@ -467,7 +492,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/kanken.mp4",
+        "poster": "/portal/assets/demos/kanken.webp",
+        "label": "漢検10級の漢字を手書きし、お手本と重ねて確かめる操作例"
+      }
     },
     {
       "id": "yoyaku-navi",
@@ -527,7 +557,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/yoyaku-navi.mp4",
+        "poster": "/portal/assets/demos/yoyaku-navi.webp",
+        "label": "「ツバメのすのひみつ」の中心文を選び、先生のおすすめと比べる操作例"
+      }
     },
     {
       "id": "katachi-no-hoshi",
@@ -613,7 +648,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/katachi-no-hoshi.mp4",
+        "poster": "/portal/assets/demos/katachi-no-hoshi.webp",
+        "label": "三角形を右に一回まわし、点線のお手本と重ねる操作例"
+      }
     },
     {
       "id": "graph-no-tane",
@@ -688,7 +728,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/graph-no-tane.mp4",
+        "poster": "/portal/assets/demos/graph-no-tane.webp",
+        "label": "色紙の枚数を表に入力して、三色を棒グラフで比べる操作例"
+      }
     },
     {
       "id": "rekishi-quiz",
@@ -767,7 +812,12 @@
       },
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/rekishi-quiz.mp4",
+        "poster": "/portal/assets/demos/rekishi-quiz.webp",
+        "label": "織田信長の説明を読み、人物クイズで答えと解説を確かめる"
+      }
     },
     {
       "id": "chizukigo",
@@ -835,7 +885,12 @@
       },
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/chizukigo.mp4",
+        "poster": "/portal/assets/demos/chizukigo.webp",
+        "label": "郵便局の地図記号を見て名前を答え、意味を確かめる"
+      }
     },
     {
       "id": "shakai-journey",
@@ -911,7 +966,12 @@
       },
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/shakai-journey.mp4",
+        "poster": "/portal/assets/demos/shakai-journey.webp",
+        "label": "にっぽんスタート駅で国土の問いに答え、解説を読む"
+      }
     },
     {
       "id": "science-rpg",
@@ -983,7 +1043,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/science-rpg.mp4",
+        "poster": "/portal/assets/demos/science-rpg.webp",
+        "label": "春の生き物の洞窟で観察の問いに答え、解説を読む"
+      }
     },
     {
       "id": "tsukinokatachi",
@@ -1057,7 +1122,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/tsukinokatachi.mp4",
+        "poster": "/portal/assets/demos/tsukinokatachi.webp",
+        "label": "月の位置を変えて上弦の半月・満月・下弦の半月の光り方を比べる"
+      }
     },
     {
       "id": "detective-science",
@@ -1131,7 +1201,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/detective-science.mp4",
+        "poster": "/portal/assets/demos/detective-science.webp",
+        "label": "空の様子の証拠から雲と天気の関係を推理して事件を解決する"
+      }
     },
     {
       "id": "enotane",
@@ -1198,7 +1273,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/enotane.mp4",
+        "poster": "/portal/assets/demos/enotane.webp",
+        "label": "えのたねで水の量を変え、青い絵の具の濃さや線を比べる"
+      }
     },
     {
       "id": "recorder-quest",
@@ -1273,7 +1353,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/recorder-quest.mp4",
+        "poster": "/portal/assets/demos/recorder-quest.webp",
+        "label": "リコーダークエストでシ・ラ・ソを選び、押さえる穴を比べる"
+      }
     },
     {
       "id": "nawatobi-counter",
@@ -1337,7 +1422,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/nawatobi-counter.mp4",
+        "poster": "/portal/assets/demos/nawatobi-counter.webp",
+        "label": "なわとびカウンターで10回ずつと端数を足し、23回の記録を残す"
+      }
     },
     {
       "id": "ninda-do",
@@ -1413,7 +1503,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/ninda-do.mp4",
+        "poster": "/portal/assets/demos/ninda-do.webp",
+        "label": "忍打道で入門の修行を選び、案内されたキーを実際に打つ"
+      }
     },
     {
       "id": "ufo-timer",
@@ -1470,7 +1565,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/ufo-timer.mp4",
+        "poster": "/portal/assets/demos/ufo-timer.webp",
+        "label": "3秒のタイマーを動かし、終了の宇宙船アニメーションを見る"
+      }
     },
     {
       "id": "quiet-digits",
@@ -1529,7 +1629,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/quiet-digits.mp4",
+        "poster": "/portal/assets/demos/quiet-digits.webp",
+        "label": "ストップウォッチで時間を測り、表示を押して一時停止・再開する"
+      }
     },
     {
       "id": "teacherchi",
@@ -1577,7 +1682,12 @@
           "label": "公式公開版の機能・保存処理・マーク描画",
           "url": "https://github.com/Kou-no1/teacherchi/blob/4a32fb69da2787bc119f0ada0c7da7d0af5ec562/index.html"
         }
-      ]
+      ],
+      "demo": {
+        "src": "/portal/assets/demos/teacherchi.mp4",
+        "poster": "/portal/assets/demos/teacherchi.webp",
+        "label": "今日のミッションに印を付け、振り返りを記録して経験値を受け取る"
+      }
     },
     {
       "id": "bingo",
@@ -1635,7 +1745,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/bingo.mp4",
+        "poster": "/portal/assets/demos/bingo.webp",
+        "label": "ビンゴの番号を抽選し、出た番号を履歴で確かめる"
+      }
     },
     {
       "id": "flashcard-maker",
@@ -1706,7 +1821,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/flashcard-maker.mp4",
+        "poster": "/portal/assets/demos/flashcard-maker.webp",
+        "label": "フラッシュ型教材メーカーで九九を映し、答えを出して次の問題へ送る"
+      }
     },
     {
       "id": "masume",
@@ -1765,7 +1885,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/masume.mp4",
+        "poster": "/portal/assets/demos/masume.webp",
+        "label": "原稿用紙を選び、縦書きにしてタイトル入りの用紙を確認する"
+      }
     },
     {
       "id": "rubi-furi",
@@ -1825,7 +1950,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/rubi-furi.mp4",
+        "poster": "/portal/assets/demos/rubi-furi.webp",
+        "label": "入力した例文の漢字に読みを付け、確認欄と結果に表示する"
+      }
     },
     {
       "id": "activity-portal",
@@ -1889,7 +2019,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/activity-portal.mp4",
+        "poster": "/portal/assets/demos/activity-portal.webp",
+        "label": "「話を聞けない」を選び、声を使わないまねっこの実践手順を開く"
+      }
     },
     {
       "id": "ruby-transparent-generator",
@@ -1945,7 +2080,12 @@
       ],
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/ruby-transparent-generator.mp4",
+        "poster": "/portal/assets/demos/ruby-transparent-generator.webp",
+        "label": "読み付きの「春の野原」を入力し、プレビューを確認して透過PNGを書き出す"
+      }
     },
     {
       "id": "undokai-scoreboard",
@@ -2001,7 +2141,182 @@
           "label": "公式公開版の機能・保存処理・マーク描画",
           "url": "https://github.com/Kou-no1/undokai-scoreboard/blob/9ba69ca75c15e0993de2fb2e7129c9aaf24c549f/index.html"
         }
-      ]
+      ],
+      "demo": {
+        "src": "/portal/assets/demos/undokai-scoreboard.mp4",
+        "poster": "/portal/assets/demos/undokai-scoreboard.webp",
+        "label": "玉入れの順位を入力し、赤組と白組の合計得点を大きく表示する"
+      }
+    }
+  ],
+  "teacherDemos": [
+    {
+      "appUrl": "https://manabitane.jp/blockseed/",
+      "demo": {
+        "src": "/portal/assets/demos/t-blockseed.mp4",
+        "poster": "/portal/assets/demos/t-blockseed.webp",
+        "label": "パタゴニアのプログラムで進む・右に回るを繰り返し、四角いルートを描く"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/desk-nameplate-maker/",
+      "demo": {
+        "src": "/portal/assets/demos/t-desk-nameplate-maker.mp4",
+        "poster": "/portal/assets/demos/t-desk-nameplate-maker.webp",
+        "label": "練習用の番号とよみがなを貼り付け、机に置く番号札をプレビューする操作例"
+      }
+    },
+    {
+      "appUrl": "https://docx2pdf-c04c.onrender.com/",
+      "demo": {
+        "src": "/portal/assets/demos/t-docx2pdf.mp4",
+        "poster": "/portal/assets/demos/t-docx2pdf.webp",
+        "label": "自作のWord教材を読み込み、PDFへの変換完了と保存を確認する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/gorilla_draw/",
+      "demo": {
+        "src": "/portal/assets/demos/t-gorilla-draw.mp4",
+        "poster": "/portal/assets/demos/t-gorilla-draw.webp",
+        "label": "ゴリラドローで番号を引き、重複しない次のくじを引く"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/grouping/",
+      "demo": {
+        "src": "/portal/assets/demos/t-grouping.mp4",
+        "poster": "/portal/assets/demos/t-grouping.webp",
+        "label": "練習用の番号６人分を貼り付けて、３人ずつのグループに分ける操作例"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/ichiniti-hurikaeri/",
+      "demo": {
+        "src": "/portal/assets/demos/t-ichiniti-hurikaeri.mp4",
+        "poster": "/portal/assets/demos/t-ichiniti-hurikaeri.webp",
+        "label": "先生の一言と算数の課題を入力し、児童用ふりかえりシートの紙面を確認する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/kamakura-shugaku/",
+      "demo": {
+        "src": "/portal/assets/demos/t-kamakura-shugaku.mp4",
+        "poster": "/portal/assets/demos/t-kamakura-shugaku.webp",
+        "label": "班の予定に出発・到着時刻を入力し、予定の重なりを点検する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/kirinuki/",
+      "demo": {
+        "src": "/portal/assets/demos/t-kirinuki.mp4",
+        "poster": "/portal/assets/demos/t-kirinuki.webp",
+        "label": "図形画像の丸に枠を合わせ、4対3のJPEGに切り抜いて保存する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/mgical_cat_draw/",
+      "demo": {
+        "src": "/portal/assets/demos/t-magical-cat-draw.mp4",
+        "poster": "/portal/assets/demos/t-magical-cat-draw.webp",
+        "label": "マジカルキャットドローに色の候補を入れ、抽選結果を履歴で確かめる"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/math-planet/",
+      "demo": {
+        "src": "/portal/assets/demos/t-math-planet.mp4",
+        "poster": "/portal/assets/demos/t-math-planet.webp",
+        "label": "旧版の計算の星で九九の問題に答える"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/PDF_renketu/",
+      "demo": {
+        "src": "/portal/assets/demos/t-pdf-renketu.mp4",
+        "poster": "/portal/assets/demos/t-pdf-renketu.webp",
+        "label": "2つのPDFの順番を入れ替え、1つのPDFにまとめて保存する"
+      }
+    },
+    {
+      "appUrl": "https://github.com/Kou-no1/pdf2png",
+      "demo": {
+        "src": "/portal/assets/demos/t-pdf2png.mp4",
+        "poster": "/portal/assets/demos/t-pdf2png.webp",
+        "label": "配布元からZIPを取得してローカルで開き、自作PDFの各ページをPNGに変換して一括保存する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/PE-timer/",
+      "demo": {
+        "src": "/portal/assets/demos/t-pe-timer.mp4",
+        "poster": "/portal/assets/demos/t-pe-timer.webp",
+        "label": "体育タイマーのストップウォッチで時間をはかり、ラップを記録する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/rika-navi/index.html",
+      "demo": {
+        "src": "/portal/assets/demos/t-rika-navi.mp4",
+        "poster": "/portal/assets/demos/t-rika-navi.webp",
+        "label": "実験計画で変える条件を考え、自分のことばを保存する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/Sekigae/",
+      "demo": {
+        "src": "/portal/assets/demos/t-sekigae.mp4",
+        "poster": "/portal/assets/demos/t-sekigae.webp",
+        "label": "練習用の番号を２人分入力し、席替えルーレットで座席を決める操作例"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/shukusho/",
+      "demo": {
+        "src": "/portal/assets/demos/t-shukusho.mp4",
+        "poster": "/portal/assets/demos/t-shukusho.webp",
+        "label": "800×480の図形画像を25％に縮小し、200×120の画像として保存する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/taiiku-navi/",
+      "demo": {
+        "src": "/portal/assets/demos/t-taiiku-navi.mp4",
+        "poster": "/portal/assets/demos/t-taiiku-navi.webp",
+        "label": "マットの前転を選び、できたステップを記録する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/talk-shoken/",
+      "demo": {
+        "src": "/portal/assets/demos/t-talk-shoken.mp4",
+        "poster": "/portal/assets/demos/t-talk-shoken.webp",
+        "label": "架空の練習用枠に観察メモを手入力し、メモ一覧に追加する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/UFO_draw/",
+      "demo": {
+        "src": "/portal/assets/demos/t-ufo-draw.mp4",
+        "poster": "/portal/assets/demos/t-ufo-draw.webp",
+        "label": "UFOドローで8個の候補から2個を同時に抽選し、出た番号を確かめる"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/undokai-tokyoso/",
+      "demo": {
+        "src": "/portal/assets/demos/t-undokai-tokyoso.mp4",
+        "poster": "/portal/assets/demos/t-undokai-tokyoso.webp",
+        "label": "練習用の番号４人分を名簿順でレースに分け、レーンの割り当てを見る操作例"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/todofuken/docs/index.html?v=latest",
+      "demo": {
+        "src": "/portal/assets/demos/todofuken.mp4",
+        "poster": "/portal/assets/demos/todofuken.webp",
+        "label": "地方別パズルで栃木県のピースを関東地図にはめる"
+      }
     }
   ]
 }
