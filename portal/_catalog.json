@@ -316,10 +316,6 @@
           "url": "https://github.com/Kou-no1/sekaiisan/blob/d30e22194e9f2993860327969a408b5e7d491be4/README.md"
         },
         {
-          "label": "児童ポータルの社会に掲載",
-          "url": "https://manabitane.jp/manabinotobira/"
-        },
-        {
           "label": "現行URLでの最初の配信成功",
           "url": "https://api.github.com/repos/Kou-no1/sekaiisan/deployments/8242543147/statuses"
         },
@@ -549,10 +545,6 @@
         {
           "label": "印刷用の任意の名前と文章は画面内の状態として処理",
           "url": "https://github.com/Kou-no1/yoyaku-navi/blob/e3bd4e6bd799f4b87fc3af496ea3c38798f6d85e/index.html#L1518-L1543"
-        },
-        {
-          "label": "公開児童ポータルの国語教材",
-          "url": "https://manabitane.jp/manabinotobira/"
         }
       ],
       "quickLabel": null,
@@ -797,10 +789,6 @@
           "url": "https://github.com/Kou-no1/rekishi-quiz/blob/50bde5a555aa194d26881067c04c73568d483c7e/game/core.js#L197"
         },
         {
-          "label": "児童向け公式掲載名「れきしクイズ」",
-          "url": "https://github.com/Kou-no1/manabinotobira/blob/5560fa0fcef17a0b04922ad2a20fd43eede5a78f/index.html#L602"
-        },
-        {
           "label": "授業向け公式掲載",
           "url": "https://github.com/Kou-no1/apli_portal/blob/29074e71a42ad9ac5013dc18604516db68c1c330/index.html#L513"
         }
@@ -867,10 +855,6 @@
         {
           "label": "授業向けの公式掲載",
           "url": "https://github.com/Kou-no1/apli_portal/blob/29074e71a42ad9ac5013dc18604516db68c1c330/index.html#L497"
-        },
-        {
-          "label": "児童向けの公式掲載",
-          "url": "https://github.com/Kou-no1/manabinotobira/blob/5560fa0fcef17a0b04922ad2a20fd43eede5a78f/index.html#L595"
         },
         {
           "label": "公式画面のタイトル部分を採録。記号の出典は本体に記載",
@@ -948,10 +932,6 @@
           "url": "https://github.com/Kou-no1/shakai-journey/blob/90a4420ee97235840571b316895e73997f19e383/shakai-quest/js/save-manager.js"
         },
         {
-          "label": "児童向け公式入口と配信パス",
-          "url": "https://github.com/Kou-no1/manabinotobira/blob/5560fa0fcef17a0b04922ad2a20fd43eede5a78f/index.html#L609"
-        },
-        {
           "label": "授業向けの公式掲載",
           "url": "https://github.com/Kou-no1/apli_portal/blob/29074e71a42ad9ac5013dc18604516db68c1c330/index.html#L505"
         }
@@ -1027,10 +1007,6 @@
         {
           "label": "キャプチャしたRQマークのHTML定義",
           "url": "https://github.com/Kou-no1/science-RPG/blob/ee90b277c1631624d0fe5c4101272d140615bec9/index.html#L12-L18"
-        },
-        {
-          "label": "児童用学習アプリ集での公開案内",
-          "url": "https://manabitane.jp/manabinotobira/"
         },
         {
           "label": "現行版のPages公開成功",
@@ -1185,10 +1161,6 @@
         {
           "label": "得点と解決済みIDのローカル保存",
           "url": "https://github.com/Kou-no1/detective-science/blob/2303fd367a3d63b27b73c3ac2c4ff5b321b0dc01/index.html#L11269-L11290"
-        },
-        {
-          "label": "児童用学習アプリ集での公開案内",
-          "url": "https://manabitane.jp/manabinotobira/"
         },
         {
           "label": "現行版のPages公開成功",
@@ -1408,10 +1380,6 @@
       "review": "eligible",
       "evidence": [
         {
-          "label": "既存の児童向けポータルでの紹介",
-          "url": "https://github.com/Kou-no1/manabinotobira/blob/5560fa0fcef17a0b04922ad2a20fd43eede5a78f/index.html#L677"
-        },
-        {
           "label": "小学生向けに制作者が公開する画面、縄のマーク、授業での利用と端末への配布方法",
           "url": "https://github.com/Kou-no1/nawatobi-counter/blob/45c3b03f2e84533c167633cdca63c3f86c06815a/index.html#L389"
         },
@@ -1491,10 +1459,6 @@
         {
           "label": "公式配布アイコンの定義",
           "url": "https://github.com/Kou-no1/ninda-do/blob/89c8333c222bb9c9036b310368eda5458fc5179f/manifest.webmanifest"
-        },
-        {
-          "label": "児童ポータルのタイピング教材としての利用",
-          "url": "https://github.com/Kou-no1/manabinotobira/blob/5560fa0fcef17a0b04922ad2a20fd43eede5a78f/index.html#L766"
         },
         {
           "label": "更新版のPages配信成功（日本時間）",
