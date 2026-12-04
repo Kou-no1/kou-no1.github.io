@@ -6,9 +6,6 @@
     <loc>https://manabitane.jp/</loc>
   </url>
   <url>
-    <loc>https://manabitane.jp/manabinotobira/</loc>
-  </url>
-  <url>
     <loc>https://manabitane.jp/apli_portal/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
