@@ -6,6 +6,9 @@
     <loc>https://manabitane.jp/</loc>
   </url>
   <url>
+    <loc>https://manabitane.jp/learn/</loc>
+  </url>
+  <url>
     <loc>https://manabitane.jp/apli_portal/</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
@@ -287,5 +290,17 @@
   </url>
   <url>
     <loc>https://manabitane.jp/undokai-scoreboard/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/moji-no-tane/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/kazoekata/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/kotoba-no-tatsujin/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/uchu-scale/</loc>
   </url>
 </urlset>

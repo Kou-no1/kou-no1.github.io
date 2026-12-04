@@ -1,4 +1,4 @@
-"""Generate the static GitHub Pages homepage from the reviewed material catalog."""
+"""Generate the static GitHub Pages directories from the reviewed material catalog."""
 
 import json
 import re
@@ -18,6 +18,14 @@ SUBJECT_STYLES = {
 }
 AUDIENCES = ("家庭", "授業", "先生")
 GRADE_NUMBERS = range(1, 7)
+STUDENT_STAGES = {
+    "early": "ようじ",
+    "lower": "小学1・2年",
+    "middle": "小学3・4年",
+    "upper": "小学5・6年",
+    "junior": "中学生",
+    "senior": "高校生",
+}
 NEWS_LIMIT = 4
 BROWSER_FIELDS = (
     "id", "name", "description", "subjects", "grades", "gradeScope", "gradeLabel",
@@ -231,9 +239,7 @@ def options(values):
     return "".join(f'<option value="{escape(str(value))}">{escape(label)}</option>' for value, label in values)
 
 
-def build_pages(catalog):
-    items = published_items(catalog)
-    demos = collect_demos(catalog, items)
+def homepage_and_manifest(items, demos):
     quick = sorted((i for i in items if i.get("quickOrder") is not None), key=lambda i: i["quickOrder"])
     seasonal = sorted((i for i in items if i.get("seasonalFeature")), key=lambda i: i["seasonalFeature"]["priority"])
     recommended = [i for i in items if i["recommended"]]
@@ -276,12 +282,105 @@ def build_pages(catalog):
     return homepage, manifest
 
 
+def build_pages(catalog):
+    items = published_items(catalog)
+    return homepage_and_manifest(items, collect_demos(catalog, items))
+
+
+def student_metadata(item):
+    student = item["student"]
+    fields = {"stages", "description", "uses", "stageUrls"}
+    if not isinstance(student, dict) or set(student) - fields:
+        raise ValueError(f'{item["id"]}: invalid student metadata')
+    stages = student.get("stages")
+    if (not isinstance(stages, list) or not stages
+            or any(not isinstance(s, str) or s not in STUDENT_STAGES for s in stages)
+            or len(set(stages)) != len(stages)):
+        raise ValueError(f'{item["id"]}: expected unique, known student stages')
+    description = student.get("description")
+    if not isinstance(description, str) or not description.strip():
+        raise ValueError(f'{item["id"]}: missing student description')
+    for field in ("uses", "stageUrls"):
+        values = student.get(field, {})
+        if (not isinstance(values, dict) or set(values) - set(stages)
+                or any(not isinstance(v, str) or not v.strip() for v in values.values())):
+            raise ValueError(f'{item["id"]}: invalid student.{field}')
+    uses = student.get("uses", {})
+    if any(s in stages and s not in uses for s in ("junior", "senior")):
+        raise ValueError(f'{item["id"]}: describe each teen stage’s intended use')
+    for target in student.get("stageUrls", {}).values():
+        demo_app_url(target)  # The same public HTTPS requirement as an app launch.
+    return student
+
+
+def student_card(item, demo):
+    student = student_metadata(item)
+    material_id = item["id"]
+    name = escape(item["name"])
+    stages = [stage for stage in STUDENT_STAGES if stage in student["stages"]]
+    subjects = escape(" ".join(item["subjects"]))
+    tags = "".join(f"<li>{STUDENT_STAGES[stage]}</li>" for stage in stages)
+    notes = []
+    for stage in stages:
+        label = STUDENT_STAGES[stage]
+        note = student.get("uses", {}).get(stage)
+        target = student.get("stageUrls", {}).get(stage)
+        if note or target:
+            parts = [f"<strong>{label}</strong>"]
+            if note:
+                parts.append(f'<span>{escape(note)}</span>')
+            if target:
+                parts.append(f'<a class="stage-launch" data-stage-launch="{stage}" data-launch="{material_id}" '
+                             f'href="{url(target)}" aria-label="{name}の{label}向けを開く">{label}向けを開く</a>')
+            notes.append(f'<li data-stage-note="{stage}">{" ".join(parts)}</li>')
+    uses = f'<ul class="student-uses" aria-label="学齢別の使い方">{"".join(notes)}</ul>' if notes else ""
+    aliases = escape(" ".join(item.get("aliases", [])))
+    icon = image_tag(item["images"][0], 58, lazy=True)
+    return f'''<article class="student-card{" has-demo" if demo else ""}" data-tone="{tone(item)}"
+        data-student-id="{material_id}" data-stages="{" ".join(stages)}" data-subjects="{subjects}" data-aliases="{aliases}">
+      <div class="student-card-main">
+        <div class="student-card-heading">{icon}<div><p class="student-subject">{escape("・".join(item["subjects"]))}</p><h3>{name}</h3></div></div>
+        <p class="student-description">{escape(student["description"])}</p>
+        <ul class="student-stages" aria-label="対象"> {tags}</ul>{uses}
+        <div class="card-actions">{launch_link(item)}{guide_link(item)}</div>
+      </div>{demo_player(demo) if demo else ""}
+    </article>'''
+
+
+def build_student_page(items, demos):
+    learners = [item for item in items if item.get("student") is not None]
+    switches = {"all": "すべて", **STUDENT_STAGES}
+    stage_options = "\n".join(
+        f'<button type="button" data-stage-filter="{stage}" aria-pressed="{str(stage == "all").lower()}">{label}</button>'
+        for stage, label in switches.items()
+    )
+    first_launch = ""
+    if learners:
+        first = learners[0]
+        name = escape(first["name"])
+        first_launch = (f'<a class="hero-launch" data-launch="{first["id"]}" href="{url(first["appUrl"])}" '
+                        f'aria-label="{name}のアプリを開く">{image_tag(first["images"][0], 40)}<span>{name}</span></a>')
+    subjects = dict.fromkeys(s for item in learners for s in item["subjects"])
+    template = Template((PORTAL / "_learn.html").read_text(encoding="utf-8"))
+    return template.substitute(
+        stage_options=stage_options, subject_options=options((s, s) for s in subjects),
+        student_cards="\n".join(student_card(i, demos.get(i["appUrl"])) for i in learners),
+        student_total=len(learners), first_launch=first_launch,
+    )
+
+
 def generate(catalog):
     return build_pages(catalog)[0]
 
 
 if __name__ == "__main__":
     data = json.loads((PORTAL / "_catalog.json").read_text(encoding="utf-8"))
-    homepage, manifest = build_pages(data)
+    items = published_items(data)
+    demos = collect_demos(data, items)
+    homepage, manifest = homepage_and_manifest(items, demos)
+    student_page = build_student_page(items, demos)
     (PORTAL.parent / "index.html").write_text(homepage, encoding="utf-8")
     (PORTAL / "demo-media.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    student_directory = PORTAL.parent / "learn"
+    student_directory.mkdir(exist_ok=True)
+    (student_directory / "index.html").write_text(student_page, encoding="utf-8")

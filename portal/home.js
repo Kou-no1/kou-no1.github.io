@@ -74,51 +74,9 @@
     queueMicrotask(filter);
   });
 
-  const keys = {
-    recent: "manabitane.portal.v1.recent",
-    favorites: "manabitane.portal.v1.favorites"
-  };
-  const collections = Object.keys(keys);
-  const memory = { recent: [], favorites: [] };
-  const pendingWrite = new Set();
-  const recentLimit = 8;
-
-  function storageNotice() {
-    const note = document.querySelector("[data-storage-notice]");
-    note.hidden = false;
-    note.textContent = "このブラウザでは端末への保存ができません。このページを開いている間は利用できます。";
-  }
-
-  function readSaved(kind) {
-    if (pendingWrite.has(kind)) return memory[kind];
-    let raw;
-    try {
-      raw = window.localStorage.getItem(keys[kind]);
-    } catch {
-      storageNotice();
-      return memory[kind];
-    }
-    let list;
-    try {
-      list = JSON.parse(raw);
-    } catch {
-      list = [];
-    }
-    const ids = Array.isArray(list) ? [...new Set(list.filter(id => items.has(id)))] : [];
-    return kind === "recent" ? ids.slice(0, recentLimit) : ids;
-  }
-
-  function save(kind, ids) {
-    memory[kind] = ids;
-    try {
-      if (ids.length) window.localStorage.setItem(keys[kind], JSON.stringify(ids));
-      else window.localStorage.removeItem(keys[kind]);
-      pendingWrite.delete(kind);
-    } catch {
-      pendingWrite.add(kind);
-      storageNotice();
-    }
-  }
+  const { lists, restrictToCatalog } = window.manabitaneSaved;
+  restrictToCatalog(items);
+  const rendered = { recent: [], favorites: [] };
 
   function personalEntry(kind, id) {
     const item = items.get(id);
@@ -158,8 +116,8 @@
     return row;
   }
 
-  function renderSaved(kind) {
-    const ids = memory[kind];
+  function renderSaved(kind, ids = lists[kind].read()) {
+    rendered[kind] = ids;
     const list = document.querySelector('[data-personal-list="' + kind + '"]');
     const empty = document.querySelector('[data-personal-empty="' + kind + '"]');
     const clear = document.querySelector('[data-personal-clear="' + kind + '"]');
@@ -190,11 +148,10 @@
   }
 
   function refreshSaved(force = false) {
-    for (const kind of collections) {
-      const previous = memory[kind];
-      const ids = readSaved(kind);
-      memory[kind] = ids;
-      if (force || ids.length !== previous.length || ids.some((id, i) => id !== previous[i])) renderSaved(kind);
+    for (const kind of Object.keys(lists)) {
+      const previous = rendered[kind];
+      const ids = lists[kind].read();
+      if (force || ids.length !== previous.length || ids.some((id, i) => id !== previous[i])) renderSaved(kind, ids);
     }
   }
 
@@ -213,21 +170,10 @@
     seasonTimer = window.setTimeout(updateSeason, untilMidnight + 100);
   }
 
-  function recordLaunch(link) {
-    const id = link.dataset.launch;
-    if (!items.has(id)) return;
-    const ids = readSaved("recent").filter(previous => previous !== id);
-    save("recent", [id, ...ids].slice(0, recentLimit));
-    // Keep the native link in the document until its default navigation has run.
-    window.setTimeout(() => renderSaved("recent"), 0);
-  }
-
   document.addEventListener("click", event => {
     const control = event.target.closest("a, button");
     if (!control || event.defaultPrevented || event.button !== 0) return;
-    if (control.matches("a[data-launch]")) {
-      recordLaunch(control);
-    } else if (control.matches("[data-shortcut]")) {
+    if (control.matches("[data-shortcut]")) {
       event.preventDefault();
       fields[control.dataset.shortcut].value = control.dataset.value;
       filter();
@@ -238,29 +184,26 @@
       control.focus({ preventScroll: true });
     } else if (control.matches("[data-favorite]")) {
       const id = control.dataset.favorite;
-      const ids = readSaved("favorites");
+      const ids = lists.favorites.read();
       const present = ids.includes(id);
-      save("favorites", present ? ids.filter(saved => saved !== id) : [id, ...ids]);
+      lists.favorites.write(present ? ids.filter(saved => saved !== id) : [id, ...ids]);
       renderSaved("favorites");
       status.textContent = items.get(id).name + (present ? "をお気に入りから削除しました。" : "をお気に入りに登録しました。");
     } else if (control.matches("[data-remove]")) {
       const { from: kind, remove: id } = control.dataset;
-      save(kind, readSaved(kind).filter(saved => saved !== id));
+      lists[kind].write(lists[kind].read().filter(saved => saved !== id));
       renderSaved(kind);
       status.textContent = items.get(id).name + "を一覧から削除しました。";
     } else if (control.matches("[data-personal-clear]")) {
       const kind = control.dataset.personalClear;
-      save(kind, []);
+      lists[kind].write([]);
       renderSaved(kind);
       status.textContent = (kind === "recent" ? "最近使ったアプリ" : "お気に入り") + "を消去しました。";
     }
   });
-  document.addEventListener("auxclick", event => {
-    const link = event.target.closest("a[data-launch]");
-    if (link && !event.defaultPrevented && event.button === 1) recordLaunch(link);
-  });
+  document.addEventListener("manabitane:recentchange", () => renderSaved("recent"));
   window.addEventListener("storage", event => {
-    if (event.key === null || Object.values(keys).includes(event.key)) refreshSaved();
+    if (event.key === null || Object.values(lists).some(list => list.key === event.key)) refreshSaved();
   });
   function resume() {
     refreshSaved();
