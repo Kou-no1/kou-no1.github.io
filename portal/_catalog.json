@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedOn": "2026-12-03",
+  "reviewedOn": "2026-12-04",
   "timeZone": "Asia/Tokyo",
   "items": [
     {
@@ -98,6 +98,19 @@
         "src": "/portal/assets/demos/nawatobi-card.mp4",
         "poster": "/portal/assets/demos/nawatobi-card.webp",
         "label": "なわとび20回を記録し、練習日と記録を確認する"
+      },
+      "student": {
+        "stages": [
+          "lower",
+          "middle",
+          "upper"
+        ],
+        "description": "とべた回数をカードにのこそう。カレンダーで、れんしゅうした日を見られるよ。",
+        "uses": {
+          "lower": "おうちの人と、とべた回数を記録しよう。",
+          "middle": "わざを選んで、練習した日を残そう。",
+          "upper": "回数のグラフを見て、次の練習の目あてを決めよう。"
+        }
       }
     },
     {
@@ -186,6 +199,19 @@
         "src": "/portal/assets/demos/keisan-no-hoshi.mp4",
         "poster": "/portal/assets/demos/keisan-no-hoshi.webp",
         "label": "たしざんの星で問題を解き、正解を確かめる"
+      },
+      "student": {
+        "stages": [
+          "lower",
+          "middle",
+          "upper"
+        ],
+        "description": "れんしゅうしたい計算の星へ出発！ たし算や九九、小数や分数の問題にちょうせんしよう。",
+        "uses": {
+          "lower": "たし算やひき算、九九の星をえらぼう。",
+          "middle": "かけ算とわり算をくり返し練習しよう。",
+          "upper": "発展コースで、小数や分数の計算に挑戦しよう。"
+        }
       }
     },
     {
@@ -266,6 +292,17 @@
         "src": "/portal/assets/demos/todofuken.mp4",
         "poster": "/portal/assets/demos/todofuken.webp",
         "label": "地方別パズルで栃木県のピースを関東地図にはめる"
+      },
+      "student": {
+        "stages": [
+          "middle",
+          "upper"
+        ],
+        "description": "県のピースを日本地図にはめよう。形と場所を手がかりに、47の都道府県をおぼえよう。",
+        "uses": {
+          "middle": "県の形をよく見て、日本地図にはめよう。",
+          "upper": "小4の復習に、まだ迷う都道府県の場所を確かめよう。"
+        }
       }
     },
     {
@@ -344,6 +381,19 @@
         "src": "/portal/assets/demos/sekaiisan.mp4",
         "poster": "/portal/assets/demos/sekaiisan.webp",
         "label": "自然遺産の知床を選んで、特徴と札幌からの距離を調べる"
+      },
+      "student": {
+        "stages": [
+          "upper",
+          "junior",
+          "senior"
+        ],
+        "description": "地球儀を回して、気になる世界遺産を見つけよう。どこの国にあるかな？ 日本からの距離も調べられるよ。",
+        "uses": {
+          "upper": "地球儀で世界遺産を選んで、場所と特徴を調べよう。",
+          "junior": "地理の調べ学習に。国や大陸ごとに遺産の分布を比べよう。",
+          "senior": "地理の探究の入口に。世界遺産の分布を調べ、大円に沿った日本からの距離を比べよう。"
+        }
       }
     },
     {
@@ -493,6 +543,27 @@
         "src": "/portal/assets/demos/kanken.mp4",
         "poster": "/portal/assets/demos/kanken.webp",
         "label": "漢検10級の漢字を手書きし、お手本と重ねて確かめる操作例"
+      },
+      "student": {
+        "stages": [
+          "lower",
+          "middle",
+          "upper",
+          "junior"
+        ],
+        "description": "れんしゅうしたい級をえらんで、漢字の読みや書き取りにちょうせんしよう。",
+        "uses": {
+          "lower": "10級・9級で、小1・小2の漢字をれんしゅうしよう。",
+          "middle": "8級・7級で、小3・小4の漢字を練習しよう。",
+          "upper": "6級・5級で、小5・小6の漢字を復習しよう。",
+          "junior": "4級で、中学校在学程度の漢字の読み書きを練習しよう。"
+        },
+        "stageUrls": {
+          "lower": "https://manabitane.jp/kanken/?grade=10#/home",
+          "middle": "https://manabitane.jp/kanken/?grade=8#/home",
+          "upper": "https://manabitane.jp/kanken/?grade=6#/home",
+          "junior": "https://manabitane.jp/kanken/?grade=4#/home"
+        }
       }
     },
     {
@@ -554,6 +625,19 @@
         "src": "/portal/assets/demos/yoyaku-navi.mp4",
         "poster": "/portal/assets/demos/yoyaku-navi.webp",
         "label": "「ツバメのすのひみつ」の中心文を選び、先生のおすすめと比べる操作例"
+      },
+      "student": {
+        "stages": [
+          "middle",
+          "upper",
+          "junior"
+        ],
+        "description": "文章の中から、いちばん伝えたいことをさがそう。大事な文を選んで、短い要約にまとめるよ。",
+        "uses": {
+          "middle": "「やさしい」のお話を、50字くらいでまとめよう。",
+          "upper": "「チャレンジ」の説明文を読んで、中心の考えをまとめよう。",
+          "junior": "要約の基礎の復習に。説明文から要点を選び、100字ほどで書こう。"
+        }
       }
     },
     {
@@ -645,6 +729,30 @@
         "src": "/portal/assets/demos/katachi-no-hoshi.mp4",
         "poster": "/portal/assets/demos/katachi-no-hoshi.webp",
         "label": "三角形を右に一回まわし、点線のお手本と重ねる操作例"
+      },
+      "student": {
+        "stages": [
+          "early",
+          "lower",
+          "middle",
+          "upper",
+          "junior",
+          "senior"
+        ],
+        "description": "まるやさんかくをさがしたり、図を動かしたりしてみよう。作図や証明、高校数学の問題もあるよ。",
+        "uses": {
+          "early": "みほんと おなじ かたちを えらぼう。",
+          "lower": "四角を分けたり、三角を組み合わせたりしよう。",
+          "middle": "角や辺をくらべて、図形のひみつを見つけよう。",
+          "upper": "形を動かして、面積や体積の求め方を考えよう。",
+          "junior": "中学の図形へ。相似な三角形で、対応する辺の倍率を求めよう。",
+          "senior": "高校数学Ⅰの三角比へ。図を見ながら、角度と辺の比の関係を確かめよう。"
+        },
+        "stageUrls": {
+          "early": "https://manabitane.jp/katachi-no-hoshi/#task/preschool-P01-01",
+          "junior": "https://manabitane.jp/katachi-no-hoshi/#task/jr-similar",
+          "senior": "https://manabitane.jp/katachi-no-hoshi/#unit/hs1"
+        }
       }
     },
     {
@@ -725,6 +833,21 @@
         "src": "/portal/assets/demos/graph-no-tane.mp4",
         "poster": "/portal/assets/demos/graph-no-tane.webp",
         "label": "色紙の枚数を表に入力して、三色を棒グラフで比べる操作例"
+      },
+      "student": {
+        "stages": [
+          "middle",
+          "upper",
+          "junior",
+          "senior"
+        ],
+        "description": "集めた数を表に入れよう。どのグラフなら、くらべたいことが伝わるかな？",
+        "uses": {
+          "middle": "数をくらべる棒グラフや、変わり方を見る折れ線グラフを作ろう。",
+          "upper": "割合を表す円グラフと帯グラフの使い分けを考えよう。",
+          "junior": "グラフの読み書きの復習に。調査の目的に合うグラフを選び、数字を根拠に説明しよう。",
+          "senior": "探究レポートの下準備に。集めた数値をグラフにして、調査条件と読み取れたことを整理しよう。"
+        }
       }
     },
     {
@@ -805,6 +928,17 @@
         "src": "/portal/assets/demos/rekishi-quiz.mp4",
         "poster": "/portal/assets/demos/rekishi-quiz.webp",
         "label": "織田信長の説明を読み、人物クイズで答えと解説を確かめる"
+      },
+      "student": {
+        "stages": [
+          "upper",
+          "junior"
+        ],
+        "description": "歴史に登場するのは、どんな人？ クイズのあとに人物カードを開いて、何をした人か確かめよう。",
+        "uses": {
+          "upper": "小6の基本コースで、歴史に登場する人物を知ろう。",
+          "junior": "日本史の基礎の復習に。小6の人物クイズで、人物とその仕事を結びつけよう。"
+        }
       }
     },
     {
@@ -874,6 +1008,15 @@
         "src": "/portal/assets/demos/chizukigo.mp4",
         "poster": "/portal/assets/demos/chizukigo.webp",
         "label": "郵便局の地図記号を見て名前を答え、意味を確かめる"
+      },
+      "student": {
+        "stages": [
+          "middle"
+        ],
+        "description": "この記号は、何を表すのかな？ 地図のマークを見て、ぴったりの名前を選ぼう。",
+        "uses": {
+          "middle": "記号を見て名前を選んだら、名前から記号もさがそう。"
+        }
       }
     },
     {
@@ -951,6 +1094,19 @@
         "src": "/portal/assets/demos/shakai-journey.mp4",
         "poster": "/portal/assets/demos/shakai-journey.webp",
         "label": "にっぽんスタート駅で国土の問いに答え、解説を読む"
+      },
+      "student": {
+        "stages": [
+          "middle",
+          "upper",
+          "junior"
+        ],
+        "description": "地図の駅をめぐり、資料を見ながら社会の問題に答えよう。駅を進むと御朱印が集まるよ。",
+        "uses": {
+          "middle": "まちの仕事や水・ごみの駅をめぐろう。",
+          "upper": "産業・歴史・政治の駅で、地図や資料から答えを探そう。",
+          "junior": "「中学」タブで地理・歴史・公民を選ぼう。資料を比べて、答えの根拠を考えよう。"
+        }
       }
     },
     {
@@ -1024,6 +1180,19 @@
         "src": "/portal/assets/demos/science-rpg.mp4",
         "poster": "/portal/assets/demos/science-rpg.webp",
         "label": "春の生き物の洞窟で観察の問いに答え、解説を読む"
+      },
+      "student": {
+        "stages": [
+          "middle",
+          "upper",
+          "junior"
+        ],
+        "description": "理科の問題に答えて冒険しよう。まちがえた問題は、研究ノートでもう一度ためせるよ。",
+        "uses": {
+          "middle": "3年・4年の問題に答えて、理科の冒険を進めよう。",
+          "upper": "5年・6年の単元を選んで、まちがえた問題に再挑戦しよう。",
+          "junior": "小学校理科からの橋渡しに。研究を進めると、濃度や抵抗など「中学への橋」が開くよ。"
+        }
       }
     },
     {
@@ -1103,6 +1272,20 @@
         "src": "/portal/assets/demos/tsukinokatachi.mp4",
         "poster": "/portal/assets/demos/tsukinokatachi.webp",
         "label": "月の位置を変えて上弦の半月・満月・下弦の半月の光り方を比べる"
+      },
+      "student": {
+        "stages": [
+          "upper",
+          "junior"
+        ],
+        "description": "地球と太陽と月を見くらべよう。月を動かすと、地球から見える形はどう変わるかな？",
+        "uses": {
+          "upper": "月の位置を動かして、満月と半月の違いを見つけよう。",
+          "junior": "中3理科の金星へ。地球との距離で、金星の形と大きさがどう見えるか比べよう。"
+        },
+        "stageUrls": {
+          "junior": "https://manabitane.jp/tsukinokatachi/venus.html"
+        }
       }
     },
     {
@@ -1178,6 +1361,15 @@
         "src": "/portal/assets/demos/detective-science.mp4",
         "poster": "/portal/assets/demos/detective-science.webp",
         "label": "空の様子の証拠から雲と天気の関係を推理して事件を解決する"
+      },
+      "student": {
+        "stages": [
+          "upper"
+        ],
+        "description": "あなたは理科の探偵。実験の記録を読んで、どの手がかりが答えにつながるか考えよう。",
+        "uses": {
+          "upper": "5年・6年の事件を選び、実験の証拠に合う結論を見つけよう。"
+        }
       }
     },
     {
@@ -1250,6 +1442,21 @@
         "src": "/portal/assets/demos/enotane.mp4",
         "poster": "/portal/assets/demos/enotane.webp",
         "label": "えのたねで水の量を変え、青い絵の具の濃さや線を比べる"
+      },
+      "student": {
+        "stages": [
+          "early",
+          "lower",
+          "middle",
+          "upper"
+        ],
+        "description": "えのぐの水をふやすと、色はどうかわるかな？ ぬり方や線を見て、じぶんの絵でもためしてみよう。",
+        "uses": {
+          "early": "おうちの人と、いろまぜをためそう。",
+          "lower": "せんのかき方や、いろのまぜ方をまねしよう。",
+          "middle": "水の量を変えて、色のこさを比べよう。",
+          "upper": "構図のラボを試して、自分の絵の見せ方を工夫しよう。"
+        }
       }
     },
     {
@@ -1330,6 +1537,17 @@
         "src": "/portal/assets/demos/recorder-quest.mp4",
         "poster": "/portal/assets/demos/recorder-quest.webp",
         "label": "リコーダークエストでシ・ラ・ソを選び、押さえる穴を比べる"
+      },
+      "student": {
+        "stages": [
+          "middle",
+          "upper"
+        ],
+        "description": "指の図を見て、リコーダーのあなを押さえよう。お手本の音を聞きながら短いメロディーをふけるよ。",
+        "uses": {
+          "middle": "ジャーマン式のソプラノリコーダーで、シ・ラ・ソを練習しよう。",
+          "upper": "指づかいを確かめ、速度を変えて旋律を練習しよう。"
+        }
       }
     },
     {
@@ -1395,6 +1613,19 @@
         "src": "/portal/assets/demos/nawatobi-counter.mp4",
         "poster": "/portal/assets/demos/nawatobi-counter.webp",
         "label": "なわとびカウンターで10回ずつと端数を足し、23回の記録を残す"
+      },
+      "student": {
+        "stages": [
+          "lower",
+          "middle",
+          "upper"
+        ],
+        "description": "前とびが10回できたらボタンをおそう。さいごにのこりを足して、何回とべたか見てみよう。",
+        "uses": {
+          "lower": "10回とべたらボタンをおして数えよう。",
+          "middle": "5分間の前とびに挑戦して、最後に端数を足そう。",
+          "upper": "前とびの回数を記録して、前の練習と比べよう。"
+        }
       }
     },
     {
@@ -1472,6 +1703,21 @@
         "src": "/portal/assets/demos/ninda-do.mp4",
         "poster": "/portal/assets/demos/ninda-do.webp",
         "label": "忍打道で入門の修行を選び、案内されたキーを実際に打つ"
+      },
+      "student": {
+        "stages": [
+          "lower",
+          "middle",
+          "upper",
+          "junior"
+        ],
+        "description": "光るキーとゆびの絵を見て、にんじゃのタイピング修行に出発！ つないだキーボードで練習するよ。",
+        "uses": {
+          "lower": "キーボードで、光っているキーをゆびでおそう。",
+          "middle": "手の位置を覚えて、ローマ字入力に挑戦しよう。",
+          "upper": "速さと正確さを確かめながら、言葉や文章を打とう。",
+          "junior": "タイピングの基礎の復習に。キーボードで短文を打って、速さと正確さを確かめよう。"
+        }
       }
     },
     {
@@ -2110,6 +2356,366 @@
         "src": "/portal/assets/demos/undokai-scoreboard.mp4",
         "poster": "/portal/assets/demos/undokai-scoreboard.webp",
         "label": "玉入れの順位を入力し、赤組と白組の合計得点を大きく表示する"
+      }
+    },
+    {
+      "id": "moji-no-tane",
+      "name": "もじのたね",
+      "description": "線のなぞり遊びから、ひらがな・カタカナの読み書きへ進めます。入学準備の30回コースと練習用プリントがあります。",
+      "subjects": [
+        "国語"
+      ],
+      "grades": [
+        1,
+        2
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "幼児・小学1〜2年",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/moji-no-tane/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/moji-no-tane-icon.png",
+          "alt": "文字練習のマスから芽がのびる、もじのたねのアイコン",
+          "sourceUrl": "https://manabitane.jp/moji-no-tane/icons/icon-192.png"
+        }
+      ],
+      "aliases": [
+        "もじの種",
+        "運筆",
+        "ひらがな",
+        "カタカナ",
+        "なぞり書き",
+        "入学準備",
+        "幼児"
+      ],
+      "publishedOn": "2026-12-03",
+      "updatedOn": null,
+      "changeSummary": "文字のなぞり書きと入学準備コースを公開。",
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "幼児・小学校低学年向け。名前の練習・プロフィール・学習記録の端末内利用と教材の範囲",
+          "url": "https://github.com/Kou-no1/moji-no-tane/blob/48f73cb80a457256d26f1113839ef2d255e3f737/README.md"
+        },
+        {
+          "label": "家庭・学校向けの公式公開入口とアプリアイコンの指定",
+          "url": "https://github.com/Kou-no1/moji-no-tane/blob/48f73cb80a457256d26f1113839ef2d255e3f737/index.html"
+        },
+        {
+          "label": "かなの筆順の出典はKanjiVG（CC BY-SA 3.0）。UIと独自モデルは別に制作",
+          "url": "https://github.com/Kou-no1/moji-no-tane/blob/48f73cb80a457256d26f1113839ef2d255e3f737/THIRD_PARTY.md"
+        },
+        {
+          "label": "GitHub Pagesの初回配信成功（日本時間）",
+          "url": "https://api.github.com/repos/Kou-no1/moji-no-tane/deployments/8248283215/statuses"
+        },
+        {
+          "label": "現在の版のGitHub Pages配信成功（日本時間）",
+          "url": "https://api.github.com/repos/Kou-no1/moji-no-tane/deployments/8249158097/statuses"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "student": {
+        "stages": [
+          "early",
+          "lower"
+        ],
+        "description": "まるや波線を指でなぞったら、ひらがなとカタカナを書いてみよう。",
+        "uses": {
+          "early": "「せんを なぞろう」で、まる・なみなみ・ぎざぎざを指でなぞろう。",
+          "lower": "ひらがなやカタカナを選んで、お手本の筆順に沿って書こう。"
+        }
+      }
+    },
+    {
+      "id": "kazoekata",
+      "name": "かぞえかた名人",
+      "description": "靴を「一足」、ぶどうを「一房」と数えるように、物や場面に合う数え方をイラストで見比べます。図鑑・比較・クイズで練習できます。",
+      "subjects": [
+        "国語"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "学年指定なし",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/kazoekata/",
+      "guideUrl": "https://manabitane.jp/kazoekata/#about",
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/kazoekata-icon.svg",
+          "alt": "開いた本を描いた、かぞえかた名人のアイコン",
+          "sourceUrl": "https://manabitane.jp/kazoekata/favicon.svg"
+        }
+      ],
+      "aliases": [
+        "数え方名人",
+        "助数詞",
+        "じょすうし",
+        "ものの数え方",
+        "数え方",
+        "かぞえかた"
+      ],
+      "publishedOn": "2026-12-03",
+      "updatedOn": null,
+      "changeSummary": "助数詞の図鑑、場面の比較とクイズを公開。",
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "作者による教材・イラストの独自制作、参考文献、端末読み上げ・学習記録、公開方法",
+          "url": "https://github.com/Kou-no1/kazoekata/blob/a418e8886d662ca26df79c21b0d13a157a845233/README.md"
+        },
+        {
+          "label": "配信中の図鑑とアプリアイコンの定義",
+          "url": "https://github.com/Kou-no1/kazoekata/blob/a418e8886d662ca26df79c21b0d13a157a845233/index.html"
+        },
+        {
+          "label": "制作・参考資料・学習記録と使い方の説明",
+          "url": "https://manabitane.jp/kazoekata/#about"
+        },
+        {
+          "label": "靴の一足・二足を読み上げる活動。幼児はおとなとの活動として提案",
+          "url": "https://manabitane.jp/kazoekata/#entry/%E8%B6%B3"
+        },
+        {
+          "label": "GitHub Pagesの初回配信成功（日本時間）",
+          "url": "https://api.github.com/repos/Kou-no1/kazoekata/deployments/8248296470/statuses"
+        },
+        {
+          "label": "現在の版のGitHub Pages配信成功（日本時間）",
+          "url": "https://api.github.com/repos/Kou-no1/kazoekata/deployments/8248645798/statuses"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "student": {
+        "stages": [
+          "early",
+          "lower",
+          "middle"
+        ],
+        "description": "ぶどうは一粒、それとも一房？ 絵を見ながら、ものに合った数え方を見つけよう。",
+        "uses": {
+          "early": "おうちの人と靴を並べて「いっそく、にそく」と声に出そう。",
+          "lower": "バナナの絵で、一本と一房のちがいを見つけよう。",
+          "middle": "泳いでいる魚と店の魚を見比べ、「匹」「尾」「切れ」を使い分けよう。"
+        },
+        "stageUrls": {
+          "early": "https://manabitane.jp/kazoekata/#entry/%E8%B6%B3",
+          "lower": "https://manabitane.jp/kazoekata/#compare",
+          "middle": "https://manabitane.jp/kazoekata/#compare"
+        }
+      }
+    },
+    {
+      "id": "kotoba-no-tatsujin",
+      "name": "ことばの達人",
+      "description": "幼児向けの「ことばのえほん」と、ことわざ・四字熟語・慣用句の図鑑を収録した開発版。意味を調べて、使い方をクイズで練習できます。",
+      "subjects": [
+        "国語"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "幼児・小学生・中学生向けの内容あり",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/kotoba-no-tatsujin/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/kotoba-no-tatsujin-icon.png",
+          "alt": "桜の花を添えた開いた本の、ことばの達人のアイコン",
+          "sourceUrl": "https://manabitane.jp/kotoba-no-tatsujin/apple-touch-icon.png"
+        }
+      ],
+      "aliases": [
+        "ことばのえほん",
+        "幼児絵本",
+        "慣用句",
+        "四字熟語",
+        "ことわざ",
+        "高校受験",
+        "中学受験",
+        "語彙"
+      ],
+      "publishedOn": "2026-12-03",
+      "updatedOn": "2026-12-04",
+      "changeSummary": "本と桜の公式アイコンを更新。",
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "まなびたね制作。親子の絵本・独自の難易度・教材編集、端末内の学習記録",
+          "url": "https://github.com/Kou-no1/kotoba-no-tatsujin/blob/dca5134a234ff9b670792c9b461bbd967b4e3a86/README.md"
+        },
+        {
+          "label": "試用版の実装範囲、図鑑や絵本の独自画像、公式アイコンの制作経緯",
+          "url": "https://github.com/Kou-no1/kotoba-no-tatsujin/blob/dca5134a234ff9b670792c9b461bbd967b4e3a86/docs/STATUS.md"
+        },
+        {
+          "label": "親子向け絵本の8つのテーマを実画面で確認",
+          "url": "https://manabitane.jp/kotoba-no-tatsujin/#/ehon"
+        },
+        {
+          "label": "「高校受験」難度で50語を確認。難度は作者による目安",
+          "url": "https://manabitane.jp/kotoba-no-tatsujin/#/dictionary"
+        },
+        {
+          "label": "GitHub Pagesの初回配信成功（日本時間）",
+          "url": "https://api.github.com/repos/Kou-no1/kotoba-no-tatsujin/deployments/8248351510/statuses"
+        },
+        {
+          "label": "現在の版のGitHub Pages配信成功（日本時間）",
+          "url": "https://api.github.com/repos/Kou-no1/kotoba-no-tatsujin/deployments/8275511730/statuses"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "student": {
+        "stages": [
+          "early",
+          "lower",
+          "middle",
+          "upper",
+          "junior"
+        ],
+        "description": "絵本で気持ちを話したり、図鑑でことわざの意味を調べたりしよう。",
+        "uses": {
+          "early": "絵本の「きもちのことば」を開いて、絵の子がどう感じているか話そう。",
+          "lower": "絵本の「はんたいことば」で、反対の意味になることばを組にしよう。",
+          "middle": "「小学生入門」で、知っていることわざの意味と使い方を確かめよう。",
+          "upper": "図鑑の「中学受験」で、四字熟語の読み方と意味を調べよう。",
+          "junior": "「高校受験」を選び、「雨垂れ石を穿つ」などのことわざを例文で確かめよう。"
+        },
+        "stageUrls": {
+          "early": "https://manabitane.jp/kotoba-no-tatsujin/#/ehon",
+          "lower": "https://manabitane.jp/kotoba-no-tatsujin/#/ehon",
+          "middle": "https://manabitane.jp/kotoba-no-tatsujin/#/dictionary",
+          "upper": "https://manabitane.jp/kotoba-no-tatsujin/#/dictionary",
+          "junior": "https://manabitane.jp/kotoba-no-tatsujin/#/dictionary"
+        }
+      }
+    },
+    {
+      "id": "uchu-scale",
+      "name": "宇宙のものさし",
+      "description": "地球と月、太陽と恒星などを同じ縮尺で並べて、大きさが何倍ちがうかを見比べます。図鑑や二択クイズでも探検できます。",
+      "subjects": [
+        "理科"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "学年指定なし",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/uchu-scale/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/uchu-scale-icon.svg",
+          "alt": "宇宙のものさしの輪のある惑星アイコン",
+          "sourceUrl": "https://github.com/Kou-no1/kou-no1.github.io/blob/dff98c17f4897fe77a2dda5154b9c03a04514e50/uchu-scale/index.html#L2"
+        }
+      ],
+      "aliases": [
+        "宇宙",
+        "うちゅうのものさし",
+        "天体",
+        "月",
+        "地球",
+        "太陽",
+        "惑星",
+        "恒星",
+        "銀河",
+        "天体観測",
+        "天体の大きさ",
+        "倍率",
+        "光年",
+        "対数目盛り",
+        "ハッブル",
+        "ジェームズ・ウェッブ"
+      ],
+      "publishedOn": "2026-12-04",
+      "updatedOn": "2026-12-04",
+      "changeSummary": "局所銀河群と、ハッブル宇宙望遠鏡の観測図鑑を追加。",
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "まなびたね制作。対数目盛り・同一縮尺・図鑑・大小クイズの内容とログイン不要の説明。学年指定はない。",
+          "url": "https://github.com/Kou-no1/uchu-scale/blob/71c6b4bfd71a011d995a102a4313c6fa77902f84/README.md#L1-L14"
+        },
+        {
+          "label": "理科・宇宙の表示、子ども向けの操作説明、光年と縮尺の読み方、個別の画像出典・写真がなくても使える比較とクイズ。",
+          "url": "https://github.com/Kou-no1/kou-no1.github.io/blob/dff98c17f4897fe77a2dda5154b9c03a04514e50/uchu-scale/index.html#L12-L22"
+        },
+        {
+          "label": "掲載アイコンの原本。公開アプリのHTMLに埋め込まれた惑星のSVGファビコンをそのまま使用。",
+          "url": "https://github.com/Kou-no1/kou-no1.github.io/blob/dff98c17f4897fe77a2dda5154b9c03a04514e50/uchu-scale/index.html#L2"
+        },
+        {
+          "label": "観測画像は各機関の外部資料。図鑑でのクレジットと測り方の注意を確認。",
+          "url": "https://github.com/Kou-no1/uchu-scale/blob/71c6b4bfd71a011d995a102a4313c6fa77902f84/README.md#L16-L38"
+        },
+        {
+          "label": "クイズで保持するのは表示中の問題・正解数・回答数。氏名や学校の情報を求める画面はない。",
+          "url": "https://github.com/Kou-no1/kou-no1.github.io/blob/dff98c17f4897fe77a2dda5154b9c03a04514e50/uchu-scale/index.html#L107-L115"
+        },
+        {
+          "label": "現行URLでの初公開の配信成功（日本時間12月4日）。",
+          "url": "https://api.github.com/repos/Kou-no1/kou-no1.github.io/deployments/8273690895/statuses"
+        },
+        {
+          "label": "局所銀河群とハッブル観測図鑑を追加したv1.3.0の配信成功（日本時間12月4日）。",
+          "url": "https://api.github.com/repos/Kou-no1/kou-no1.github.io/deployments/8275619234/statuses"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "student": {
+        "stages": [
+          "middle",
+          "upper",
+          "junior",
+          "senior"
+        ],
+        "description": "地球と月を同じ物差しでならべよう。大きさをくらべたり、銀河までズームしたりできるよ。",
+        "uses": {
+          "middle": "「どっちが大きい？」で、地球や月の大きさをくらべよう。",
+          "upper": "惑星を同じ縮尺でならべて、大きさは何倍違うか調べよう。",
+          "junior": "宇宙のスケールを探ろう。kmと光年を手がかりに、惑星から銀河まで比べよう。",
+          "senior": "天文の探究に。対数目盛りで桁をたどり、天体の直径と観測画像の幅の違いを確かめよう。"
+        }
       }
     }
   ],
