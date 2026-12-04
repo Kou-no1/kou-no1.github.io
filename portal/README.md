@@ -41,6 +41,8 @@
 
 別リポジトリの公開アプリは、公式サイトの `https://manabitane.jp/portal/share.css` と `https://manabitane.jp/portal/share.js`（defer）を読み込む。本体の入口に `type="button" class="mb-share" data-share-kind="material" hidden` のボタンを置き、`data-share-url` に固定の公開URL、`data-share-title` に正式名を指定する。コンセプトページにはビルド時に同じCSSとJSを埋め込む。
 
+外部通信を行わない仕様の教材や、単一HTMLで配布する教材は、共有部品もアプリ内に同梱する。部品を更新するときは公式側の同じ版を取り込み、ネットワークを遮断した状態でも固定URLを表示・コピーできることを確認する。
+
 ## 初回掲載の出典
 
 なわとびと計算のアイコン・画面は各公式ガイドの配布画像。都道府県のアイコンは本体の512px版と同一で、地図素材の出典と許諾文は既存ガイドにある。動画は都道府県の紹介ページから利用できる。けいさんのほしは現行の公開先と旧版の記録案内を公式ガイドで確認した。 [なわとび](https://manabitane.jp/guide/nawatobi-card/)・[けいさんのほし](https://manabitane.jp/guide/keisan-no-hoshi/)・[都道府県](https://manabitane.jp/guide/todofuken.html)・[地図の出典と許諾文](../guide/assets/map-notice.txt)
