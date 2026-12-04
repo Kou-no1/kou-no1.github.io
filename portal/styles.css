@@ -54,7 +54,7 @@ body > header { background: var(--surface); border-bottom: 1px solid var(--line)
 .brand { flex: none; color: var(--ink); gap: 9px; text-decoration: none; font-size: 1.63rem; font-weight: 800; letter-spacing: -.085em; min-height: 44px; }
 .brand:hover { color: var(--ink); }
 .brand img { width: 39px; height: 39px; object-fit: contain; }
-.wordmark-sub { padding-left: 18px; border-left: 1px solid var(--line-strong); font-size: .89rem; font-weight: 700; letter-spacing: .12em; }
+.wordmark-sub { display: inline-flex; align-items: center; min-height: 44px; padding-left: 18px; border-left: 1px solid var(--line-strong); font-size: .89rem; font-weight: 700; letter-spacing: .12em; }
 .head nav { margin-left: auto; flex-wrap: wrap; column-gap: clamp(12px,2.2vw,36px); }
 .head nav a,.saved { color: var(--ink); min-height: 44px; font-weight: 700; font-size: .94rem; text-decoration: none; }
 .head nav a:hover,.saved:hover { text-decoration: underline; color: var(--blue); }
