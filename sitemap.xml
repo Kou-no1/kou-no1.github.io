@@ -236,4 +236,59 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- 総合カタログの公開教材 -->
+  <url>
+    <loc>https://manabitane.jp/kotoba-no-tane/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/kanken/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/katachi-no-hoshi/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/graph-no-tane/dist/index.html</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/rekishi-quiz/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/shakai-journey/shakai-quest/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/science-RPG/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/tsukinokatachi/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/enotane/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/recorder-quest/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/nawatobi-counter/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/ninda-do/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/quiet-digits/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/flashcard-maker/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/rubi-furi/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/activity-portal/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/ruby-transparent-generator/</loc>
+  </url>
+  <url>
+    <loc>https://manabitane.jp/undokai-scoreboard/</loc>
+  </url>
 </urlset>

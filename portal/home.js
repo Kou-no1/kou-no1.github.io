@@ -34,11 +34,19 @@
     for (const card of cards) {
       const id = card.dataset.materialId;
       const item = items.get(id);
-      const grades = item.subjectGrades?.[subject] ?? item.grades;
+      // With per-subject assignments, a missing assignment means the grade is unspecified.
+      const grades = subject && item.subjectGrades ? item.subjectGrades[subject] ?? [] : item.grades;
+      const unspecified = grades.length === 0 || (!subject && item.subjectGrades
+        && item.subjects.some(name => !item.subjectGrades[name]?.length));
+      const gradeMatches = !grade || (grade === "unspecified" ? unspecified : grades.includes(Number(grade)));
       const matches = (!subject || item.subjects.includes(subject))
-        && (!grade || grades.includes(Number(grade)))
+        && gradeMatches
         && (!audience || item.audiences.includes(audience))
         && words.every(word => index.get(id).includes(word));
+      if (!matches && !card.hidden) {
+        const demo = card.querySelector(".card-demo video");
+        if (demo && !demo.paused) demo.pause();
+      }
       card.hidden = !matches;
       if (matches) visible++;
     }

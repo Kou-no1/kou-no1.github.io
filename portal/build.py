@@ -6,7 +6,7 @@ from datetime import date
 from html import escape
 from pathlib import Path
 from string import Template
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 
 
 PORTAL = Path(__file__).resolve().parent
@@ -17,6 +17,8 @@ SUBJECT_STYLES = {
     "体育": ("sport", "∿"),
 }
 AUDIENCES = ("家庭", "授業", "先生")
+GRADE_NUMBERS = range(1, 7)
+NEWS_LIMIT = 4
 BROWSER_FIELDS = (
     "id", "name", "description", "subjects", "grades", "gradeScope", "gradeLabel",
     "subjectGrades", "audiences", "appUrl", "guideUrl", "images", "aliases",
@@ -48,6 +50,80 @@ def published_items(catalog):
             if item.get(field):
                 date.fromisoformat(item[field])
     return items
+
+
+def demo_asset(value, extensions):
+    prefix = "/portal/assets/demos/"
+    if not isinstance(value, str) or not value.startswith(prefix) or "?" in value or "#" in value:
+        raise ValueError(f"Expected a local demo asset under {prefix}: {value!r}")
+    relative = unquote(value[len(prefix):])
+    if (any(part in ("", ".", "..") for part in relative.split("/"))
+            or "\\" in relative or any(ord(char) < 32 for char in relative)):
+        raise ValueError(f"Invalid demo asset path: {value!r}")
+    base = PORTAL / "assets" / "demos"
+    file = (base / relative).resolve()
+    if not file.is_relative_to(base) or file.suffix.lower() not in extensions or not file.is_file():
+        raise ValueError(f"Missing or unsupported demo asset: {value!r}")
+    return value
+
+
+def checked_demo(demo):
+    if not isinstance(demo, dict) or set(demo) - {"src", "poster", "label"}:
+        raise ValueError("A demo must contain src, label and optionally poster")
+    label = demo.get("label")
+    if not isinstance(label, str) or not label.strip() or any(ord(ch) < 32 for ch in label):
+        raise ValueError("A demo needs a nonempty, single-line accessible label")
+    result = {
+        "src": demo_asset(demo.get("src"), {".mp4", ".webm", ".m4v", ".ogv", ".ogg", ".mov"}),
+        "label": label.strip(),
+    }
+    if "poster" in demo:
+        result["poster"] = demo_asset(demo["poster"], {".jpg", ".jpeg", ".png", ".webp", ".avif", ".gif", ".svg"})
+    return result
+
+
+def demo_app_url(value):
+    parts = urlsplit(value) if isinstance(value, str) else None
+    if (not parts or not value.startswith("https://") or not parts.hostname
+            or parts.username is not None or parts.password is not None
+            or "\\" in value or any(c.isspace() or ord(c) < 32 for c in value)):
+        raise ValueError(f"Expected a card's absolute HTTPS launch URL: {value!r}")
+    return value
+
+
+def collect_demos(catalog, items):
+    demos = {}
+    official_urls = {item["appUrl"] for item in catalog["items"]}
+    for item in items:
+        if item.get("demo") is not None:
+            app_url = demo_app_url(item["appUrl"])
+            if app_url in demos:
+                raise ValueError(f"Multiple demos for {app_url}")
+            demos[app_url] = checked_demo(item["demo"])
+    teacher_only = catalog.get("teacherDemos", [])
+    if not isinstance(teacher_only, list):
+        raise ValueError("teacherDemos must be a list")
+    for entry in teacher_only:
+        if not isinstance(entry, dict) or set(entry) != {"appUrl", "demo"}:
+            raise ValueError("Each teacherDemos entry needs appUrl and demo")
+        app_url = demo_app_url(entry["appUrl"])
+        if app_url in official_urls or app_url in demos:
+            raise ValueError(f"Configure a single demo per app, on its catalog item when present: {app_url!r}")
+        demos[app_url] = checked_demo(entry["demo"])
+    return demos
+
+
+def browser_item(item):
+    data = {key: item[key] for key in BROWSER_FIELDS if key in item}
+    data["grades"] = list(GRADE_NUMBERS) if item.get("gradeScope") == "all" else item.get("grades") or []
+    return data
+
+
+def has_unspecified_grade(item):
+    if not item["grades"]:
+        return True
+    by_subject = item.get("subjectGrades")
+    return by_subject is not None and any(not by_subject.get(subject) for subject in item["subjects"])
 
 
 def tone(item):
@@ -105,7 +181,14 @@ def feature(item, seasonal):
       </article>'''
 
 
-def card(item, *, in_catalog):
+def demo_player(demo):
+    poster = f' poster="{url(demo["poster"])}"' if "poster" in demo else ""
+    return (f'<figure class="card-demo"><figcaption>操作デモ</figcaption>'
+            f'<video controls muted playsinline preload="none" src="{url(demo["src"])}"{poster} '
+            f'aria-label="{escape(demo["label"])}">動画を再生できません。</video></figure>')
+
+
+def card(item, *, in_catalog, demo=None):
     name = escape(item["name"])
     material_id = item["id"]
     subject = escape("・".join(item["subjects"]))
@@ -116,10 +199,15 @@ def card(item, *, in_catalog):
     legacy = ""
     if item.get("legacyGuideUrl"):
         legacy = f'<a class="legacy" href="{url(item["legacyGuideUrl"])}">これまでの計算記録で続ける方へ</a>'
-    return f'''      <article class="material-card" data-tone="{tone(item)}"{attr}>
-        <div class="card-top">{icon}<button type="button" class="favorite-button" data-enhance data-favorite="{material_id}" aria-pressed="false" aria-label="{name}をお気に入りに登録"><i class="bookmark" aria-hidden="true"></i><span data-favorite-label>お気に入り</span></button></div>
+    content = f'''        <div class="card-top">{icon}<button type="button" class="favorite-button" data-enhance data-favorite="{material_id}" aria-pressed="false" aria-label="{name}をお気に入りに登録"><i class="bookmark" aria-hidden="true"></i><span data-favorite-label>お気に入り</span></button></div>
         <div class="card-meta"><span>{subject}</span><span>{grades}</span></div><h3>{name}</h3><p class="card-description">{escape(item["description"])}</p>
-        <p class="audience">{audiences}</p><div class="card-actions">{launch_link(item)}{guide_link(item)}</div>{legacy}
+        <p class="audience">{audiences}</p><div class="card-actions">{launch_link(item)}{guide_link(item)}</div>{legacy}'''
+    demo_class = ""
+    if demo:
+        demo_class = " has-demo"
+        content = f'<div class="card-main">{content.strip()}</div>{demo_player(demo)}'
+    return f'''      <article class="material-card{demo_class}" data-tone="{tone(item)}"{attr}>
+{content}
       </article>'''
 
 
@@ -127,13 +215,14 @@ def news_rows(items):
     def event_date(item):
         return max(item.get("updatedOn") or "", item.get("publishedOn") or "")
     rows = []
-    for item in sorted(items, key=event_date, reverse=True):
+    dated = sorted((item for item in items if event_date(item)), key=event_date, reverse=True)
+    for item in dated[:NEWS_LIMIT]:
         latest = event_date(item)
-        if not latest:
-            continue
         label = "更新" if latest == item.get("updatedOn") else "公開"
+        change = item.get("changeSummary")
+        summary = f"<p>{escape(change)}</p>" if change else ""
         rows.append(f'''      <li class="update-entry"><div class="update-date"><time datetime="{latest}">{latest.replace("-", ".")}</time><span>{label}</span></div>
-        <div class="update-copy"><h3>{escape(item["name"])}</h3><p>{escape(item["changeSummary"])}</p></div>
+        <div class="update-copy"><h3>{escape(item["name"])}</h3>{summary}</div>
         <div class="update-actions">{launch_link(item)}{guide_link(item)}</div></li>''')
     return "\n".join(rows) or "<li>新着・更新情報は準備中です。</li>"
 
@@ -142,8 +231,9 @@ def options(values):
     return "".join(f'<option value="{escape(str(value))}">{escape(label)}</option>' for value, label in values)
 
 
-def generate(catalog):
+def build_pages(catalog):
     items = published_items(catalog)
+    demos = collect_demos(catalog, items)
     quick = sorted((i for i in items if i.get("quickOrder") is not None), key=lambda i: i["quickOrder"])
     seasonal = sorted((i for i in items if i.get("seasonalFeature")), key=lambda i: i["seasonalFeature"]["priority"])
     recommended = [i for i in items if i["recommended"]]
@@ -155,9 +245,12 @@ def generate(catalog):
         css, symbol = SUBJECT_STYLES.get(subject, ("other", "•"))
         label = escape(subject)
         shortcut_links.append(f'<button type="button" data-shortcut="subject" data-value="{label}" aria-pressed="false"><b class="topic {css}" aria-hidden="true">{symbol}</b>{label}</button>')
-    grades = [(n, f"小学{n}年") for n in range(1, 7)]
-    grade_links = [f'<button type="button" data-shortcut="grade" data-value="{n}" aria-label="小{n}の教材" aria-pressed="false">小{n}</button>' for n, _ in grades]
-    browser_items = [{k: i[k] for k in BROWSER_FIELDS if k in i} for i in items]
+    browser_items = [browser_item(item) for item in items]
+    grades = [(n, f"小学{n}年") for n in GRADE_NUMBERS]
+    grade_links = [f'<button type="button" data-shortcut="grade" data-value="{n}" aria-label="小{n}の教材" aria-pressed="false">小{n}</button>' for n in GRADE_NUMBERS]
+    if any(has_unspecified_grade(item) for item in browser_items):
+        grades.append(("unspecified", "学年指定なし"))
+        grade_links.append('<button type="button" data-shortcut="grade" data-value="unspecified" aria-pressed="false">学年指定なし</button>')
     # Script-data serialization must preserve Japanese text and escape HTML end tags.
     payload = json.dumps({"items": browser_items}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     quick_links = "\n".join(quick_link(i) for i in quick[:3])
@@ -166,21 +259,29 @@ def generate(catalog):
                      '<article class="featured winter" data-season-fallback><div class="feature-content"><h2>教材の使い方</h2>'
                      '<p>家庭での学び方を、保護者向けの教材案内で紹介しています。</p><a class="how" href="https://manabitane.jp/guide/">教材案内を見る</a></div></article>')
     template = Template((PORTAL / "_home.html").read_text(encoding="utf-8"))
-    return template.substitute(
+    homepage = template.substitute(
         quick_shelf=quick_shelf,
         seasonal_features="\n".join(feature(i, True) for i in seasonal),
         seasonal_fallback=default_panel,
         subject_shortcuts="\n".join(shortcut_links), grade_shortcuts="\n".join(grade_links),
-        recommended_cards="\n".join(card(i, in_catalog=False) for i in recommended) or "<p>おすすめの教材は準備中です。</p>",
-        update_rows=news_rows(items), all_cards="\n".join(card(i, in_catalog=True) for i in items),
+        recommended_cards="\n".join(card(i, in_catalog=False, demo=demos.get(i["appUrl"])) for i in recommended) or "<p>おすすめの教材は準備中です。</p>",
+        update_rows=news_rows(items), all_cards="\n".join(card(i, in_catalog=True, demo=demos.get(i["appUrl"])) for i in items),
         subject_options=options((s, s) for s in subjects), grade_options=options(grades),
         audience_options=options((a, a + "向け") for a in AUDIENCES),
         total=len(items), public_json=payload,
         empty_text=("条件に合う教材がありません。キーワードや絞り込み条件を変えてみてください。"
                     if items else "掲載する教材を準備しています。"),
     )
+    manifest = {"items": [{"appUrl": app_url, "demo": demo} for app_url, demo in demos.items()]}
+    return homepage, manifest
+
+
+def generate(catalog):
+    return build_pages(catalog)[0]
 
 
 if __name__ == "__main__":
     data = json.loads((PORTAL / "_catalog.json").read_text(encoding="utf-8"))
-    (PORTAL.parent / "index.html").write_text(generate(data), encoding="utf-8")
+    homepage, manifest = build_pages(data)
+    (PORTAL.parent / "index.html").write_text(homepage, encoding="utf-8")
+    (PORTAL / "demo-media.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
