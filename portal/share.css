@@ -1,0 +1,93 @@
+:root {
+  --mb-share-paper: #fffdf8;
+  --mb-share-ink: #493a31;
+  --mb-share-border: #81756a;
+  --mb-share-focus: #91450d;
+  --mb-share-height: 44px;
+  --mb-share-font: .875rem;
+  --mb-share-gap: .45rem;
+  --mb-share-inset: .7rem;
+  --mb-share-radius: .2rem;
+  --mb-share-icon: 1.05rem;
+  --mb-share-line: 1px;
+  --mb-share-focus-line: 3px;
+  --mb-share-zero: 0;
+  --mb-share-glyph: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 15V3m-4 4 4-4 4 4M6 11H4v10h16V11h-2'/%3E%3C/svg%3E");
+  --mb-copy-glyph: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linejoin='round'%3E%3Crect x='8' y='8' width='12' height='13' rx='1'/%3E%3Cpath d='M15 8V3H3v13h5'/%3E%3C/svg%3E");
+}
+button.mb-share[hidden] { display: none !important; }
+button.mb-share {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--mb-share-gap);
+  width: auto;
+  max-width: 100%;
+  min-height: var(--mb-share-height);
+  padding: var(--mb-share-gap) var(--mb-share-inset);
+  border: var(--mb-share-line) solid var(--mb-share-border);
+  border-radius: var(--mb-share-radius);
+  background: var(--mb-share-paper);
+  color: var(--mb-share-ink);
+  box-shadow: none;
+  font: 600 var(--mb-share-font)/1.4 system-ui, sans-serif;
+  text-align: start;
+  cursor: pointer;
+}
+button.mb-share::before {
+  content: "";
+  display: inline-block;
+  flex: none;
+  inline-size: var(--mb-share-icon);
+  block-size: var(--mb-share-icon);
+  background-color: currentColor;
+  -webkit-mask: var(--mb-share-glyph) center / contain no-repeat;
+  mask: var(--mb-share-glyph) center / contain no-repeat;
+}
+button.mb-share[data-share-mode="copy"]::before {
+  -webkit-mask-image: var(--mb-copy-glyph);
+  mask-image: var(--mb-copy-glyph);
+}
+button.mb-share:focus-visible, .mb-share-feedback input:focus-visible {
+  outline: var(--mb-share-focus-line) solid var(--mb-share-focus);
+  outline-offset: var(--mb-share-line);
+  box-shadow: 0 0 0 var(--mb-share-line) var(--mb-share-paper);
+}
+.mb-share-feedback {
+  box-sizing: border-box;
+  flex: 1 1 100%;
+  max-width: 100%;
+  min-width: var(--mb-share-zero);
+  padding: var(--mb-share-inset);
+  border-inline-start: var(--mb-share-focus-line) solid var(--mb-share-border);
+  background: var(--mb-share-paper);
+  color: var(--mb-share-ink);
+  font: 400 var(--mb-share-font)/1.65 system-ui, sans-serif;
+  text-align: start;
+}
+.mb-share-feedback input {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  min-width: var(--mb-share-zero);
+  min-height: var(--mb-share-height);
+  margin-block-start: var(--mb-share-gap);
+  padding: var(--mb-share-gap);
+  background: var(--mb-share-paper);
+  color: var(--mb-share-ink);
+  border: var(--mb-share-line) solid var(--mb-share-border);
+  border-radius: var(--mb-share-radius);
+  font: inherit;
+}
+.mb-share-sr {
+  position: absolute;
+  width: var(--mb-share-line);
+  height: var(--mb-share-line);
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media print {
+  button.mb-share, .mb-share-feedback, .mb-share-sr { display: none; }
+}

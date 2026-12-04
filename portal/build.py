@@ -155,6 +155,18 @@ def guide_link(item):
     return f'<a class="how" href="{url(item["guideUrl"])}" aria-label="{escape(item["name"])}の使い方を見る">使い方を見る</a>'
 
 
+def material_actions(item):
+    target = item.get("shareUrl", item["appUrl"])
+    if target.startswith("/") and not target.startswith("//"):
+        target = "https://manabitane.jp" + target
+    share_url = escape(demo_app_url(target))
+    title = escape(item["name"])
+    share = (f'<button type="button" class="mb-share" data-share-url="{share_url}" '
+             f'data-share-title="{title}" data-share-kind="material" aria-label="この教材を共有（{title}）" '
+             f'hidden>この教材を共有</button>')
+    return launch_link(item) + guide_link(item) + share
+
+
 def quick_link(item):
     icon = image_tag(item["images"][0], 36)
     label = escape(item.get("quickLabel") or item["name"])
@@ -184,7 +196,7 @@ def feature(item, seasonal):
         illustration = image_tag(item["images"][0], 192, css="winter-art feature-icon")
     return f'''      <article class="featured winter" {attributes}>
         <div class="feature-content"><p class="season">{heading}</p><h2>{escape(item["name"])}</h2>
-          <p>{desc}</p><div class="primary-actions">{launch_link(item)}{guide_link(item)}</div>
+          <p>{desc}</p><div class="primary-actions">{material_actions(item)}</div>
         </div>{illustration}
       </article>'''
 
@@ -209,7 +221,7 @@ def card(item, *, in_catalog, demo=None):
         legacy = f'<a class="legacy" href="{url(item["legacyGuideUrl"])}">これまでの計算記録で続ける方へ</a>'
     content = f'''        <div class="card-top">{icon}<button type="button" class="favorite-button" data-enhance data-favorite="{material_id}" aria-pressed="false" aria-label="{name}をお気に入りに登録"><i class="bookmark" aria-hidden="true"></i><span data-favorite-label>お気に入り</span></button></div>
         <div class="card-meta"><span>{subject}</span><span>{grades}</span></div><h3>{name}</h3><p class="card-description">{escape(item["description"])}</p>
-        <p class="audience">{audiences}</p><div class="card-actions">{launch_link(item)}{guide_link(item)}</div>{legacy}'''
+        <p class="audience">{audiences}</p><div class="card-actions">{material_actions(item)}</div>{legacy}'''
     demo_class = ""
     if demo:
         demo_class = " has-demo"
@@ -231,7 +243,7 @@ def news_rows(items):
         summary = f"<p>{escape(change)}</p>" if change else ""
         rows.append(f'''      <li class="update-entry"><div class="update-date"><time datetime="{latest}">{latest.replace("-", ".")}</time><span>{label}</span></div>
         <div class="update-copy"><h3>{escape(item["name"])}</h3>{summary}</div>
-        <div class="update-actions">{launch_link(item)}{guide_link(item)}</div></li>''')
+        <div class="update-actions">{material_actions(item)}</div></li>''')
     return "\n".join(rows) or "<li>新着・更新情報は準備中です。</li>"
 
 
@@ -342,7 +354,7 @@ def student_card(item, demo):
         <div class="student-card-heading">{icon}<div><p class="student-subject">{escape("・".join(item["subjects"]))}</p><h3>{name}</h3></div></div>
         <p class="student-description">{escape(student["description"])}</p>
         <ul class="student-stages" aria-label="対象"> {tags}</ul>{uses}
-        <div class="card-actions">{launch_link(item)}{guide_link(item)}</div>
+        <div class="card-actions">{material_actions(item)}</div>
       </div>{demo_player(demo) if demo else ""}
     </article>'''
 
@@ -373,6 +385,25 @@ def generate(catalog):
     return build_pages(catalog)[0]
 
 
+def sync_concept_share():
+    """Keep the downloadable concept page self-contained using the portal's shared controls."""
+    path = PORTAL.parent / "concept/index.html"
+    original = path.read_text(encoding="utf-8")
+    page = original
+    for tag, asset in (("style", "share.css"), ("script", "share.js")):
+        start, end = f"<{tag} data-embedded-share>", f"</{tag}>"
+        if page.count(start) != 1:
+            raise ValueError(f"Expected one embedded {asset} in {path}")
+        before, _, contents = page.partition(start)
+        _, closing, after = contents.partition(end)
+        if not closing:
+            raise ValueError(f"Missing {end} for {asset}")
+        source = (PORTAL / asset).read_text(encoding="utf-8").rstrip()
+        page = f"{before}{start}\n{source}\n{end}{after}"
+    if page != original:
+        path.write_text(page, encoding="utf-8")
+
+
 if __name__ == "__main__":
     data = json.loads((PORTAL / "_catalog.json").read_text(encoding="utf-8"))
     items = published_items(data)
@@ -384,3 +415,4 @@ if __name__ == "__main__":
     student_directory = PORTAL.parent / "learn"
     student_directory.mkdir(exist_ok=True)
     (student_directory / "index.html").write_text(student_page, encoding="utf-8")
+    sync_concept_share()
