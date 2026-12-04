@@ -93,7 +93,12 @@
       ],
       "quickLabel": "なわとび",
       "quickOrder": 1,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/nawatobi-card.mp4",
+        "poster": "/portal/assets/demos/nawatobi-card.webp",
+        "label": "なわとび20回を記録し、練習日と記録を確認する"
+      }
     },
     {
       "id": "keisan-no-hoshi",
@@ -176,7 +181,12 @@
       ],
       "quickLabel": "けいさん",
       "quickOrder": 2,
-      "legacyGuideUrl": "https://manabitane.jp/guide/keisan-no-hoshi/#existing-record"
+      "legacyGuideUrl": "https://manabitane.jp/guide/keisan-no-hoshi/#existing-record",
+      "demo": {
+        "src": "/portal/assets/demos/keisan-no-hoshi.mp4",
+        "poster": "/portal/assets/demos/keisan-no-hoshi.webp",
+        "label": "たしざんの星で問題を解き、正解を確かめる"
+      }
     },
     {
       "id": "todofuken",
@@ -251,7 +261,12 @@
       ],
       "quickLabel": "都道府県",
       "quickOrder": 3,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/todofuken.mp4",
+        "poster": "/portal/assets/demos/todofuken.webp",
+        "label": "地方別パズルで栃木県のピースを関東地図にはめる"
+      }
     },
     {
       "id": "sekaiisan",
@@ -328,7 +343,1980 @@
       },
       "quickLabel": null,
       "quickOrder": null,
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/sekaiisan.mp4",
+        "poster": "/portal/assets/demos/sekaiisan.webp",
+        "label": "自然遺産の知床を選んで、特徴と札幌からの距離を調べる"
+      }
+    },
+    {
+      "id": "kotoba-no-tane",
+      "name": "ことばのたね",
+      "description": "漢字と熟語を選んで、なぞり書きや読み書きテストを作れます。学年に合わせて印刷やPDF保存ができます。",
+      "subjects": [
+        "国語",
+        "授業支援"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小1〜6",
+      "audiences": [
+        "家庭",
+        "先生"
+      ],
+      "appUrl": "https://manabitane.jp/kotoba-no-tane/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "https://manabitane.jp/kotoba-no-tane/favicon.svg",
+          "alt": "ことばのたねの本と芽のアイコン",
+          "sourceUrl": "https://manabitane.jp/kotoba-no-tane/favicon.svg"
+        }
+      ],
+      "aliases": [
+        "ことばのたね",
+        "漢字・熟語プリントメーカー",
+        "かんじ",
+        "漢字練習",
+        "語彙",
+        "書き取り",
+        "プリント"
+      ],
+      "publishedOn": null,
+      "updatedOn": null,
+      "changeSummary": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "まなびたね制作・配当学年・辞書利用時の通信・EDRDGライセンス",
+          "url": "https://github.com/Kou-no1/kotoba-no-tane/blob/0cb4791aefcae16aba017afd878260f3ce99343e/README.md"
+        },
+        {
+          "label": "教材作成画面の氏名欄は印刷用の空欄、先生・保護者向けの確認案内",
+          "url": "https://github.com/Kou-no1/kotoba-no-tane/blob/0cb4791aefcae16aba017afd878260f3ce99343e/index.html#L57-L89"
+        },
+        {
+          "label": "公式配布のブランドアイコン",
+          "url": "https://github.com/Kou-no1/kotoba-no-tane/blob/0cb4791aefcae16aba017afd878260f3ce99343e/favicon.svg"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/kotoba-no-tane.mp4",
+        "poster": "/portal/assets/demos/kotoba-no-tane.webp",
+        "label": "「星」を選び、なぞり書きの練習用紙を作る操作例"
+      }
+    },
+    {
+      "id": "kanken",
+      "name": "漢検 まなび帖",
+      "description": "4〜10級の漢字を、読みや書き取りのドリルで練習します。5〜10級の練習検定は、小学校の各学年の復習に使えます。",
+      "subjects": [
+        "国語"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小1〜6・4級にも対応",
+      "audiences": [
+        "家庭"
+      ],
+      "appUrl": "https://manabitane.jp/kanken/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "screenshot",
+          "path": "/portal/assets/kanken-screen.webp",
+          "alt": "最初に表示される称号の「初」の印",
+          "sourceUrl": "https://manabitane.jp/kanken/"
+        }
+      ],
+      "aliases": [
+        "漢検まなび帖",
+        "かんけん",
+        "漢字",
+        "漢字検定",
+        "書き取り",
+        "漢検4級",
+        "漢検5級",
+        "漢検6級",
+        "漢検7級",
+        "漢検8級",
+        "漢検9級",
+        "漢検10級"
+      ],
+      "publishedOn": null,
+      "updatedOn": null,
+      "changeSummary": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "作者の設計、対象級・学年、練習検定の完成範囲、基本の端末内利用",
+          "url": "https://github.com/Kou-no1/kanken/blob/48150dc369a7d98901233b796b0c0497653079ec/README.md#L1-L56"
+        },
+        {
+          "label": "問題文と図版の扱い、辞書由来の教材データの出典とライセンス",
+          "url": "https://github.com/Kou-no1/kanken/blob/48150dc369a7d98901233b796b0c0497653079ec/ATTRIBUTION.md"
+        },
+        {
+          "label": "任意の保護者レポートは本人の氏名・メールを送らず初期のURLは空",
+          "url": "https://github.com/Kou-no1/kanken/blob/48150dc369a7d98901233b796b0c0497653079ec/js/views/settings.js#L88-L91"
+        },
+        {
+          "label": "アプリが描く称号の印。画像は一般公開画面の部分キャプチャ",
+          "url": "https://github.com/Kou-no1/kanken/blob/48150dc369a7d98901233b796b0c0497653079ec/js/views/home.js#L99-L107"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/kanken.mp4",
+        "poster": "/portal/assets/demos/kanken.webp",
+        "label": "漢検10級の漢字を手書きし、お手本と重ねて確かめる操作例"
+      }
+    },
+    {
+      "id": "yoyaku-navi",
+      "name": "要約ナビ",
+      "description": "書き下ろしの文章から大事な文を選んで、短い要約にまとめます。5つのステップをたどって練習できます。",
+      "subjects": [
+        "国語"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "学年指定なし",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/yoyaku-navi/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "screenshot",
+          "path": "/portal/assets/yoyaku-navi-screen.webp",
+          "alt": "要約ナビの文章選択画面のタイトル",
+          "sourceUrl": "https://manabitane.jp/yoyaku-navi/"
+        }
+      ],
+      "aliases": [
+        "ようやく",
+        "ようやくナビ",
+        "読む",
+        "要点",
+        "読解"
+      ],
+      "publishedOn": null,
+      "updatedOn": null,
+      "changeSummary": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "作者が書き下ろした練習文と要約例",
+          "url": "https://github.com/Kou-no1/yoyaku-navi/blob/e3bd4e6bd799f4b87fc3af496ea3c38798f6d85e/index.html#L47-L63"
+        },
+        {
+          "label": "5ステップ・難度別の選択と授業中の文章利用の案内",
+          "url": "https://github.com/Kou-no1/yoyaku-navi/blob/e3bd4e6bd799f4b87fc3af496ea3c38798f6d85e/index.html#L1442-L1483"
+        },
+        {
+          "label": "印刷用の任意の名前と文章は画面内の状態として処理",
+          "url": "https://github.com/Kou-no1/yoyaku-navi/blob/e3bd4e6bd799f4b87fc3af496ea3c38798f6d85e/index.html#L1518-L1543"
+        },
+        {
+          "label": "公開児童ポータルの国語教材",
+          "url": "https://manabitane.jp/manabinotobira/"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/yoyaku-navi.mp4",
+        "poster": "/portal/assets/demos/yoyaku-navi.webp",
+        "label": "「ツバメのすのひみつ」の中心文を選び、先生のおすすめと比べる操作例"
+      }
+    },
+    {
+      "id": "katachi-no-hoshi",
+      "name": "カタチのほし",
+      "description": "平面のピースを組み合わせたり、立体を回したりして、形や広さ、見え方を確かめます。",
+      "subjects": [
+        "算数"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小1〜6",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/katachi-no-hoshi/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/katachi-no-hoshi-icon.svg",
+          "alt": "三角形を描いたカタチのほしのアイコン",
+          "sourceUrl": "https://github.com/Kou-no1/katachi-no-hoshi/blob/52f9d6cdd58f794b0b1f2dd5d3736fb927bb0ca7/index.html"
+        }
+      ],
+      "aliases": [
+        "かたちのほし",
+        "形の星",
+        "図形",
+        "ずけい",
+        "形遊び",
+        "かたちあそび",
+        "積み木",
+        "面積",
+        "立体",
+        "展開図",
+        "対称",
+        "算数"
+      ],
+      "publishedOn": "2026-10-05",
+      "updatedOn": "2026-12-03",
+      "changeSummary": "図形のタッチ操作と、リンクに付くふりがなを改善。",
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "作者による公開先・内容・氏名不要・端末内の記録",
+          "url": "https://github.com/Kou-no1/katachi-no-hoshi/blob/52f9d6cdd58f794b0b1f2dd5d3736fb927bb0ca7/README.md"
+        },
+        {
+          "label": "小1〜6の学習内容と学年の対応表",
+          "url": "https://github.com/Kou-no1/katachi-no-hoshi/blob/52f9d6cdd58f794b0b1f2dd5d3736fb927bb0ca7/docs/PORTAL.md#L36-L43"
+        },
+        {
+          "label": "自作の幾何アイコンを埋め込んだ配信元HTML",
+          "url": "https://github.com/Kou-no1/katachi-no-hoshi/blob/52f9d6cdd58f794b0b1f2dd5d3736fb927bb0ca7/index.html#L5"
+        },
+        {
+          "label": "独自動画と音声素材の許諾表示",
+          "url": "https://github.com/Kou-no1/katachi-no-hoshi/blob/52f9d6cdd58f794b0b1f2dd5d3736fb927bb0ca7/docs/MOVIES.md"
+        },
+        {
+          "label": "対象リポジトリの最初のPages公開成功",
+          "url": "https://api.github.com/repos/Kou-no1/katachi-no-hoshi/deployments/6848762682/statuses"
+        },
+        {
+          "label": "現行版のPages公開成功",
+          "url": "https://api.github.com/repos/Kou-no1/katachi-no-hoshi/deployments/8246971316/statuses"
+        },
+        {
+          "label": "更新内容を含む配信コミット",
+          "url": "https://github.com/Kou-no1/katachi-no-hoshi/commit/52f9d6cdd58f794b0b1f2dd5d3736fb927bb0ca7"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/katachi-no-hoshi.mp4",
+        "poster": "/portal/assets/demos/katachi-no-hoshi.webp",
+        "label": "三角形を右に一回まわし、点線のお手本と重ねる操作例"
+      }
+    },
+    {
+      "id": "graph-no-tane",
+      "name": "グラフのたね",
+      "description": "調べたいことに合わせて、表・棒・折れ線・円・帯グラフを選び、分かったことを学習シートにまとめます。",
+      "subjects": [
+        "算数"
+      ],
+      "grades": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小3ごろから",
+      "audiences": [
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/graph-no-tane/dist/index.html",
+      "guideUrl": "https://manabitane.jp/graph-no-tane/#%E3%81%99%E3%81%90%E8%A9%A6%E3%81%99",
+      "images": [
+        {
+          "kind": "screenshot",
+          "path": "/portal/assets/graph-no-tane-mark.png",
+          "alt": "グラフのたねの画面にある棒グラフのマーク",
+          "sourceUrl": "https://manabitane.jp/graph-no-tane/dist/index.html"
+        }
+      ],
+      "aliases": [
+        "グラフナビゲーター",
+        "棒グラフ",
+        "折れ線グラフ",
+        "円グラフ",
+        "帯グラフ",
+        "表",
+        "統計",
+        "データの活用"
+      ],
+      "publishedOn": "2026-09-09",
+      "updatedOn": "2026-09-09",
+      "changeSummary": "表とグラフの調査計画画面を更新。",
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "小3ごろからの算数学習、先生向け説明。外部依存なし・作業中はメモリーのみ・ファイル保存",
+          "url": "https://github.com/Kou-no1/graph-no-tane/blob/fe927c774bb0bfdf5f8ef7d1ad171b968cedd489/README.md"
+        },
+        {
+          "label": "公開教材本体。表とグラフづくりの画面を確認",
+          "url": "https://manabitane.jp/graph-no-tane/dist/index.html"
+        },
+        {
+          "label": "教材マークは自作画面のCSS製棒グラフ。教材のHTMLからヘッダー部分を撮影",
+          "url": "https://github.com/Kou-no1/graph-no-tane/blob/fe927c774bb0bfdf5f8ef7d1ad171b968cedd489/dist/index.html"
+        },
+        {
+          "label": "既存先生向けポータルの授業教材リンク",
+          "url": "https://github.com/Kou-no1/apli_portal/blob/29074e71a42ad9ac5013dc18604516db68c1c330/index.html#L597"
+        },
+        {
+          "label": "アプリのPages配信成功（日本時間）",
+          "url": "https://api.github.com/repos/Kou-no1/graph-no-tane/deployments/6344173423/statuses"
+        },
+        {
+          "label": "更新版のPages配信成功（日本時間）",
+          "url": "https://api.github.com/repos/Kou-no1/graph-no-tane/deployments/6344472630/statuses"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/graph-no-tane.mp4",
+        "poster": "/portal/assets/demos/graph-no-tane.webp",
+        "label": "色紙の枚数を表に入力して、三色を棒グラフで比べる操作例"
+      }
+    },
+    {
+      "id": "rekishi-quiz",
+      "name": "れきし人物クイズ",
+      "description": "歴史上の人物をクイズで学び、人物カードで振り返れます。小学6年の基本コースは42人を扱います。",
+      "subjects": [
+        "社会"
+      ],
+      "grades": [
+        6
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小6",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/rekishi-quiz/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "https://manabitane.jp/rekishi-quiz/game/art/mark.svg",
+          "alt": "本と山が描かれた歴史探究手帳の公式アイコン",
+          "sourceUrl": "https://manabitane.jp/rekishi-quiz/game/art/mark.svg"
+        }
+      ],
+      "aliases": [
+        "れきしクイズ",
+        "歴史クイズ",
+        "れきしじんぶつくいず",
+        "歴史探究手帳",
+        "歴史人物"
+      ],
+      "publishedOn": null,
+      "updatedOn": null,
+      "changeSummary": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公式配布元による表題とアイコン指定",
+          "url": "https://github.com/Kou-no1/rekishi-quiz/blob/50bde5a555aa194d26881067c04c73568d483c7e/index.html"
+        },
+        {
+          "label": "本人制作リポジトリの幾何学図形によるアイコン（肖像画像を使わない）",
+          "url": "https://github.com/Kou-no1/rekishi-quiz/blob/50bde5a555aa194d26881067c04c73568d483c7e/game/art/mark.svg"
+        },
+        {
+          "label": "小6基本42人・コース選択",
+          "url": "https://github.com/Kou-no1/rekishi-quiz/blob/50bde5a555aa194d26881067c04c73568d483c7e/game/app.js#L437"
+        },
+        {
+          "label": "個別の探究員名は端末に保存。名簿入力を求めない",
+          "url": "https://github.com/Kou-no1/rekishi-quiz/blob/50bde5a555aa194d26881067c04c73568d483c7e/game/app.js#L679"
+        },
+        {
+          "label": "プロフィールと記録の読込・保存",
+          "url": "https://github.com/Kou-no1/rekishi-quiz/blob/50bde5a555aa194d26881067c04c73568d483c7e/game/core.js#L197"
+        },
+        {
+          "label": "児童向け公式掲載名「れきしクイズ」",
+          "url": "https://github.com/Kou-no1/manabinotobira/blob/5560fa0fcef17a0b04922ad2a20fd43eede5a78f/index.html#L602"
+        },
+        {
+          "label": "授業向け公式掲載",
+          "url": "https://github.com/Kou-no1/apli_portal/blob/29074e71a42ad9ac5013dc18604516db68c1c330/index.html#L513"
+        }
+      ],
+      "subjectGrades": {
+        "社会": [
+          6
+        ]
+      },
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/rekishi-quiz.mp4",
+        "poster": "/portal/assets/demos/rekishi-quiz.webp",
+        "label": "織田信長の説明を読み、人物クイズで答えと解説を確かめる"
+      }
+    },
+    {
+      "id": "chizukigo",
+      "name": "地図記号クイズ",
+      "description": "地図記号を見て名前を選んだり、名前から記号を探したりして、地図の読み方を練習します。",
+      "subjects": [
+        "社会"
+      ],
+      "grades": [
+        3,
+        4
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小3・4",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/chizukigo/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "screenshot",
+          "path": "/portal/assets/chizukigo-title.webp",
+          "alt": "地図記号クイズのタイトル画面",
+          "sourceUrl": "https://manabitane.jp/chizukigo/"
+        }
+      ],
+      "aliases": [
+        "ちずきごう",
+        "地図記号",
+        "地図の読み方",
+        "地図の記号"
+      ],
+      "publishedOn": null,
+      "updatedOn": null,
+      "changeSummary": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公式単一HTML。小学3・4年向け、記号をもとに独自に描き起こしたSVG、名前入力のない2つの選択問題、公開・撮影元",
+          "url": "https://github.com/Kou-no1/chizukigo/blob/669ecf33837c75a6cd85882ef0230b24163a9bd0/index.html"
+        },
+        {
+          "label": "授業向けの公式掲載",
+          "url": "https://github.com/Kou-no1/apli_portal/blob/29074e71a42ad9ac5013dc18604516db68c1c330/index.html#L497"
+        },
+        {
+          "label": "児童向けの公式掲載",
+          "url": "https://github.com/Kou-no1/manabinotobira/blob/5560fa0fcef17a0b04922ad2a20fd43eede5a78f/index.html#L595"
+        },
+        {
+          "label": "公式画面のタイトル部分を採録。記号の出典は本体に記載",
+          "url": "https://github.com/Kou-no1/chizukigo/blob/669ecf33837c75a6cd85882ef0230b24163a9bd0/index.html#L449"
+        }
+      ],
+      "subjectGrades": {
+        "社会": [
+          3,
+          4
+        ]
+      },
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/chizukigo.mp4",
+        "poster": "/portal/assets/demos/chizukigo.webp",
+        "label": "郵便局の地図記号を見て名前を答え、意味を確かめる"
+      }
+    },
+    {
+      "id": "shakai-journey",
+      "name": "時空社会御朱印帳",
+      "description": "学年に合わせて地図の駅を巡り、社会の問題に答えます。産業や歴史を学びながら御朱印を集められます。",
+      "subjects": [
+        "社会"
+      ],
+      "grades": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小3〜6",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/shakai-journey/shakai-quest/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/shakai-journey-icon.png",
+          "alt": "朱色の丸い印を描いた時空社会御朱印帳のアイコン",
+          "sourceUrl": "https://manabitane.jp/shakai-journey/shakai-quest/"
+        }
+      ],
+      "aliases": [
+        "じくうしゃかいごしゅいんちょう",
+        "御朱印帳",
+        "社会のクイズ",
+        "社会のRPG"
+      ],
+      "publishedOn": null,
+      "updatedOn": null,
+      "changeSummary": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "配布元の対象学年・単元・特長・査読の範囲（3・4年は初版）",
+          "url": "https://github.com/Kou-no1/shakai-journey/blob/90a4420ee97235840571b316895e73997f19e383/README.md"
+        },
+        {
+          "label": "表示・保護者レポートと同ファイルに含まれる自作図形のアプリアイコン",
+          "url": "https://github.com/Kou-no1/shakai-journey/blob/90a4420ee97235840571b316895e73997f19e383/shakai-quest/index.html"
+        },
+        {
+          "label": "進捗・設定の保存はブラウザーのlocalStorage。利用者の操作でバックアップを出力",
+          "url": "https://github.com/Kou-no1/shakai-journey/blob/90a4420ee97235840571b316895e73997f19e383/shakai-quest/js/save-manager.js"
+        },
+        {
+          "label": "児童向け公式入口と配信パス",
+          "url": "https://github.com/Kou-no1/manabinotobira/blob/5560fa0fcef17a0b04922ad2a20fd43eede5a78f/index.html#L609"
+        },
+        {
+          "label": "授業向けの公式掲載",
+          "url": "https://github.com/Kou-no1/apli_portal/blob/29074e71a42ad9ac5013dc18604516db68c1c330/index.html#L505"
+        }
+      ],
+      "subjectGrades": {
+        "社会": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/shakai-journey.mp4",
+        "poster": "/portal/assets/demos/shakai-journey.webp",
+        "label": "にっぽんスタート駅で国土の問いに答え、解説を読む"
+      }
+    },
+    {
+      "id": "science-rpg",
+      "name": "リカ・クエスト",
+      "description": "学年ごとの理科の問題に答えて冒険します。洞窟で練習したり、研究ノートから間違えた問題に再挑戦したりできます。",
+      "subjects": [
+        "理科"
+      ],
+      "grades": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小3〜6",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/science-RPG/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "screenshot",
+          "path": "/portal/assets/science-rpg-mark.webp",
+          "alt": "リカ・クエストの画面に表示される「RQ」マーク",
+          "sourceUrl": "https://manabitane.jp/science-RPG/"
+        }
+      ],
+      "aliases": [
+        "サイエンス・クエスト",
+        "理科クエスト",
+        "りかくえすと",
+        "理科RPG",
+        "理科クイズ",
+        "洞窟",
+        "復習",
+        "理科の問題"
+      ],
+      "publishedOn": null,
+      "updatedOn": "2026-11-21",
+      "changeSummary": "主人公リツの立ち姿を更新。",
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "作者のオリジナル教材・教科書素材不使用・対象学年と端末内保存",
+          "url": "https://github.com/Kou-no1/science-RPG/blob/ee90b277c1631624d0fe5c4101272d140615bec9/README.md"
+        },
+        {
+          "label": "キャプチャしたRQマークのHTML定義",
+          "url": "https://github.com/Kou-no1/science-RPG/blob/ee90b277c1631624d0fe5c4101272d140615bec9/index.html#L12-L18"
+        },
+        {
+          "label": "児童用学習アプリ集での公開案内",
+          "url": "https://manabitane.jp/manabinotobira/"
+        },
+        {
+          "label": "現行版のPages公開成功",
+          "url": "https://api.github.com/repos/Kou-no1/science-RPG/deployments/7961588321/statuses"
+        },
+        {
+          "label": "更新内容を含む配信コミット",
+          "url": "https://github.com/Kou-no1/science-RPG/commit/ee90b277c1631624d0fe5c4101272d140615bec9"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/science-rpg.mp4",
+        "poster": "/portal/assets/demos/science-rpg.webp",
+        "label": "春の生き物の洞窟で観察の問いに答え、解説を読む"
+      }
+    },
+    {
+      "id": "tsukinokatachi",
+      "name": "月のかたちシミュレーター",
+      "description": "月を動かして太陽の方向を変え、地球から見える形を比べます。「今夜の月」では今日の見え方も確認できます。",
+      "subjects": [
+        "理科"
+      ],
+      "grades": [
+        6
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小6",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/tsukinokatachi/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "https://manabitane.jp/tsukinokatachi/assets/orbit.svg",
+          "alt": "月と軌道を描いたシミュレーターのアイコン",
+          "sourceUrl": "https://manabitane.jp/tsukinokatachi/assets/orbit.svg"
+        }
+      ],
+      "aliases": [
+        "月の形",
+        "つきのかたち",
+        "月と太陽",
+        "月の満ち欠け",
+        "月の見え方",
+        "新月",
+        "半月",
+        "満月",
+        "月齢"
+      ],
+      "publishedOn": "2026-11-30",
+      "updatedOn": "2026-12-01",
+      "changeSummary": "発展教材「金星の満ち欠け」に字幕付きの操作案内を追加。",
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公開先・小6理科・教材の動作・素材別のクレジット",
+          "url": "https://github.com/Kou-no1/tsukinokatachi/blob/7eb2b5dc31a31498709d6564f399306469419f08/README.md"
+        },
+        {
+          "label": "配信元が図形で描いたアプリアイコン",
+          "url": "https://github.com/Kou-no1/tsukinokatachi/blob/7eb2b5dc31a31498709d6564f399306469419f08/dist/assets/orbit.svg"
+        },
+        {
+          "label": "学年・公開画面の案内",
+          "url": "https://github.com/Kou-no1/tsukinokatachi/blob/7eb2b5dc31a31498709d6564f399306469419f08/dist/index.html"
+        },
+        {
+          "label": "対象リポジトリの最初のPages公開成功",
+          "url": "https://api.github.com/repos/Kou-no1/tsukinokatachi/deployments/8159909541/statuses"
+        },
+        {
+          "label": "現行版のPages公開成功",
+          "url": "https://api.github.com/repos/Kou-no1/tsukinokatachi/deployments/8190098386/statuses"
+        },
+        {
+          "label": "更新内容を含む配信コミット",
+          "url": "https://github.com/Kou-no1/tsukinokatachi/commit/7eb2b5dc31a31498709d6564f399306469419f08"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/tsukinokatachi.mp4",
+        "poster": "/portal/assets/demos/tsukinokatachi.webp",
+        "label": "月の位置を変えて上弦の半月・満月・下弦の半月の光り方を比べる"
+      }
+    },
+    {
+      "id": "detective-science",
+      "name": "理科捜査局",
+      "description": "実験データの中から手がかりを選び、証拠に合う結論を考えます。5年生・6年生の理科の単元から事件を選べます。",
+      "subjects": [
+        "理科"
+      ],
+      "grades": [
+        5,
+        6
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小5・6",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/detective-science/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "screenshot",
+          "path": "/portal/assets/detective-science-screen.webp",
+          "alt": "実画面の見出し「理科の『なぜ？』を推理で解き明かせ！」",
+          "sourceUrl": "https://manabitane.jp/detective-science/"
+        }
+      ],
+      "aliases": [
+        "りかそうさきょく",
+        "理科探偵",
+        "推理",
+        "実験",
+        "考察",
+        "証拠",
+        "謎解き",
+        "手がかり"
+      ],
+      "publishedOn": null,
+      "updatedOn": "2026-07-08",
+      "changeSummary": "単元のメニューを折りたためるように更新。",
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公開画面・対象学年と教材自身の見出しを含むソース",
+          "url": "https://github.com/Kou-no1/detective-science/blob/2303fd367a3d63b27b73c3ac2c4ff5b321b0dc01/index.html#L226-L273"
+        },
+        {
+          "label": "作者のHTMLに定義される事件と選択肢",
+          "url": "https://github.com/Kou-no1/detective-science/blob/2303fd367a3d63b27b73c3ac2c4ff5b321b0dc01/index.html#L680-L716"
+        },
+        {
+          "label": "得点と解決済みIDのローカル保存",
+          "url": "https://github.com/Kou-no1/detective-science/blob/2303fd367a3d63b27b73c3ac2c4ff5b321b0dc01/index.html#L11269-L11290"
+        },
+        {
+          "label": "児童用学習アプリ集での公開案内",
+          "url": "https://manabitane.jp/manabinotobira/"
+        },
+        {
+          "label": "現行版のPages公開成功",
+          "url": "https://api.github.com/repos/Kou-no1/detective-science/deployments/5353346210/statuses"
+        },
+        {
+          "label": "更新内容を含む配信コミット",
+          "url": "https://github.com/Kou-no1/detective-science/commit/2303fd367a3d63b27b73c3ac2c4ff5b321b0dc01"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/detective-science.mp4",
+        "poster": "/portal/assets/demos/detective-science.webp",
+        "label": "空の様子の証拠から雲と天気の関係を推理して事件を解決する"
+      }
+    },
+    {
+      "id": "enotane",
+      "name": "えのたね",
+      "description": "鉛筆の線や絵の具の混ぜ方をアニメで見て、本物の画材で試せます。図工の表し方を選べる69のレッスン。",
+      "subjects": [
+        "図工"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "小学生・学年指定なし",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/enotane/",
+      "guideUrl": "https://manabitane.jp/enotane/?view=help",
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/enotane-mark.png",
+          "alt": "えのたねの芽のアイコン",
+          "sourceUrl": "https://manabitane.jp/enotane/"
+        }
+      ],
+      "aliases": [
+        "絵のたね",
+        "図画工作",
+        "えのぐ",
+        "水彩",
+        "クレヨン",
+        "えんぴつ",
+        "お絵描き",
+        "アート"
+      ],
+      "publishedOn": "2026-10-22",
+      "updatedOn": null,
+      "changeSummary": "図工の69レッスンを公開。",
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公開先・小学生と初心者向けの図工教材・オリジナル作例・個人用スタンプと授業モード",
+          "url": "https://github.com/Kou-no1/enotane/blob/5e8405d647f5e3e10158d0e5e1e454845e6f7db8/README.md"
+        },
+        {
+          "label": "実画面の使い方と記録。教材IDだけを持つ授業セットURL",
+          "url": "https://manabitane.jp/enotane/?view=help"
+        },
+        {
+          "label": "ブラウザー内の進捗・設定の保存",
+          "url": "https://github.com/Kou-no1/enotane/blob/5e8405d647f5e3e10158d0e5e1e454845e6f7db8/src/store/progress.ts"
+        },
+        {
+          "label": "掲載画像の原本。公式ページのオリジナルの芽のファビコンをPNG化",
+          "url": "https://github.com/Kou-no1/enotane/blob/5e8405d647f5e3e10158d0e5e1e454845e6f7db8/index.html"
+        },
+        {
+          "label": "アプリのPages配信成功（日本時間）",
+          "url": "https://api.github.com/repos/Kou-no1/enotane/deployments/7246201933/statuses"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/enotane.mp4",
+        "poster": "/portal/assets/demos/enotane.webp",
+        "label": "えのたねで水の量を変え、青い絵の具の濃さや線を比べる"
+      }
+    },
+    {
+      "id": "recorder-quest",
+      "name": "リコーダークエスト",
+      "description": "ジャーマン式ソプラノリコーダーの指づかいを図で確かめ、お手本の電子音に合わせて短いフレーズを練習。",
+      "subjects": [
+        "音楽"
+      ],
+      "grades": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小3〜6",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/recorder-quest/",
+      "guideUrl": "https://manabitane.jp/recorder-quest/#guide",
+      "images": [
+        {
+          "kind": "screenshot",
+          "path": "/portal/assets/recorder-quest-mark.png",
+          "alt": "リコーダークエストの画面にある音符のマーク",
+          "sourceUrl": "https://manabitane.jp/recorder-quest/"
+        }
+      ],
+      "aliases": [
+        "りこーだー",
+        "ソプラノリコーダー",
+        "器楽",
+        "運指",
+        "音符",
+        "指づかい",
+        "演奏"
+      ],
+      "publishedOn": "2026-09-11",
+      "updatedOn": "2026-09-27",
+      "changeSummary": "楽譜の表示とキーボード操作を改善。",
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "小3〜6対象、個人練習と授業利用、児童名を収集せず端末内に保存、運指図・電子音・独自教材の収録方針",
+          "url": "https://github.com/Kou-no1/recorder-quest/blob/e3fb49a20b70d65bff399422a724d6cc6f8c395d/README.md"
+        },
+        {
+          "label": "授業での使い方と記録の設定",
+          "url": "https://manabitane.jp/recorder-quest/#guide"
+        },
+        {
+          "label": "旋律の照合と収録範囲。現行版では個別の公開条件が未確認の19候補は楽譜・音源を掲載しない",
+          "url": "https://github.com/Kou-no1/recorder-quest/blob/e3fb49a20b70d65bff399422a724d6cc6f8c395d/docs/REVIEW_2026-09-27.md"
+        },
+        {
+          "label": "教材の音符マークは自作画面の文字とCSS。公開アプリの見出しから撮影",
+          "url": "https://github.com/Kou-no1/recorder-quest/blob/e3fb49a20b70d65bff399422a724d6cc6f8c395d/dist/app.js"
+        },
+        {
+          "label": "アプリのPages配信成功（日本時間）",
+          "url": "https://api.github.com/repos/Kou-no1/recorder-quest/deployments/6383439725/statuses"
+        },
+        {
+          "label": "更新版のPages配信成功（日本時間）",
+          "url": "https://api.github.com/repos/Kou-no1/recorder-quest/deployments/6680808070/statuses"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/recorder-quest.mp4",
+        "poster": "/portal/assets/demos/recorder-quest.webp",
+        "label": "リコーダークエストでシ・ラ・ソを選び、押さえる穴を比べる"
+      }
+    },
+    {
+      "id": "nawatobi-counter",
+      "name": "なわとびカウンター",
+      "description": "5分間の前とびを10回ずつ数え、最後に端数を足します。回数と練習した日時を端末に残せます。",
+      "subjects": [
+        "体育"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeScope": "all",
+      "gradeLabel": "小1〜6",
+      "audiences": [
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/nawatobi-counter/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "screenshot",
+          "path": "/portal/assets/nawatobi-counter-screen.webp",
+          "alt": "なわとびカウンターの公開画面にある紫色の縄のマーク",
+          "sourceUrl": "https://manabitane.jp/nawatobi-counter/"
+        }
+      ],
+      "aliases": [
+        "縄跳び",
+        "前跳び",
+        "前とび",
+        "5分間",
+        "体育",
+        "運動",
+        "とんだ回数"
+      ],
+      "publishedOn": null,
+      "updatedOn": null,
+      "changeSummary": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "既存の児童向けポータルでの紹介",
+          "url": "https://github.com/Kou-no1/manabinotobira/blob/5560fa0fcef17a0b04922ad2a20fd43eede5a78f/index.html#L677"
+        },
+        {
+          "label": "小学生向けに制作者が公開する画面、縄のマーク、授業での利用と端末への配布方法",
+          "url": "https://github.com/Kou-no1/nawatobi-counter/blob/45c3b03f2e84533c167633cdca63c3f86c06815a/index.html#L389"
+        },
+        {
+          "label": "記録の項目は回数と日時。ブラウザー内に保存する実装",
+          "url": "https://github.com/Kou-no1/nawatobi-counter/blob/45c3b03f2e84533c167633cdca63c3f86c06815a/index.html#L551"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/nawatobi-counter.mp4",
+        "poster": "/portal/assets/demos/nawatobi-counter.webp",
+        "label": "なわとびカウンターで10回ずつと端数を足し、23回の記録を残す"
+      }
+    },
+    {
+      "id": "ninda-do",
+      "name": "忍打道",
+      "description": "ホームポジションからローマ字入力へ。忍者の修行で指づかいを練習します。物理キーボードが必要です。",
+      "subjects": [
+        "タイピング"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小1〜6",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/ninda-do/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "https://manabitane.jp/ninda-do/icons/ninda-192.png",
+          "alt": "忍打道の公式アプリアイコン",
+          "sourceUrl": "https://manabitane.jp/ninda-do/icons/ninda-192.png"
+        }
+      ],
+      "aliases": [
+        "にんだどう",
+        "NINDA DO",
+        "ローマ字",
+        "キーボード",
+        "ホームポジション",
+        "指使い"
+      ],
+      "publishedOn": null,
+      "updatedOn": "2026-11-22",
+      "changeSummary": "ホーム画面からの起動とオフライン練習に対応。",
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "小1〜6向け・物理キーボード必須。にんじゃネームは仮名で利用でき、本名・学校名の登録なし",
+          "url": "https://github.com/Kou-no1/ninda-do/blob/89c8333c222bb9c9036b310368eda5458fc5179f/SPEC_FOR_CODEX.md"
+        },
+        {
+          "label": "公開先・個人の端末内の進捗・先生モード・外部送信なし、PWAの対応履歴",
+          "url": "https://github.com/Kou-no1/ninda-do/blob/89c8333c222bb9c9036b310368eda5458fc5179f/README.md"
+        },
+        {
+          "label": "出典・著作権保護期間と実装済み作品の採用監査。第三者の現代の解説・翻訳・音源は使わない",
+          "url": "https://github.com/Kou-no1/ninda-do/blob/89c8333c222bb9c9036b310368eda5458fc5179f/IMPLEMENTATION_NOTES.md"
+        },
+        {
+          "label": "公式配布アイコンの定義",
+          "url": "https://github.com/Kou-no1/ninda-do/blob/89c8333c222bb9c9036b310368eda5458fc5179f/manifest.webmanifest"
+        },
+        {
+          "label": "児童ポータルのタイピング教材としての利用",
+          "url": "https://github.com/Kou-no1/manabinotobira/blob/5560fa0fcef17a0b04922ad2a20fd43eede5a78f/index.html#L766"
+        },
+        {
+          "label": "更新版のPages配信成功（日本時間）",
+          "url": "https://api.github.com/repos/Kou-no1/ninda-do/deployments/7976766107/statuses"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/ninda-do.mp4",
+        "poster": "/portal/assets/demos/ninda-do.webp",
+        "label": "忍打道で入門の修行を選び、案内されたキーを実際に打つ"
+      }
+    },
+    {
+      "id": "ufo-timer",
+      "name": "UFOタイマー",
+      "description": "時間を選んでカウントダウンを開始。残り時間を数字と円で表示し、終了時には宇宙船のアニメーションが流れます。",
+      "subjects": [
+        "授業支援"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "学年指定なし",
+      "audiences": [
+        "授業",
+        "先生"
+      ],
+      "appUrl": "https://manabitane.jp/UFO_Timer/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "screenshot",
+          "path": "/portal/assets/ufo-timer-screen.webp",
+          "alt": "UFOタイマーの画面に表示される宇宙船",
+          "sourceUrl": "https://manabitane.jp/UFO_Timer/"
+        }
+      ],
+      "aliases": [
+        "UFO TIMER",
+        "ゆーふぉーたいまー",
+        "タイマー",
+        "カウントダウン",
+        "宇宙船",
+        "時間"
+      ],
+      "publishedOn": null,
+      "updatedOn": null,
+      "changeSummary": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "既存の先生向けポータルでの紹介",
+          "url": "https://github.com/Kou-no1/apli_portal/blob/29074e71a42ad9ac5013dc18604516db68c1c330/index.html#L406"
+        },
+        {
+          "label": "公開版に含まれる宇宙船のインライン図形。画面から採取した画像を使用",
+          "url": "https://github.com/Kou-no1/UFO_Timer/blob/e92d6d37e124e33d644969722a4c01a3dc0318a8/index.html#L614"
+        },
+        {
+          "label": "アラームの合成処理と作者クレジット。時間設定のみで利用できる",
+          "url": "https://github.com/Kou-no1/UFO_Timer/blob/e92d6d37e124e33d644969722a4c01a3dc0318a8/index.html#L1217"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/ufo-timer.mp4",
+        "poster": "/portal/assets/demos/ufo-timer.webp",
+        "label": "3秒のタイマーを動かし、終了の宇宙船アニメーションを見る"
+      }
+    },
+    {
+      "id": "quiet-digits",
+      "name": "クワ・デジ（Quiet Digits）",
+      "description": "黒い画面に大きな数字を表示する教室用ツール。タイマー、ストップウォッチ、時計、番号の抽選を切り替えられます。",
+      "subjects": [
+        "授業支援"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "学年指定なし",
+      "audiences": [
+        "授業",
+        "先生"
+      ],
+      "appUrl": "https://manabitane.jp/quiet-digits/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/quiet-digits-icon.png",
+          "alt": "クワ・デジの公式アプリアイコン",
+          "sourceUrl": "https://manabitane.jp/quiet-digits/icons/icon-192.png"
+        }
+      ],
+      "aliases": [
+        "Quiet Digits",
+        "クワデジ",
+        "くわでじ",
+        "タイマー",
+        "時計",
+        "ストップウォッチ",
+        "抽選",
+        "黒板"
+      ],
+      "publishedOn": null,
+      "updatedOn": null,
+      "changeSummary": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "既存の先生向けポータルでの紹介",
+          "url": "https://github.com/Kou-no1/apli_portal/blob/29074e71a42ad9ac5013dc18604516db68c1c330/index.html#L380"
+        },
+        {
+          "label": "まなびたねの著作表示、教室用表示の機能、設定とガイド閲覧状況の端末内保存",
+          "url": "https://github.com/Kou-no1/quiet-digits/blob/8aa2153fda5c36acb6f66389c7bafb69d56ee7f8/index.html#L311"
+        },
+        {
+          "label": "本体が指定する公式アイコン。抽選に使うのは番号",
+          "url": "https://github.com/Kou-no1/quiet-digits/blob/8aa2153fda5c36acb6f66389c7bafb69d56ee7f8/manifest.webmanifest"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/quiet-digits.mp4",
+        "poster": "/portal/assets/demos/quiet-digits.webp",
+        "label": "ストップウォッチで時間を測り、表示を押して一時停止・再開する"
+      }
+    },
+    {
+      "id": "teacherchi",
+      "name": "センセイのたまご",
+      "description": "毎日の小さなミッションを選び、授業や学級づくりを振り返る先生用の育成手帳。取り組んだ記録は端末内に残ります。",
+      "subjects": [
+        "授業支援"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "学年指定なし",
+      "audiences": [
+        "先生"
+      ],
+      "appUrl": "https://manabitane.jp/teacherchi/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "screenshot",
+          "path": "/portal/assets/teacherchi.webp",
+          "alt": "センセイのたまごの画面にあるマーク",
+          "sourceUrl": "https://manabitane.jp/teacherchi/"
+        }
+      ],
+      "aliases": [
+        "せんせいっち",
+        "先生",
+        "授業づくり",
+        "振り返り",
+        "PDCA"
+      ],
+      "publishedOn": null,
+      "updatedOn": null,
+      "changeSummary": "",
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "先生向けポータルの教師力向上欄",
+          "url": "https://github.com/Kou-no1/apli_portal/blob/29074e71a42ad9ac5013dc18604516db68c1c330/index.html#L359"
+        },
+        {
+          "label": "公式公開版の機能・保存処理・マーク描画",
+          "url": "https://github.com/Kou-no1/teacherchi/blob/4a32fb69da2787bc119f0ada0c7da7d0af5ec562/index.html"
+        }
+      ],
+      "demo": {
+        "src": "/portal/assets/demos/teacherchi.mp4",
+        "poster": "/portal/assets/demos/teacherchi.webp",
+        "label": "今日のミッションに印を付け、振り返りを記録して経験値を受け取る"
+      }
+    },
+    {
+      "id": "bingo",
+      "name": "ビンゴルーレット",
+      "description": "1〜75の番号を重複なく抽選。出た番号を履歴や一覧ボードで確かめながら、学級のビンゴを進められます。",
+      "subjects": [
+        "授業支援"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "学年指定なし",
+      "audiences": [
+        "授業",
+        "先生"
+      ],
+      "appUrl": "https://manabitane.jp/Bingo/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "screenshot",
+          "path": "/portal/assets/bingo-screen.webp",
+          "alt": "ビンゴルーレットで抽選した番号のボール",
+          "sourceUrl": "https://manabitane.jp/Bingo/"
+        }
+      ],
+      "aliases": [
+        "ドキドキ BINGO",
+        "ビンゴ",
+        "びんご",
+        "ルーレット",
+        "抽選",
+        "番号",
+        "学級活動"
+      ],
+      "publishedOn": null,
+      "updatedOn": null,
+      "changeSummary": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "既存の先生向けポータルでの紹介",
+          "url": "https://github.com/Kou-no1/apli_portal/blob/29074e71a42ad9ac5013dc18604516db68c1c330/index.html#L445"
+        },
+        {
+          "label": "作者が描画する番号ボールとボード。氏名・名簿の入力なし",
+          "url": "https://github.com/Kou-no1/Bingo/blob/564b2b13a02c9d70bdc18d32b0236f8c12c75a7b/index.html#L339"
+        },
+        {
+          "label": "抽選範囲、番号履歴をページ内で扱う処理、作者の著作表示。外部CDNから表示用ライブラリを取得",
+          "url": "https://github.com/Kou-no1/Bingo/blob/564b2b13a02c9d70bdc18d32b0236f8c12c75a7b/index.html#L399"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/bingo.mp4",
+        "poster": "/portal/assets/demos/bingo.webp",
+        "label": "ビンゴの番号を抽選し、出た番号を履歴で確かめる"
+      }
+    },
+    {
+      "id": "flashcard-maker",
+      "name": "フラッシュ型教材メーカー",
+      "description": "言葉や問題と答えを並べて、教室に一枚ずつ投影。ログインなしで使え、教材のGoogle同期は任意です。",
+      "subjects": [
+        "授業支援"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "学年指定なし",
+      "audiences": [
+        "授業",
+        "先生"
+      ],
+      "appUrl": "https://manabitane.jp/flashcard-maker/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "https://manabitane.jp/flashcard-maker/favicon.ico",
+          "alt": "フラッシュ型教材メーカーの重なったカードのアイコン",
+          "sourceUrl": "https://manabitane.jp/flashcard-maker/favicon.ico"
+        }
+      ],
+      "aliases": [
+        "フラッシュカード",
+        "教材作成",
+        "全画面",
+        "投影",
+        "漢字",
+        "九九",
+        "Excel",
+        "カード作成"
+      ],
+      "publishedOn": "2026-11-30",
+      "updatedOn": "2026-11-30",
+      "changeSummary": "教材を示すカードのアイコンを追加。",
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公式の授業利用設計・テキストとExcelからの教材作成・児童端末からの回答と採点は対象外",
+          "url": "https://github.com/Kou-no1/flashcard-maker/blob/46993e469ea453d3cf03293a310b2ca7649ad9cc/docs/spec.md"
+        },
+        {
+          "label": "実際のプライバシー案内。未ログイン時は端末内、明示的なGoogleログイン時はアカウント情報と教材をFirebaseで扱う",
+          "url": "https://manabitane.jp/flashcard-maker/privacy.html"
+        },
+        {
+          "label": "Excel読込ライブラリSheetJSの同梱ライセンス",
+          "url": "https://github.com/Kou-no1/flashcard-maker/blob/46993e469ea453d3cf03293a310b2ca7649ad9cc/vendor/sheetjs-LICENSE.txt"
+        },
+        {
+          "label": "まなびたね名義の公開画面と当該アプリ専用のカードアイコン",
+          "url": "https://github.com/Kou-no1/flashcard-maker/blob/46993e469ea453d3cf03293a310b2ca7649ad9cc/index.html"
+        },
+        {
+          "label": "アプリのPages配信成功（日本時間）",
+          "url": "https://api.github.com/repos/Kou-no1/flashcard-maker/deployments/8158135046/statuses"
+        },
+        {
+          "label": "更新版のPages配信成功（日本時間）",
+          "url": "https://api.github.com/repos/Kou-no1/flashcard-maker/deployments/8159940270/statuses"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/flashcard-maker.mp4",
+        "poster": "/portal/assets/demos/flashcard-maker.webp",
+        "label": "フラッシュ型教材メーカーで九九を映し、答えを出して次の問題へ送る"
+      }
+    },
+    {
+      "id": "masume",
+      "name": "マス目・罫線PDFジェネレーター",
+      "description": "漢字マス・罫線・原稿用紙をA4のPDFに。列や行の数、補助線、余白を調整して、練習用の空欄プリントを作れます。",
+      "subjects": [
+        "授業支援",
+        "国語"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "学年指定なし",
+      "audiences": [
+        "先生"
+      ],
+      "appUrl": "https://manabitane.jp/masume/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "screenshot",
+          "path": "/portal/assets/masume-screen.webp",
+          "alt": "マス目・罫線PDFジェネレーターの白紙の漢字マスのプレビュー",
+          "sourceUrl": "https://manabitane.jp/masume/"
+        }
+      ],
+      "aliases": [
+        "マス目・罫線ジェネレーター",
+        "ますめ",
+        "罫線",
+        "漢字ノート",
+        "原稿用紙",
+        "プリント",
+        "PDF",
+        "用紙"
+      ],
+      "publishedOn": null,
+      "updatedOn": null,
+      "changeSummary": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "既存の先生向けポータルでの紹介",
+          "url": "https://github.com/Kou-no1/apli_portal/blob/29074e71a42ad9ac5013dc18604516db68c1c330/index.html#L766"
+        },
+        {
+          "label": "作者の公開画面のプレビューと設定。氏名欄は印刷後に書き込む空欄",
+          "url": "https://github.com/Kou-no1/masume/blob/9db6d62eab52f003fe75dec872d1712851b640db/index.html#L350"
+        },
+        {
+          "label": "ブラウザー内の罫線描画とPDF生成。帳票の名簿取込・送信はなく、制作元の著作表示がある",
+          "url": "https://github.com/Kou-no1/masume/blob/9db6d62eab52f003fe75dec872d1712851b640db/index.html#L650"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/masume.mp4",
+        "poster": "/portal/assets/demos/masume.webp",
+        "label": "原稿用紙を選び、縦書きにしてタイトル入りの用紙を確認する"
+      }
+    },
+    {
+      "id": "rubi-furi",
+      "name": "ルビ振りアプリ",
+      "description": "文章の漢字にふりがなを付け、読みを確認して直せます。かっこ付きの文章やHTMLにしてコピーできます。",
+      "subjects": [
+        "授業支援",
+        "国語"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "学年指定なし",
+      "audiences": [
+        "先生"
+      ],
+      "appUrl": "https://manabitane.jp/rubi-furi/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "screenshot",
+          "path": "/portal/assets/rubi-furi-screen.webp",
+          "alt": "「読書」に「どくしょ」とルビを振った実画面",
+          "sourceUrl": "https://manabitane.jp/rubi-furi/"
+        }
+      ],
+      "aliases": [
+        "ふりがな",
+        "ルビ振り",
+        "るび",
+        "振り仮名",
+        "読み仮名"
+      ],
+      "publishedOn": null,
+      "updatedOn": null,
+      "changeSummary": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "作者アカウントの実装と利用画面。原稿を端末内で解析してコピー",
+          "url": "https://github.com/Kou-no1/rubi-furi/blob/e84d5d2ccb61904ff787a3513b2c74db6620088b/index.html#L49-L91"
+        },
+        {
+          "label": "訂正・各形式への変換とクリップボード出力",
+          "url": "https://github.com/Kou-no1/rubi-furi/blob/e84d5d2ccb61904ff787a3513b2c74db6620088b/index.html#L214-L290"
+        },
+        {
+          "label": "解析用の外部辞書はCDNから取得、入力文をAPIに送る処理はない",
+          "url": "https://github.com/Kou-no1/rubi-furi/blob/e84d5d2ccb61904ff787a3513b2c74db6620088b/index.html#L89-L130"
+        },
+        {
+          "label": "依存しているkuromoji.js 0.1.2のApache 2.0ライセンス",
+          "url": "https://cdn.jsdelivr.net/npm/kuromoji@0.1.2/LICENSE-2.0.txt"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/rubi-furi.mp4",
+        "poster": "/portal/assets/demos/rubi-furi.webp",
+        "label": "入力した例文の漢字に読みを付け、確認欄と結果に表示する"
+      }
+    },
+    {
+      "id": "activity-portal",
+      "name": "学級づくり実践ナビ",
+      "description": "聞く姿勢や気持ちの切り替えなど、困りごとに合う活動を探せます。声のかけ方や進め方を確認し、今日使う実践を選べます。",
+      "subjects": [
+        "授業支援"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeScope": "all",
+      "gradeLabel": "小1〜6",
+      "audiences": [
+        "先生"
+      ],
+      "appUrl": "https://manabitane.jp/activity-portal/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "screenshot",
+          "path": "/portal/assets/activity-portal-screen.webp",
+          "alt": "学級づくり実践ナビの公開画面にある若葉のマーク",
+          "sourceUrl": "https://manabitane.jp/activity-portal/"
+        }
+      ],
+      "aliases": [
+        "学級づくりアクティビティ集",
+        "学級経営",
+        "切り替え",
+        "SST",
+        "SGE",
+        "学級",
+        "実践カード"
+      ],
+      "publishedOn": null,
+      "updatedOn": null,
+      "changeSummary": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "既存の先生向けポータルでの紹介",
+          "url": "https://github.com/Kou-no1/apli_portal/blob/29074e71a42ad9ac5013dc18604516db68c1c330/index.html#L349"
+        },
+        {
+          "label": "まなびたねの著作表示・低中高学年の分類・学年別に探せる公開画面",
+          "url": "https://github.com/Kou-no1/activity-portal/blob/d188c18b3e15f1e96ddf5030d179249eb2fadb22/index.html#L18"
+        },
+        {
+          "label": "作者による教材の説明。児童名の入力や記録の送信なし。実践の記録はブラウザー内、活動テキストの更新には外部配信を利用",
+          "url": "https://github.com/Kou-no1/activity-portal/blob/d188c18b3e15f1e96ddf5030d179249eb2fadb22/README.md"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/activity-portal.mp4",
+        "poster": "/portal/assets/demos/activity-portal.webp",
+        "label": "「話を聞けない」を選び、声を使わないまねっこの実践手順を開く"
+      }
+    },
+    {
+      "id": "ruby-transparent-generator",
+      "name": "透過ルビジェネレーター",
+      "description": "ふりがな付きの文章をJSONで読み込み、教材に貼れる透過PNGやカード画像に書き出します。",
+      "subjects": [
+        "授業支援"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "学年指定なし",
+      "audiences": [
+        "先生"
+      ],
+      "appUrl": "https://manabitane.jp/ruby-transparent-generator/",
+      "guideUrl": "https://github.com/Kou-no1/ruby-transparent-generator/blob/66a201a28933be540aca1f97a6ab5cfaa6ecffdc/README.md#json%E3%81%AE%E6%83%B3%E5%AE%9A%E5%BD%A2%E5%BC%8F",
+      "images": [
+        {
+          "kind": "screenshot",
+          "path": "/portal/assets/ruby-transparent-generator-screen.webp",
+          "alt": "「春」に「はる」と読み仮名を付けた公式アプリのプレビュー",
+          "sourceUrl": "https://manabitane.jp/ruby-transparent-generator/"
+        }
+      ],
+      "aliases": [
+        "透過文字PNGジェネレーター",
+        "ルビ生成",
+        "教材作成",
+        "透過PNG",
+        "ふりがな",
+        "透過ルビ"
+      ],
+      "publishedOn": null,
+      "updatedOn": null,
+      "changeSummary": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "作者の使用説明。ルビ付き教材制作、書き出し、端末内の保存",
+          "url": "https://github.com/Kou-no1/ruby-transparent-generator/blob/66a201a28933be540aca1f97a6ab5cfaa6ecffdc/README.md"
+        },
+        {
+          "label": "掲載画像の元となるプレビュー・Canvas描画の独自実装",
+          "url": "https://github.com/Kou-no1/ruby-transparent-generator/blob/66a201a28933be540aca1f97a6ab5cfaa6ecffdc/assets/app.js"
+        },
+        {
+          "label": "先生向けポータルに掲載されている実際の教材制作ツール",
+          "url": "https://manabitane.jp/apli_portal/"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/ruby-transparent-generator.mp4",
+        "poster": "/portal/assets/demos/ruby-transparent-generator.webp",
+        "label": "読み付きの「春の野原」を入力し、プレビューを確認して透過PNGを書き出す"
+      }
+    },
+    {
+      "id": "undokai-scoreboard",
+      "name": "運動会スコアボード",
+      "description": "徒競走や玉入れの結果を組ごとに集計。得点を大きく表示でき、結果は端末に保存されます。",
+      "subjects": [
+        "学校行事"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "学年指定なし",
+      "audiences": [
+        "先生"
+      ],
+      "appUrl": "https://manabitane.jp/undokai-scoreboard/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "screenshot",
+          "path": "/portal/assets/undokai-scoreboard.webp",
+          "alt": "運動会スコアボードの画面にあるマーク",
+          "sourceUrl": "https://manabitane.jp/undokai-scoreboard/"
+        }
+      ],
+      "aliases": [
+        "運動会",
+        "得点",
+        "集計",
+        "学校行事",
+        "徒競走"
+      ],
+      "publishedOn": "2026-10-26",
+      "updatedOn": "2026-10-26",
+      "changeSummary": "得点の入力や集計を説明する使い方ガイドを追加。",
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公式先生ポータルの学校行事欄",
+          "url": "https://github.com/Kou-no1/apli_portal/blob/29074e71a42ad9ac5013dc18604516db68c1c330/index.html#L690"
+        },
+        {
+          "label": "初回配信が成功した記録",
+          "url": "https://api.github.com/repos/Kou-no1/undokai-scoreboard/deployments/7321099013/statuses"
+        },
+        {
+          "label": "使い方ガイド追加版の配信",
+          "url": "https://api.github.com/repos/Kou-no1/undokai-scoreboard/deployments/7321484509/statuses"
+        },
+        {
+          "label": "公式公開版の機能・保存処理・マーク描画",
+          "url": "https://github.com/Kou-no1/undokai-scoreboard/blob/9ba69ca75c15e0993de2fb2e7129c9aaf24c549f/index.html"
+        }
+      ],
+      "demo": {
+        "src": "/portal/assets/demos/undokai-scoreboard.mp4",
+        "poster": "/portal/assets/demos/undokai-scoreboard.webp",
+        "label": "玉入れの順位を入力し、赤組と白組の合計得点を大きく表示する"
+      }
+    }
+  ],
+  "teacherDemos": [
+    {
+      "appUrl": "https://manabitane.jp/blockseed/",
+      "demo": {
+        "src": "/portal/assets/demos/t-blockseed.mp4",
+        "poster": "/portal/assets/demos/t-blockseed.webp",
+        "label": "パタゴニアのプログラムで進む・右に回るを繰り返し、四角いルートを描く"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/desk-nameplate-maker/",
+      "demo": {
+        "src": "/portal/assets/demos/t-desk-nameplate-maker.mp4",
+        "poster": "/portal/assets/demos/t-desk-nameplate-maker.webp",
+        "label": "練習用の番号とよみがなを貼り付け、机に置く番号札をプレビューする操作例"
+      }
+    },
+    {
+      "appUrl": "https://docx2pdf-c04c.onrender.com/",
+      "demo": {
+        "src": "/portal/assets/demos/t-docx2pdf.mp4",
+        "poster": "/portal/assets/demos/t-docx2pdf.webp",
+        "label": "自作のWord教材を読み込み、PDFへの変換完了と保存を確認する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/gorilla_draw/",
+      "demo": {
+        "src": "/portal/assets/demos/t-gorilla-draw.mp4",
+        "poster": "/portal/assets/demos/t-gorilla-draw.webp",
+        "label": "ゴリラドローで番号を引き、重複しない次のくじを引く"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/grouping/",
+      "demo": {
+        "src": "/portal/assets/demos/t-grouping.mp4",
+        "poster": "/portal/assets/demos/t-grouping.webp",
+        "label": "練習用の番号６人分を貼り付けて、３人ずつのグループに分ける操作例"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/ichiniti-hurikaeri/",
+      "demo": {
+        "src": "/portal/assets/demos/t-ichiniti-hurikaeri.mp4",
+        "poster": "/portal/assets/demos/t-ichiniti-hurikaeri.webp",
+        "label": "先生の一言と算数の課題を入力し、児童用ふりかえりシートの紙面を確認する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/kamakura-shugaku/",
+      "demo": {
+        "src": "/portal/assets/demos/t-kamakura-shugaku.mp4",
+        "poster": "/portal/assets/demos/t-kamakura-shugaku.webp",
+        "label": "班の予定に出発・到着時刻を入力し、予定の重なりを点検する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/kirinuki/",
+      "demo": {
+        "src": "/portal/assets/demos/t-kirinuki.mp4",
+        "poster": "/portal/assets/demos/t-kirinuki.webp",
+        "label": "図形画像の丸に枠を合わせ、4対3のJPEGに切り抜いて保存する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/mgical_cat_draw/",
+      "demo": {
+        "src": "/portal/assets/demos/t-magical-cat-draw.mp4",
+        "poster": "/portal/assets/demos/t-magical-cat-draw.webp",
+        "label": "マジカルキャットドローに色の候補を入れ、抽選結果を履歴で確かめる"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/math-planet/",
+      "demo": {
+        "src": "/portal/assets/demos/t-math-planet.mp4",
+        "poster": "/portal/assets/demos/t-math-planet.webp",
+        "label": "旧版の計算の星で九九の問題に答える"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/PDF_renketu/",
+      "demo": {
+        "src": "/portal/assets/demos/t-pdf-renketu.mp4",
+        "poster": "/portal/assets/demos/t-pdf-renketu.webp",
+        "label": "2つのPDFの順番を入れ替え、1つのPDFにまとめて保存する"
+      }
+    },
+    {
+      "appUrl": "https://github.com/Kou-no1/pdf2png",
+      "demo": {
+        "src": "/portal/assets/demos/t-pdf2png.mp4",
+        "poster": "/portal/assets/demos/t-pdf2png.webp",
+        "label": "配布元からZIPを取得してローカルで開き、自作PDFの各ページをPNGに変換して一括保存する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/PE-timer/",
+      "demo": {
+        "src": "/portal/assets/demos/t-pe-timer.mp4",
+        "poster": "/portal/assets/demos/t-pe-timer.webp",
+        "label": "体育タイマーのストップウォッチで時間をはかり、ラップを記録する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/rika-navi/index.html",
+      "demo": {
+        "src": "/portal/assets/demos/t-rika-navi.mp4",
+        "poster": "/portal/assets/demos/t-rika-navi.webp",
+        "label": "実験計画で変える条件を考え、自分のことばを保存する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/Sekigae/",
+      "demo": {
+        "src": "/portal/assets/demos/t-sekigae.mp4",
+        "poster": "/portal/assets/demos/t-sekigae.webp",
+        "label": "練習用の番号を２人分入力し、席替えルーレットで座席を決める操作例"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/shukusho/",
+      "demo": {
+        "src": "/portal/assets/demos/t-shukusho.mp4",
+        "poster": "/portal/assets/demos/t-shukusho.webp",
+        "label": "800×480の図形画像を25％に縮小し、200×120の画像として保存する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/taiiku-navi/",
+      "demo": {
+        "src": "/portal/assets/demos/t-taiiku-navi.mp4",
+        "poster": "/portal/assets/demos/t-taiiku-navi.webp",
+        "label": "マットの前転を選び、できたステップを記録する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/talk-shoken/",
+      "demo": {
+        "src": "/portal/assets/demos/t-talk-shoken.mp4",
+        "poster": "/portal/assets/demos/t-talk-shoken.webp",
+        "label": "架空の練習用枠に観察メモを手入力し、メモ一覧に追加する"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/UFO_draw/",
+      "demo": {
+        "src": "/portal/assets/demos/t-ufo-draw.mp4",
+        "poster": "/portal/assets/demos/t-ufo-draw.webp",
+        "label": "UFOドローで8個の候補から2個を同時に抽選し、出た番号を確かめる"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/undokai-tokyoso/",
+      "demo": {
+        "src": "/portal/assets/demos/t-undokai-tokyoso.mp4",
+        "poster": "/portal/assets/demos/t-undokai-tokyoso.webp",
+        "label": "練習用の番号４人分を名簿順でレースに分け、レーンの割り当てを見る操作例"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/todofuken/docs/index.html?v=latest",
+      "demo": {
+        "src": "/portal/assets/demos/todofuken.mp4",
+        "poster": "/portal/assets/demos/todofuken.webp",
+        "label": "地方別パズルで栃木県のピースを関東地図にはめる"
+      }
     }
   ]
 }

@@ -13,6 +13,13 @@
 - `quickLabel` と `quickOrder` はページ上段の短い入口名と表示順。`recommended` はおすすめ欄への掲載指定。`seasonalFeature` に特集名、対象月（1〜12）、優先順、紹介文、画像と代替テキストを指定する。季節指定がない教材は `null` にする。
 - `images` には本物のアプリアイコンまたは公開用のサンプル画面を登録する。画像の `path` はサイトのルート基準。既存のガイドに同じ画像があればそのパスを使う。
 
+## カードに操作デモを載せる
+
+1. 提供された動画を `portal/assets/demos/` に置く。再生前に表示したい画像があれば、同じディレクトリに置く。
+2. 対象教材の `demo` に、動画の `src`、任意の画像 `poster`、何を実演するかを伝える短い日本語の `label` を指定する。記入例は `{"src":"/portal/assets/demos/keisan.mp4","poster":"/portal/assets/demos/keisan.webp","label":"九九の段を選んで練習を始める操作デモ"}`。動画にはMP4・WebMなど、画像にはPNG・JPEG・WebPなどの実ファイルを指定する。映像と音声の圧縮形式は掲載先のブラウザーで再生を確認する。
+3. 先生ポータルだけの教材は `_catalog.json` 直下の任意の配列 `teacherDemos` に `{"appUrl":"先生ポータルの起動リンクと同じHTTPS URL","demo":{…}}` の形で追加する。両方のポータルにある教材は教材本体の `demo` を共有する。
+4. `python3 portal/build.py` を実行する。トップページと先生ポータルが取得する `portal/demo-media.json` が生成される。カードのデモは利用者が再生ボタンを押すと始まる。動画がない教材では `demo` を省略する。
+
 ## 初回掲載の出典
 
 なわとびと計算のアイコン・画面は各公式ガイドの配布画像。都道府県のアイコンは本体の512px版と同一で、地図素材の出典と許諾文は既存ガイドにある。動画は都道府県の紹介ページから利用できる。けいさんのほしは現行の公開先と旧版の記録案内を公式ガイドで確認した。 [なわとび](https://manabitane.jp/guide/nawatobi-card/)・[けいさんのほし](https://manabitane.jp/guide/keisan-no-hoshi/)・[都道府県](https://manabitane.jp/guide/todofuken.html)・[地図の出典と許諾文](../guide/assets/map-notice.txt)

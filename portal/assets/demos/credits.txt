@@ -1,0 +1,28 @@
+まなびたね　操作デモの出典
+
+各動画は教材の実画面を使った無音の操作例です。画面の一部を拡大し、操作の順に編集して日本語字幕を付けました。字幕の芽のイラストはGPT Imagesで制作しました。
+
+都道府県の歌・パズル
+都道府県の輪郭は国土数値情報を出典とするデータを利用しています。
+© 2019 Fabio Crisci, MIT License
+配布元とライセンス全文：https://manabitane.jp/guide/assets/map-notice.txt
+https://github.com/piuccio/open-data-jp-prefectures-geojson
+
+地図記号クイズ
+教材制作者が国土地理院「地図記号一覧」をもとに描き起こした郵便局の記号を使用しました。
+https://www.gsi.go.jp/KIDS/map-sign-tizukigou-h03-01-01.htm
+
+月のかたちシミュレーター
+月面表示は NASA’s Scientific Visualization Studio の「CGI Moon Kit」を教材内で加工したものです。
+https://svs.gsfc.nasa.gov/4720/
+
+れきし人物クイズ
+織田信長の創作人物画は、教材の図鑑で「ちゃっぴー（ChatGPT）」とクレジットされています。
+https://github.com/Kou-no1/rekishi-quiz
+
+ことばのたね・漢検 まなび帖
+教材が使用する辞書資料には Electronic Dictionary Research and Development Group の JMdict、KANJIDIC 系列があります。両辞書とそこから抽出・整形した辞書データのライセンスは CC BY-SA 4.0 です。漢検の級区分・音訓・用例には mimneko/kanji-data（CC0 1.0）も使用されています。
+https://www.edrdg.org/
+https://creativecommons.org/licenses/by-sa/4.0/
+https://github.com/Kou-no1/kotoba-no-tane
+https://github.com/Kou-no1/kanken/blob/48150dc369a7d98901233b796b0c0497653079ec/ATTRIBUTION.md
