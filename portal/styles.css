@@ -14,6 +14,10 @@
   --pe: #c07655;
   --science: #538565;
   --content: 1220px;
+  --dewdrop-size: clamp(6.25rem, 12vw, 11rem);
+  --dewdrop-gap: clamp(.5rem, 1.25vw, 1.25rem);
+  --dewdrop-radius: 50%;
+  --lead-type: clamp(2.2rem, 3.35vw, 3.55rem);
 }
 * { box-sizing: border-box; }
 html { scroll-padding-top: calc(12px + var(--catalog-nav-height, 0px)); -webkit-text-size-adjust: 100%; }
@@ -63,8 +67,34 @@ body > header { background: var(--surface); border-bottom: 1px solid var(--line)
 .hero { display: grid; grid-template-columns: minmax(0,1.35fr) minmax(0,.94fr); gap: clamp(32px,5vw,76px); align-items: stretch; margin: clamp(26px,3.3vw,50px) 0 30px; }
 .hero-main { min-width: 0; align-self: center; }
 .hero:has(> .seasonal:empty),.hero:has(> .seasonal[hidden]) { grid-template-columns: minmax(0,800px); }
-.hero-main h1 { margin: .18em 0 .38em; font-size: clamp(2.7rem,4.25vw,4.4rem); line-height: 1.2; letter-spacing: -.077em; }
-.hero-main h1 em,.hero-main h1 strong { color: var(--blue); font-style: normal; font-weight: inherit; }
+.lead-composition {
+  display: grid; grid-template-columns: minmax(0, 1fr) var(--dewdrop-size);
+  align-items: center; gap: var(--dewdrop-gap); margin-bottom: .9rem;
+}
+.hero-main h1 { margin-top: .18em; font-size: var(--lead-type); line-height: 1.18; letter-spacing: -.077em; }
+.hero-main h1 em,.hero-main h1 span { display: inline-block; }
+.hero-main h1 em { color: var(--blue); font-style: normal; font-weight: inherit; }
+.dewdrop-frame { overflow: hidden; border-radius: var(--dewdrop-radius); }
+.dewdrop-photo { position: relative; transform-origin: 45% 95%; }
+.dewdrop-photo img { width: 100%; height: auto; }
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  .dewdrop-photo.in-focus { animation: leaf-settle 1.35s ease-out both; }
+  /* The soft patch covers only the photographed droplet. The type stays sharp. */
+  .dewdrop-photo.in-focus::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: url("/portal/assets/dewdrop-earth.webp") center / cover;
+    filter: blur(5px) brightness(1.18);
+    mask-image: radial-gradient(circle at 71% 40%, black 0 16%, transparent 25%);
+    animation: dewdrop-focus 1.05s ease-in-out both;
+  }
+  @keyframes dewdrop-focus { 0%, 14% { opacity: 1; } 100% { opacity: 0; } }
+  @keyframes leaf-settle {
+    0%, 48% { transform: scale(1.035) rotate(-.65deg); }
+    76% { transform: scale(1.012) rotate(.45deg); }
+    100% { transform: none; }
+  }
+}
 .label { display: inline-flex; align-items: center; gap: 9px; color: var(--blue); font-size: .88rem; font-weight: 750; letter-spacing: .065em; }
 .indexmark { width: 21px; height: 13px; position: relative; display: inline-block; border-block: 3px solid; }
 .indexmark::after { content: ""; position: absolute; top: 2px; width: 75%; height: 3px; background: currentColor; }
@@ -267,7 +297,7 @@ footer { background: #f0efe7; border-top: 1px solid var(--line); margin-top: cla
   .head { min-height: 65px; gap: 13px; }
   .wordmark-sub { display: none; }
   .hero { gap: 20px; }
-  .hero-main h1 { font-size: clamp(2rem,4.3vw,2.55rem); }
+  .hero-main { --lead-type: clamp(1.55rem, 3.2vw, 2.1rem); --dewdrop-size: clamp(4.75rem, 10vw, 6rem); }
   .featured.winter { padding-inline: 15px; }
   .feature-content h2 { font-size: 1.25rem; }
   .winter-art { height: 108px; }
@@ -289,7 +319,7 @@ footer { background: #f0efe7; border-top: 1px solid var(--line); margin-top: cla
   .head nav { order: 3; width: 100%; margin-inline: 0; justify-content: space-between; gap: 0 6px; }
   .head nav a { font-size: .9rem; }
   .hero { grid-template-columns: 1fr; gap: 18px; margin: 19px 0 20px; }
-  .hero-main h1 { font-size: clamp(1.95rem,8.5vw,2.9rem); line-height: 1.18; margin: 6px 0 14px; }
+  .hero-main { --lead-type: clamp(1.32rem, 6.6vw, 2.9rem); --dewdrop-size: clamp(4.5rem, 22vw, 8rem); }
   .label { font-size: .8rem; }
   .search-form { min-height: 50px; padding: 2px; }
   .search-form input { padding: 8px 7px 8px 12px; }
@@ -351,7 +381,7 @@ footer { background: #f0efe7; border-top: 1px solid var(--line); margin-top: cla
 }
 
 @media (max-width: 359px) {
-  .hero-main h1 { font-size: clamp(1.62rem,8.15vw,1.82rem); }
+  .hero-main { --lead-type: 1.28rem; --dewdrop-size: 4.25rem; --dewdrop-gap: .3rem; }
   .featured.winter { grid-template-columns: minmax(0,1.86fr) minmax(0,1fr); column-gap: 4px; }
   .feature-content h2 { font-size: 1rem; }
 }
