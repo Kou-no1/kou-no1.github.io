@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ブロックのたね">
+  <rect width="512" height="512" rx="106" fill="#223e60"/>
+  <circle cx="340" cy="168" r="36" fill="#ffc376"/>
+  <path d="m94 346 108-182 82 131 49-70 85 121M164 230l42 16 29-29" fill="none" stroke="#f9f5e9" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
