@@ -64,10 +64,14 @@
   document.addEventListener("input", filterOnInput);
   document.addEventListener("change", filterOnInput);
   document.addEventListener("compositionend", filterOnInput);
+  function showResults() {
+    filter();
+    collection.focus({ preventScroll: true });
+    collection.scrollIntoView({ block: "start" });
+  }
   form.addEventListener("submit", event => {
     event.preventDefault();
-    filter();
-    collection.focus();
+    showResults();
   });
   form.addEventListener("reset", () => {
     // The reset event fires before controls regain their initial values.
@@ -176,8 +180,7 @@
     if (control.matches("[data-shortcut]")) {
       event.preventDefault();
       fields[control.dataset.shortcut].value = control.dataset.value;
-      filter();
-      collection.focus();
+      showResults();
     } else if (control.matches("[data-filter-reset]")) {
       event.preventDefault();
       form.reset();
@@ -219,4 +222,51 @@
   refreshSaved(true);
   updateSeason();
   document.documentElement.classList.add("js");
+  initCatalogNav();
+
+  function initCatalogNav() {
+    const nav = document.querySelector(".catalog-nav");
+    if (!nav) return;
+    const links = Array.from(nav.querySelectorAll('a[href^="#"]'));
+    const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+    const root = document.documentElement;
+    let frame = 0;
+    let current = -1;
+    let inset = -1;
+
+    function sync() {
+      frame = 0;
+      const height = getComputedStyle(nav).position === "sticky" ? nav.offsetHeight : 0;
+      if (height !== inset) {
+        inset = height;
+        root.style.setProperty("--catalog-nav-height", height + "px");
+      }
+      // Use the same reading position as native fragment navigation, just below the bar.
+      const readingLine = parseFloat(getComputedStyle(root).scrollPaddingTop) + 1;
+      const next = sections.findIndex(section => {
+        const bounds = section.getBoundingClientRect();
+        if (bounds.top <= readingLine) return readingLine < bounds.bottom;
+        // A short list of results can reach the end of the page before its heading reaches the bar.
+        return section === collection && bounds.top < root.clientHeight
+          && window.scrollY + root.clientHeight >= root.scrollHeight - 1;
+      });
+      if (next === current) return;
+      if (current >= 0) links[current].removeAttribute("aria-current");
+      if (next >= 0) links[next].setAttribute("aria-current", "location");
+      current = next;
+    }
+
+    function schedule() {
+      if (!frame) frame = requestAnimationFrame(sync);
+    }
+    sync();
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule);
+    window.addEventListener("pageshow", schedule);
+    if ("ResizeObserver" in window) {
+      const observer = new ResizeObserver(schedule);
+      observer.observe(nav);
+      observer.observe(document.getElementById("main"));
+    }
+  }
 })();

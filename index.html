@@ -60,8 +60,13 @@
       </article>
     </div>
   </div>
+  <nav class="catalog-nav" aria-label="教材の探し方">
+    <a href="#subjects" data-enhance>教科で探す</a>
+    <a href="#grades" data-enhance>学年で探す</a>
+    <a href="#catalog">全教材</a>
+  </nav>
   <section class="indices" data-enhance aria-label="教科・学年から教材を選ぶ">
-    <div><h2>教科で探す</h2><div class="subjects">
+    <div id="subjects" tabindex="-1"><h2>教科で探す</h2><div class="subjects">
 <button type="button" data-shortcut="subject" data-value="算数" aria-pressed="false"><b class="topic math" aria-hidden="true">±</b>算数</button>
 <button type="button" data-shortcut="subject" data-value="社会" aria-pressed="false"><b class="topic map" aria-hidden="true">◎</b>社会</button>
 <button type="button" data-shortcut="subject" data-value="理科" aria-pressed="false"><b class="topic science" aria-hidden="true">✳</b>理科</button>
@@ -73,7 +78,7 @@
 <button type="button" data-shortcut="subject" data-value="タイピング" aria-pressed="false"><b class="topic other" aria-hidden="true">•</b>タイピング</button>
 <button type="button" data-shortcut="subject" data-value="学校行事" aria-pressed="false"><b class="topic other" aria-hidden="true">•</b>学校行事</button>
     </div></div>
-    <div class="classify"><h2>学年で探す</h2><div class="grade-shortcuts">
+    <div id="grades" tabindex="-1"><h2>学年で探す</h2><div class="grade-shortcuts">
 <button type="button" data-shortcut="grade" data-value="1" aria-label="小1の教材" aria-pressed="false">小1</button>
 <button type="button" data-shortcut="grade" data-value="2" aria-label="小2の教材" aria-pressed="false">小2</button>
 <button type="button" data-shortcut="grade" data-value="3" aria-label="小3の教材" aria-pressed="false">小3</button>

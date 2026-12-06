@@ -50,11 +50,16 @@ $seasonal_features
 $seasonal_fallback
     </div>
   </div>
+  <nav class="catalog-nav" aria-label="教材の探し方">
+    <a href="#subjects" data-enhance>教科で探す</a>
+    <a href="#grades" data-enhance>学年で探す</a>
+    <a href="#catalog">全教材</a>
+  </nav>
   <section class="indices" data-enhance aria-label="教科・学年から教材を選ぶ">
-    <div><h2>教科で探す</h2><div class="subjects">
+    <div id="subjects" tabindex="-1"><h2>教科で探す</h2><div class="subjects">
 $subject_shortcuts
     </div></div>
-    <div class="classify"><h2>学年で探す</h2><div class="grade-shortcuts">
+    <div id="grades" tabindex="-1"><h2>学年で探す</h2><div class="grade-shortcuts">
 $grade_shortcuts
     </div></div>
   </section>
