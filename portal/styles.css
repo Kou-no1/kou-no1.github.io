@@ -14,6 +14,12 @@
   --pe: #c07655;
   --science: #538565;
   --content: 1220px;
+  --lead-ivory: #fff8e9;
+  --lead-night: #0a1822;
+  --lead-type: clamp(2.2rem, 3.25vw, 3.3rem);
+  --lead-pad: clamp(1rem, 2.25vw, 2rem);
+  --lead-height: clamp(10rem, 16vw, 14rem);
+  --lead-shade: linear-gradient(90deg, var(--lead-night) 12%, rgb(10 24 34 / 99%) 20%, rgb(10 24 34 / 84%) 43%, rgb(10 24 34 / 72%) 60%, rgb(10 24 34 / 46%) 69%, transparent 81%);
 }
 * { box-sizing: border-box; }
 html { scroll-padding-top: calc(12px + var(--catalog-nav-height, 0px)); -webkit-text-size-adjust: 100%; }
@@ -63,11 +69,39 @@ body > header { background: var(--surface); border-bottom: 1px solid var(--line)
 .hero { display: grid; grid-template-columns: minmax(0,1.35fr) minmax(0,.94fr); gap: clamp(32px,5vw,76px); align-items: stretch; margin: clamp(26px,3.3vw,50px) 0 30px; }
 .hero-main { min-width: 0; align-self: center; }
 .hero:has(> .seasonal:empty),.hero:has(> .seasonal[hidden]) { grid-template-columns: minmax(0,800px); }
-.hero-main h1 { margin: .18em 0 .38em; font-size: clamp(2.7rem,4.25vw,4.4rem); line-height: 1.2; letter-spacing: -.077em; }
-.hero-main h1 em,.hero-main h1 strong { color: var(--blue); font-style: normal; font-weight: inherit; }
-.label { display: inline-flex; align-items: center; gap: 9px; color: var(--blue); font-size: .88rem; font-weight: 750; letter-spacing: .065em; }
-.indexmark { width: 21px; height: 13px; position: relative; display: inline-block; border-block: 3px solid; }
-.indexmark::after { content: ""; position: absolute; top: 2px; width: 75%; height: 3px; background: currentColor; }
+.lead-composition {
+  position: relative; isolation: isolate; overflow: hidden; display: grid; align-items: center;
+  min-height: var(--lead-height); padding: var(--lead-pad); margin-bottom: .9rem;
+  background: var(--lead-night); color: var(--lead-ivory);
+}
+.dewdrop-frame,.lead-composition::after { position: absolute; inset: 0; pointer-events: none; }
+.dewdrop-frame { z-index: -2; overflow: hidden; }
+.dewdrop-photo { width: 82%; height: 100%; margin-inline-start: auto; transform-origin: 72% 84%; }
+.dewdrop-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; }
+.lead-composition::after { content: ""; z-index: -1; background: var(--lead-shade); }
+.label { font-size: .88rem; font-weight: 750; letter-spacing: .065em; }
+.hero-main h1 { max-inline-size: 79%; margin-top: .24em; color: inherit; font-size: var(--lead-type); line-height: 1.17; letter-spacing: -.06em; }
+.hero-main h1 span { display: inline-block; }
+@media (forced-colors: active) {
+  .dewdrop-frame,.lead-composition::after { display: none; }
+}
+@media screen and (prefers-reduced-motion: no-preference) {
+  .dewdrop-photo.in-focus { animation: leaf-settle 1.35s ease-out both; }
+  /* The soft patch covers only the photographed droplet. The type stays sharp. */
+  .dewdrop-photo.in-focus::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: url("/portal/assets/dewdrop-earth.webp") 50% 42% / cover;
+    filter: blur(5px) brightness(1.18);
+    mask-image: radial-gradient(ellipse 21% 64% at 73% 38%, black 38%, transparent 100%);
+    animation: dewdrop-focus 1.05s ease-in-out both;
+  }
+  @keyframes dewdrop-focus { 0%, 14% { opacity: 1; } 100% { opacity: 0; } }
+  @keyframes leaf-settle {
+    0%, 48% { transform: scale(1.035) rotate(-.65deg); }
+    76% { transform: scale(1.012) rotate(.45deg); }
+    100% { transform: none; }
+  }
+}
 .search-form { min-height: 54px; padding: 4px; border: 2px solid var(--ink); background: white; box-shadow: 3px 3px 0 #c8cedb; }
 .search-form:focus-within { border-color: var(--blue); }
 .search-form input { min-height: 44px; min-width: 0; flex: 1; padding: 8px 12px; border: 0; background: transparent; color: var(--ink); }
@@ -267,7 +301,7 @@ footer { background: #f0efe7; border-top: 1px solid var(--line); margin-top: cla
   .head { min-height: 65px; gap: 13px; }
   .wordmark-sub { display: none; }
   .hero { gap: 20px; }
-  .hero-main h1 { font-size: clamp(2rem,4.3vw,2.55rem); }
+  .hero-main { --lead-type: clamp(1.5rem, 3vw, 1.9rem); --lead-height: 9.75rem; }
   .featured.winter { padding-inline: 15px; }
   .feature-content h2 { font-size: 1.25rem; }
   .winter-art { height: 108px; }
@@ -289,7 +323,7 @@ footer { background: #f0efe7; border-top: 1px solid var(--line); margin-top: cla
   .head nav { order: 3; width: 100%; margin-inline: 0; justify-content: space-between; gap: 0 6px; }
   .head nav a { font-size: .9rem; }
   .hero { grid-template-columns: 1fr; gap: 18px; margin: 19px 0 20px; }
-  .hero-main h1 { font-size: clamp(1.95rem,8.5vw,2.9rem); line-height: 1.18; margin: 6px 0 14px; }
+  .hero-main { --lead-type: clamp(1.35rem, 5.9vw, 2.3rem); --lead-height: clamp(7rem, 34vw, 11rem); --lead-pad: clamp(.65rem, 3.1vw, 1.25rem); }
   .label { font-size: .8rem; }
   .search-form { min-height: 50px; padding: 2px; }
   .search-form input { padding: 8px 7px 8px 12px; }
@@ -351,7 +385,9 @@ footer { background: #f0efe7; border-top: 1px solid var(--line); margin-top: cla
 }
 
 @media (max-width: 359px) {
-  .hero-main h1 { font-size: clamp(1.62rem,8.15vw,1.82rem); }
+  .hero-main { --lead-type: 1.3rem; --lead-height: 6.5rem; --lead-pad: .55rem; }
+  .lead-composition { margin-bottom: .65rem; }
+  .hero { margin-top: 12px; row-gap: 12px; }
   .featured.winter { grid-template-columns: minmax(0,1.86fr) minmax(0,1fr); column-gap: 4px; }
   .feature-content h2 { font-size: 1rem; }
 }

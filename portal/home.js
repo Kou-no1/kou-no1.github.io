@@ -224,6 +224,18 @@
   document.documentElement.classList.add("js");
   initCatalogNav();
 
+  const dewdrop = document.querySelector(".dewdrop-photo img");
+  if (dewdrop && window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+    const photo = dewdrop.parentElement;
+    dewdrop.decode().then(() => {
+      if (photo.getBoundingClientRect().bottom <= 0) return;
+      photo.classList.add("in-focus");
+      photo.addEventListener("animationend", event => {
+        if (event.animationName === "leaf-settle") photo.classList.remove("in-focus");
+      });
+    }).catch(() => {});
+  }
+
   function initCatalogNav() {
     const nav = document.querySelector(".catalog-nav");
     if (!nav) return;
