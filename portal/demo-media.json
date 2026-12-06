@@ -241,6 +241,14 @@
       }
     },
     {
+      "appUrl": "https://manabitane.jp/kamakura-shugaku/",
+      "demo": {
+        "src": "/portal/assets/demos/t-kamakura-shugaku.mp4",
+        "label": "班の予定に出発・到着時刻を入力し、予定の重なりを点検する",
+        "poster": "/portal/assets/demos/t-kamakura-shugaku.webp"
+      }
+    },
+    {
       "appUrl": "https://manabitane.jp/desk-nameplate-maker/",
       "demo": {
         "src": "/portal/assets/demos/t-desk-nameplate-maker.mp4",
@@ -278,14 +286,6 @@
         "src": "/portal/assets/demos/t-ichiniti-hurikaeri.mp4",
         "label": "先生の一言と算数の課題を入力し、児童用ふりかえりシートの紙面を確認する",
         "poster": "/portal/assets/demos/t-ichiniti-hurikaeri.webp"
-      }
-    },
-    {
-      "appUrl": "https://manabitane.jp/kamakura-shugaku/",
-      "demo": {
-        "src": "/portal/assets/demos/t-kamakura-shugaku.mp4",
-        "label": "班の予定に出発・到着時刻を入力し、予定の重なりを点検する",
-        "poster": "/portal/assets/demos/t-kamakura-shugaku.webp"
       }
     },
     {

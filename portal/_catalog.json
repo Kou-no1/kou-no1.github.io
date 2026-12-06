@@ -2717,17 +2717,684 @@
           "senior": "天文の探究に。対数目盛りで桁をたどり、天体の直径と観測画像の幅の違いを確かめよう。"
         }
       }
-    }
-  ],
-  "teacherDemos": [
+    },
     {
+      "id": "manabi-no-mebae",
+      "name": "まなびのめばえ",
+      "description": "数・形・ことばなど、幼児が親子でも一人でも遊べる学びの入口です。",
+      "subjects": [
+        "総合"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "幼児",
+      "audiences": [
+        "家庭"
+      ],
+      "appUrl": "https://manabitane.jp/manabi-no-mebae/",
+      "guideUrl": "https://manabitane.jp/manabi-no-mebae/guide.html",
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/manabi-no-mebae-icon.webp",
+          "alt": "まなびのめばえのアイコン",
+          "sourceUrl": "https://manabitane.jp/manabi-no-mebae/assets/icon-192.png"
+        }
+      ],
+      "aliases": [],
+      "publishedOn": null,
+      "updatedOn": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公開ページの説明と初期画面",
+          "url": "https://manabitane.jp/manabi-no-mebae/"
+        },
+        {
+          "label": "開発元リポジトリ",
+          "url": "https://github.com/Kou-no1/manabi-no-mebae"
+        }
+      ],
+      "student": {
+        "stages": [
+          "early"
+        ],
+        "description": "かずや かたち、ことばの あそびを えらぼう。"
+      }
+    },
+    {
+      "id": "english-station",
+      "name": "星間通信局",
+      "description": "英語の音、単語、会話、表現をミッションで学べます。小学3・4年と5・6年を切り替えられます。",
+      "subjects": [
+        "外国語"
+      ],
+      "grades": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小学3〜6年",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/english-station/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/english-station-icon.svg",
+          "alt": "星間通信局のアイコン",
+          "sourceUrl": "https://manabitane.jp/english-station/station.svg"
+        }
+      ],
+      "aliases": [],
+      "publishedOn": null,
+      "updatedOn": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公開ページの説明と初期画面",
+          "url": "https://manabitane.jp/english-station/"
+        },
+        {
+          "label": "開発元リポジトリ",
+          "url": "https://github.com/Kou-no1/english-station"
+        }
+      ],
+      "student": {
+        "stages": [
+          "middle",
+          "upper"
+        ],
+        "description": "英語の音を聞いて、ミッションで単語や会話を練習しよう。"
+      }
+    },
+    {
+      "id": "denki-no-hoshi",
+      "name": "でんきのほし",
+      "description": "豆電球の回路からmicro:bitや高校物理まで、回路をつないで動きを試せます。",
+      "subjects": [
+        "理科"
+      ],
+      "grades": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小学3年〜高校",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/denki-no-hoshi/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/denki-no-hoshi-icon.svg",
+          "alt": "でんきのほしのアイコン",
+          "sourceUrl": "https://manabitane.jp/denki-no-hoshi/favicon.svg"
+        }
+      ],
+      "aliases": [],
+      "publishedOn": null,
+      "updatedOn": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公開ページの説明と初期画面",
+          "url": "https://manabitane.jp/denki-no-hoshi/"
+        },
+        {
+          "label": "開発元リポジトリ",
+          "url": "https://github.com/Kou-no1/denki-no-hoshi"
+        }
+      ],
+      "student": {
+        "stages": [
+          "middle",
+          "upper",
+          "junior",
+          "senior"
+        ],
+        "description": "回路をつないで、豆電球が光る条件を見つけよう。",
+        "uses": {
+          "junior": "電気の流れを回路の図と見比べよう。",
+          "senior": "高校物理のコースで回路のはたらきを確かめよう。"
+        }
+      }
+    },
+    {
+      "id": "kazu-no-scale",
+      "name": "かずのものさし",
+      "description": "物の個数、水の量、時間、距離を10倍、100倍と変えながら、数や量の大きさを見比べます。",
+      "subjects": [
+        "算数"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "小学生の目安",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/kazu-no-scale/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/kazu-no-scale-icon.svg",
+          "alt": "かずのものさしのアイコン",
+          "sourceUrl": "https://manabitane.jp/kazu-no-scale/"
+        }
+      ],
+      "aliases": [],
+      "publishedOn": null,
+      "updatedOn": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公開ページの説明と初期画面",
+          "url": "https://manabitane.jp/kazu-no-scale/"
+        },
+        {
+          "label": "開発元リポジトリ",
+          "url": "https://github.com/Kou-no1/kazu-no-scale"
+        }
+      ],
+      "student": {
+        "stages": [
+          "middle",
+          "upper"
+        ],
+        "description": "りんごや水の量を10倍ずつ変えて、大きさの違いを見よう。"
+      }
+    },
+    {
+      "id": "blockseed",
+      "name": "ブロックのたね",
+      "description": "ブロックを組み合わせて動きを作る教材。見本を試してから、自分の作品づくりにも進めます。",
+      "subjects": [
+        "プログラミング"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "小学校中学年からの目安",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
       "appUrl": "https://manabitane.jp/blockseed/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/blockseed-icon.svg",
+          "alt": "ブロックのたねのアイコン",
+          "sourceUrl": "https://manabitane.jp/blockseed/icon.svg"
+        }
+      ],
+      "aliases": [],
+      "publishedOn": null,
+      "updatedOn": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公開ページの説明と初期画面",
+          "url": "https://manabitane.jp/blockseed/"
+        },
+        {
+          "label": "開発元リポジトリ",
+          "url": "https://github.com/Kou-no1/blockseed"
+        }
+      ],
+      "student": {
+        "stages": [
+          "middle",
+          "upper"
+        ],
+        "description": "命令のブロックをならべて、キャラクターを思いどおりに動かそう。"
+      },
       "demo": {
         "src": "/portal/assets/demos/t-blockseed.mp4",
         "poster": "/portal/assets/demos/t-blockseed.webp",
         "label": "パタゴニアのプログラムで進む・右に回るを繰り返し、四角いルートを描く"
       }
     },
+    {
+      "id": "kansatsu-garden",
+      "name": "かんさつガーデン",
+      "description": "植物の図鑑や地図を見ながら、気づいたことを観察ノートに記録できます。",
+      "subjects": [
+        "生活",
+        "理科"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "小学生の目安",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/kansatsu-garden/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/kansatsu-garden-icon.webp",
+          "alt": "かんさつガーデンのアイコン",
+          "sourceUrl": "https://manabitane.jp/kansatsu-garden/assets/app-icon-192.png"
+        }
+      ],
+      "aliases": [],
+      "publishedOn": null,
+      "updatedOn": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公開ページの説明と初期画面",
+          "url": "https://manabitane.jp/kansatsu-garden/"
+        },
+        {
+          "label": "開発元リポジトリ",
+          "url": "https://github.com/Kou-no1/kansatsu-garden"
+        }
+      ],
+      "student": {
+        "stages": [
+          "lower",
+          "middle",
+          "upper"
+        ],
+        "description": "植物の図鑑を見て、みつけたことを観察ノートに書こう。"
+      }
+    },
+    {
+      "id": "keisan-flash",
+      "name": "けいさんフラッシュ",
+      "description": "たし算・ひき算・かけ算・わり算から選んで、短い時間で計算を練習できます。小数や分数の問題もあります。",
+      "subjects": [
+        "算数"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小学生",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/keisan-flash/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/keisan-flash-icon.svg",
+          "alt": "けいさんフラッシュのアイコン",
+          "sourceUrl": "https://manabitane.jp/keisan-flash/"
+        }
+      ],
+      "aliases": [],
+      "publishedOn": null,
+      "updatedOn": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公開ページの説明と初期画面",
+          "url": "https://manabitane.jp/keisan-flash/"
+        },
+        {
+          "label": "開発元リポジトリ",
+          "url": "https://github.com/Kou-no1/keisan-flash"
+        }
+      ],
+      "student": {
+        "stages": [
+          "lower",
+          "middle",
+          "upper"
+        ],
+        "description": "練習したい計算をえらんで、次々に出る問題にこたえよう。"
+      }
+    },
+    {
+      "id": "dokusho-no-tane",
+      "name": "どくしょのたね",
+      "description": "読んだ本や感想を、家族ごとの本棚や読書カレンダーに記録できます。記録は利用中のブラウザーに保存されます。",
+      "subjects": [
+        "国語"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "小学生・家族",
+      "audiences": [
+        "家庭"
+      ],
+      "appUrl": "https://manabitane.jp/dokusho-no-tane/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/dokusho-no-tane-icon.svg",
+          "alt": "どくしょのたねのアイコン",
+          "sourceUrl": "https://manabitane.jp/dokusho-no-tane/favicon.svg"
+        }
+      ],
+      "aliases": [],
+      "publishedOn": null,
+      "updatedOn": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公開ページの説明と初期画面",
+          "url": "https://manabitane.jp/dokusho-no-tane/"
+        },
+        {
+          "label": "開発元リポジトリ",
+          "url": "https://github.com/Kou-no1/dokusho-no-tane"
+        }
+      ],
+      "student": {
+        "stages": [
+          "lower",
+          "middle",
+          "upper"
+        ],
+        "description": "読んだ本を本棚に入れて、気に入ったところを残そう。"
+      }
+    },
+    {
+      "id": "form-no-tane",
+      "name": "フォームのたね",
+      "description": "カメラや手元の動画で、自分の動きを見直せます。カメラや撮影済みの動画は、大人と使い方を確かめてから利用してください。",
+      "subjects": [
+        "体育"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "学年指定なし",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/form-no-tane/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/form-no-tane-icon.svg",
+          "alt": "フォームのたねのアイコン",
+          "sourceUrl": "https://manabitane.jp/form-no-tane/icon.svg"
+        }
+      ],
+      "aliases": [],
+      "publishedOn": null,
+      "updatedOn": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公開ページの説明と初期画面",
+          "url": "https://manabitane.jp/form-no-tane/"
+        },
+        {
+          "label": "開発元リポジトリ",
+          "url": "https://github.com/Kou-no1/form-no-tane"
+        }
+      ],
+      "student": {
+        "stages": [
+          "middle",
+          "upper",
+          "junior",
+          "senior"
+        ],
+        "description": "おうちの人や先生と、カメラや動画で自分の動きを見直そう。",
+        "uses": {
+          "junior": "体育の動きを見返し、次に試すことを決めよう。",
+          "senior": "自分の動画を見比べて、動きの変化を確かめよう。"
+        }
+      }
+    },
+    {
+      "id": "ijin-episode",
+      "name": "偉人エピソード図鑑",
+      "description": "日本や世界の人物を名前やキーワードで探し、挑戦や工夫のエピソードを読めます。",
+      "subjects": [
+        "社会",
+        "総合"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "小学校中学年からの目安",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/ijin-episode/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "screenshot",
+          "path": "/portal/assets/ijin-episode-screen.webp",
+          "alt": "偉人エピソード図鑑の見出し画面",
+          "sourceUrl": "https://manabitane.jp/ijin-episode/"
+        }
+      ],
+      "aliases": [],
+      "publishedOn": null,
+      "updatedOn": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公開ページの説明と初期画面",
+          "url": "https://manabitane.jp/ijin-episode/"
+        },
+        {
+          "label": "開発元リポジトリ",
+          "url": "https://github.com/Kou-no1/ijin-episode"
+        }
+      ],
+      "student": {
+        "stages": [
+          "middle",
+          "upper"
+        ],
+        "description": "人物を一人えらんで、どんな工夫をしたか読んでみよう。"
+      }
+    },
+    {
+      "id": "junbi-no-tane",
+      "name": "じゅんびのたね",
+      "description": "持ち物や支度の順番を見える形にし、一つずつ自分で確認できる家庭向けツールです。",
+      "subjects": [
+        "生活"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "幼児・小学校低学年の目安",
+      "audiences": [
+        "家庭"
+      ],
+      "appUrl": "https://manabitane.jp/junbi-no-tane/",
+      "guideUrl": "https://manabitane.jp/junbi-no-tane/guide/",
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/junbi-no-tane-icon.svg",
+          "alt": "じゅんびのたねのアイコン",
+          "sourceUrl": "https://manabitane.jp/junbi-no-tane/icon.svg"
+        }
+      ],
+      "aliases": [],
+      "publishedOn": null,
+      "updatedOn": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公開ページの説明と初期画面",
+          "url": "https://manabitane.jp/junbi-no-tane/"
+        },
+        {
+          "label": "開発元リポジトリ",
+          "url": "https://github.com/Kou-no1/junbi-no-tane"
+        }
+      ],
+      "student": {
+        "stages": [
+          "early",
+          "lower"
+        ],
+        "description": "あさの じゅんびや もちものを、ひとつずつ たしかめよう。"
+      }
+    },
+    {
+      "id": "kamakura-shugaku",
+      "name": "鎌倉たびクエスト",
+      "description": "地図やクイズで鎌倉を調べ、見学先や班の予定を考える事前学習に使えます。",
+      "subjects": [
+        "社会",
+        "総合"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "小学校高学年の目安",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/kamakura-shugaku/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/kamakura-shugaku-icon.webp",
+          "alt": "鎌倉たびクエストのアイコン",
+          "sourceUrl": "https://manabitane.jp/kamakura-shugaku/icon/icon-192.png"
+        }
+      ],
+      "aliases": [],
+      "publishedOn": null,
+      "updatedOn": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公開ページの説明と初期画面",
+          "url": "https://manabitane.jp/kamakura-shugaku/"
+        },
+        {
+          "label": "開発元リポジトリ",
+          "url": "https://github.com/Kou-no1/kamakura-shugaku"
+        }
+      ],
+      "student": {
+        "stages": [
+          "upper"
+        ],
+        "description": "鎌倉の地図を見ながら、調べたい場所をえらぼう。"
+      },
+      "demo": {
+        "src": "/portal/assets/demos/t-kamakura-shugaku.mp4",
+        "poster": "/portal/assets/demos/t-kamakura-shugaku.webp",
+        "label": "班の予定に出発・到着時刻を入力し、予定の重なりを点検する"
+      }
+    },
+    {
+      "id": "kazu-no-tane",
+      "name": "かずのたね",
+      "description": "「まなびのめばえ」の数あそび。数を数える、比べる、合わせるなどの活動を親子でも一人でも試せます。",
+      "subjects": [
+        "算数"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "幼児",
+      "audiences": [
+        "家庭"
+      ],
+      "appUrl": "https://manabitane.jp/kazu-no-tane/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/kazu-no-tane-icon.webp",
+          "alt": "かずのたねのアイコン",
+          "sourceUrl": "https://manabitane.jp/kazu-no-tane/assets/icon-192.png"
+        }
+      ],
+      "aliases": [],
+      "publishedOn": null,
+      "updatedOn": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公開ページの説明と初期画面",
+          "url": "https://manabitane.jp/kazu-no-tane/"
+        },
+        {
+          "label": "開発元リポジトリ",
+          "url": "https://github.com/Kou-no1/kazu-no-tane"
+        }
+      ],
+      "student": {
+        "stages": [
+          "early"
+        ],
+        "description": "えを かぞえて、おなじ かずや おおい ほうを みつけよう。"
+      }
+    }
+  ],
+  "teacherDemos": [
     {
       "appUrl": "https://manabitane.jp/desk-nameplate-maker/",
       "demo": {
@@ -2766,14 +3433,6 @@
         "src": "/portal/assets/demos/t-ichiniti-hurikaeri.mp4",
         "poster": "/portal/assets/demos/t-ichiniti-hurikaeri.webp",
         "label": "先生の一言と算数の課題を入力し、児童用ふりかえりシートの紙面を確認する"
-      }
-    },
-    {
-      "appUrl": "https://manabitane.jp/kamakura-shugaku/",
-      "demo": {
-        "src": "/portal/assets/demos/t-kamakura-shugaku.mp4",
-        "poster": "/portal/assets/demos/t-kamakura-shugaku.webp",
-        "label": "班の予定に出発・到着時刻を入力し、予定の重なりを点検する"
       }
     },
     {
