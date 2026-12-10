@@ -1909,8 +1909,8 @@
     },
     {
       "id": "teacherchi",
-      "name": "センセイのたまご",
-      "description": "毎日の小さなミッションを選び、授業や学級づくりを振り返る先生用の育成手帳。取り組んだ記録は端末内に残ります。",
+      "name": "先生っち",
+      "description": "日々の実践を振り返る先生の成長手帳。個人研修・研究主任の2モードで、実践や校内研修の計画を整理できます。個人を特定する情報は入力しないでください。",
       "subjects": [
         "授業支援"
       ],
@@ -1931,6 +1931,11 @@
         }
       ],
       "aliases": [
+        "センセイのたまご",
+        "先生の成長手帳",
+        "研究主任",
+        "校内研修",
+        "自己研修",
         "せんせいっち",
         "先生",
         "授業づくり",
@@ -1938,8 +1943,8 @@
         "PDCA"
       ],
       "publishedOn": null,
-      "updatedOn": null,
-      "changeSummary": "",
+      "updatedOn": "2026-12-10",
+      "changeSummary": "先生っち v2.18.1：6分野のオリジナルキャラクター画像を追加。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -1952,6 +1957,22 @@
         {
           "label": "公式公開版の機能・保存処理・マーク描画",
           "url": "https://github.com/Kou-no1/teacherchi/blob/4a32fb69da2787bc119f0ada0c7da7d0af5ec562/index.html"
+        },
+        {
+          "label": "更新内容を含む配信コミット",
+          "url": "https://github.com/Kou-no1/teacherchi/commit/72d01a39ec247f97ab6f1dd68e28babf569d021b"
+        },
+        {
+          "label": "GitHub Actionsの公開配信成功",
+          "url": "https://github.com/Kou-no1/teacherchi/actions/runs/48462457738"
+        },
+        {
+          "label": "現行アプリの正式表示名",
+          "url": "https://github.com/Kou-no1/teacherchi/blob/72d01a39ec247f97ab6f1dd68e28babf569d021b/index.html#L6"
+        },
+        {
+          "label": "利用条件・研修機能・端末保存",
+          "url": "https://github.com/Kou-no1/teacherchi/blob/72d01a39ec247f97ab6f1dd68e28babf569d021b/README.md"
         }
       ],
       "demo": {
@@ -3228,7 +3249,7 @@
     {
       "id": "form-no-tane",
       "name": "フォームのたね",
-      "description": "カメラや手元の動画で、自分の動きを見直せます。カメラや撮影済みの動画は、大人と使い方を確かめてから利用してください。",
+      "description": "カメラや保存動画で自分の動きを見直し、1本の動画を分析したり2本を比較したりできます。撮影・動画の利用は大人と確認してから行ってください。",
       "subjects": [
         "体育"
       ],
@@ -3251,7 +3272,7 @@
       ],
       "aliases": [],
       "publishedOn": null,
-      "updatedOn": null,
+      "updatedOn": "2026-12-04",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -3264,6 +3285,18 @@
         {
           "label": "開発元リポジトリ",
           "url": "https://github.com/Kou-no1/form-no-tane"
+        },
+        {
+          "label": "更新内容を含む配信コミット",
+          "url": "https://github.com/Kou-no1/form-no-tane/commit/a0903e865d2c7c2e2413b2b66938a7080b5a3f79"
+        },
+        {
+          "label": "GitHub Actionsの公開配信成功",
+          "url": "https://github.com/Kou-no1/form-no-tane/actions/runs/47233342768"
+        },
+        {
+          "label": "保存動画の分析と制約・情報の扱い",
+          "url": "https://github.com/Kou-no1/form-no-tane/blob/a0903e865d2c7c2e2413b2b66938a7080b5a3f79/README.md"
         }
       ],
       "student": {
@@ -3278,7 +3311,8 @@
           "junior": "体育の動きを見返し、次に試すことを決めよう。",
           "senior": "自分の動画を見比べて、動きの変化を確かめよう。"
         }
-      }
+      },
+      "changeSummary": "カメラ・保存動画1本の分析・保存動画2本の比較を選べる入口を追加。"
     },
     {
       "id": "ijin-episode",
@@ -3475,7 +3509,7 @@
       ],
       "aliases": [],
       "publishedOn": null,
-      "updatedOn": null,
+      "updatedOn": "2026-12-04",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -3488,6 +3522,14 @@
         {
           "label": "開発元リポジトリ",
           "url": "https://github.com/Kou-no1/kazu-no-tane"
+        },
+        {
+          "label": "更新内容を含む配信コミット",
+          "url": "https://github.com/Kou-no1/kazu-no-tane/commit/753f1a9956f07e428e67df9809c6839ee39872da"
+        },
+        {
+          "label": "GitHub Actionsの公開配信成功",
+          "url": "https://github.com/Kou-no1/kazu-no-tane/actions/runs/47296064354"
         }
       ],
       "student": {
@@ -3495,7 +3537,8 @@
           "early"
         ],
         "description": "えを かぞえて、おなじ かずや おおい ほうを みつけよう。"
-      }
+      },
+      "changeSummary": "表紙のサイコロの目を修正し、イラストを更新。"
     }
   ],
   "teacherDemos": [

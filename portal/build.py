@@ -219,12 +219,17 @@ def card(item, *, in_catalog, demo=None):
       </article>'''
 
 
-def news_rows(items):
-    def event_date(item):
-        return max(item.get("updatedOn") or "", item.get("publishedOn") or "")
+def event_date(item):
+    return max(item.get("updatedOn") or "", item.get("publishedOn") or "")
+
+
+def dated_news(items):
+    return sorted((item for item in items if event_date(item)), key=event_date, reverse=True)
+
+
+def render_news_rows(dated):
     rows = []
-    dated = sorted((item for item in items if event_date(item)), key=event_date, reverse=True)
-    for item in dated[:NEWS_LIMIT]:
+    for item in dated:
         latest = event_date(item)
         label = "更新" if latest == item.get("updatedOn") else "公開"
         change = item.get("changeSummary")
@@ -232,7 +237,22 @@ def news_rows(items):
         rows.append(f'''      <li class="update-entry"><div class="update-date"><time datetime="{latest}">{latest.replace("-", ".")}</time><span>{label}</span></div>
         <div class="update-copy"><h3>{escape(item["name"])}</h3>{summary}</div>
         <div class="update-actions">{launch_link(item)}{guide_link(item)}</div></li>''')
-    return "\n".join(rows) or "<li>新着・更新情報は準備中です。</li>"
+    return "\n".join(rows)
+
+
+def news_rows(items):
+    return render_news_rows(dated_news(items)[:NEWS_LIMIT]) or "<li>新着・更新情報は準備中です。</li>"
+
+
+def news_archive(items):
+    more = dated_news(items)[NEWS_LIMIT:]
+    if not more:
+        return ""
+    return f'''    <details class="update-archive"><summary>さらに{len(more)}件の更新情報を見る</summary>
+      <ul class="update-list">
+{render_news_rows(more)}
+      </ul>
+    </details>'''
 
 
 def options(values):
@@ -271,7 +291,7 @@ def homepage_and_manifest(items, demos):
         seasonal_fallback=default_panel,
         subject_shortcuts="\n".join(shortcut_links), grade_shortcuts="\n".join(grade_links),
         recommended_cards="\n".join(card(i, in_catalog=False, demo=demos.get(i["appUrl"])) for i in recommended) or "<p>おすすめの教材は準備中です。</p>",
-        update_rows=news_rows(items), all_cards="\n".join(card(i, in_catalog=True, demo=demos.get(i["appUrl"])) for i in items),
+        update_rows=news_rows(items), update_archive=news_archive(items), all_cards="\n".join(card(i, in_catalog=True, demo=demos.get(i["appUrl"])) for i in items),
         subject_options=options((s, s) for s in subjects), grade_options=options(grades),
         audience_options=options((a, a + "向け") for a in AUDIENCES),
         total=len(items), public_json=payload,
