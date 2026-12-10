@@ -332,7 +332,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/sekaiisan/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/sekaiisan/",
       "images": [
         {
           "kind": "icon",
@@ -435,7 +435,7 @@
         "先生"
       ],
       "appUrl": "https://manabitane.jp/kotoba-no-tane/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/kotoba-no-tane/",
       "images": [
         {
           "kind": "icon",
@@ -512,7 +512,7 @@
         "家庭"
       ],
       "appUrl": "https://manabitane.jp/kanken/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/kanken/",
       "images": [
         {
           "kind": "screenshot",
@@ -618,7 +618,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/yoyaku-navi/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/yoyaku-navi/",
       "images": [
         {
           "kind": "screenshot",
@@ -699,7 +699,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/katachi-no-hoshi/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/katachi-no-hoshi/",
       "images": [
         {
           "kind": "icon",
@@ -912,7 +912,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/rekishi-quiz/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/rekishi-quiz/",
       "images": [
         {
           "kind": "icon",
@@ -1004,7 +1004,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/chizukigo/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/chizukigo/",
       "images": [
         {
           "kind": "screenshot",
@@ -1092,7 +1092,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/shakai-journey/shakai-quest/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/shakai-journey/",
       "images": [
         {
           "kind": "icon",
@@ -1182,7 +1182,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/science-RPG/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/science-rpg/",
       "images": [
         {
           "kind": "screenshot",
@@ -1265,7 +1265,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/tsukinokatachi/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/tsukinokatachi/",
       "images": [
         {
           "kind": "icon",
@@ -1359,7 +1359,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/detective-science/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/detective-science/",
       "images": [
         {
           "kind": "screenshot",
@@ -1632,7 +1632,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/nawatobi-counter/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/nawatobi-counter/",
       "images": [
         {
           "kind": "screenshot",
@@ -1711,7 +1711,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/ninda-do/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/ninda-do/",
       "images": [
         {
           "kind": "icon",
@@ -1796,7 +1796,7 @@
         "先生"
       ],
       "appUrl": "https://manabitane.jp/UFO_Timer/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/ufo-timer/",
       "images": [
         {
           "kind": "screenshot",
@@ -1858,7 +1858,7 @@
         "先生"
       ],
       "appUrl": "https://manabitane.jp/quiet-digits/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/quiet-digits/",
       "images": [
         {
           "kind": "icon",
@@ -1921,7 +1921,7 @@
         "先生"
       ],
       "appUrl": "https://manabitane.jp/teacherchi/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/teacherchi/",
       "images": [
         {
           "kind": "screenshot",
@@ -1996,7 +1996,7 @@
         "先生"
       ],
       "appUrl": "https://manabitane.jp/Bingo/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/bingo/",
       "images": [
         {
           "kind": "screenshot",
@@ -2059,7 +2059,7 @@
         "先生"
       ],
       "appUrl": "https://manabitane.jp/flashcard-maker/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/flashcard-maker/",
       "images": [
         {
           "kind": "icon",
@@ -2135,7 +2135,7 @@
         "先生"
       ],
       "appUrl": "https://manabitane.jp/masume/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/masume/",
       "images": [
         {
           "kind": "screenshot",
@@ -2199,7 +2199,7 @@
         "先生"
       ],
       "appUrl": "https://manabitane.jp/rubi-furi/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/rubi-furi/",
       "images": [
         {
           "kind": "screenshot",
@@ -2270,7 +2270,7 @@
         "先生"
       ],
       "appUrl": "https://manabitane.jp/activity-portal/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/activity-portal/",
       "images": [
         {
           "kind": "screenshot",
@@ -2393,7 +2393,7 @@
         "先生"
       ],
       "appUrl": "https://manabitane.jp/undokai-scoreboard/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/undokai-scoreboard/",
       "images": [
         {
           "kind": "screenshot",
@@ -2458,7 +2458,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/moji-no-tane/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/moji-no-tane/",
       "images": [
         {
           "kind": "icon",
@@ -2630,7 +2630,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/kotoba-no-tatsujin/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/kotoba-no-tatsujin/",
       "images": [
         {
           "kind": "icon",
@@ -2733,7 +2733,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/uchu-scale/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/uchu-scale/",
       "images": [
         {
           "kind": "icon",
@@ -2883,7 +2883,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/english-station/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/english-station/",
       "images": [
         {
           "kind": "icon",
@@ -2937,7 +2937,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/denki-no-hoshi/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/denki-no-hoshi/",
       "images": [
         {
           "kind": "icon",
@@ -3001,7 +3001,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/kazu-no-scale/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/kazu-no-scale/",
       "images": [
         {
           "kind": "icon",
@@ -3050,7 +3050,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/blockseed/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/blockseed/",
       "images": [
         {
           "kind": "icon",
@@ -3105,7 +3105,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/kansatsu-garden/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/kansatsu-garden/",
       "images": [
         {
           "kind": "icon",
@@ -3162,7 +3162,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/keisan-flash/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/keisan-flash/",
       "images": [
         {
           "kind": "icon",
@@ -3211,7 +3211,7 @@
         "家庭"
       ],
       "appUrl": "https://manabitane.jp/dokusho-no-tane/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/dokusho-no-tane/",
       "images": [
         {
           "kind": "icon",
@@ -3261,7 +3261,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/form-no-tane/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/form-no-tane/",
       "images": [
         {
           "kind": "icon",
@@ -3330,7 +3330,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/ijin-episode/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/ijin-episode/",
       "images": [
         {
           "kind": "screenshot",
@@ -3437,7 +3437,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/kamakura-shugaku/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/kamakura-shugaku/",
       "images": [
         {
           "kind": "icon",
@@ -3498,7 +3498,7 @@
         "家庭"
       ],
       "appUrl": "https://manabitane.jp/kazu-no-tane/",
-      "guideUrl": null,
+      "guideUrl": "https://manabitane.jp/guide/kazu-no-tane/",
       "images": [
         {
           "kind": "icon",

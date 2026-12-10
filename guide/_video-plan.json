@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "policy": {
+    "format": "実画面・無音でも伝わる日本語テロップ、16:9、目安30〜45秒（収録後に実際の尺で字幕を調整）",
+    "captions": "画面下の独立した字幕帯。重要な操作部を隠さない。1枚2行以内。既存の芽イラストは許諾済み原本を使用可能。",
+    "recording": "公開HTTPS版を新規ブラウザープロファイルで起動。個人情報・実際の児童記録・顔・音声を使わない。アプリ内の架空のデータのみ。フォームのたねは人物なしの自作練習動画。",
+    "qa": "収録版・URL・操作成功、映像内の字幕・文字・アスペクト比、画面の識別情報なし、素材出典、MP4/H.264再生、ポスター、実画面との一致を確認後にcatalog.demoへ登録。未収録は公開しない。"
+  },
+  "items": [
+    {
+      "id": "moji-no-tane",
+      "name": "もじのたね",
+      "appUrl": "https://manabitane.jp/moji-no-tane/",
+      "guideUrl": "https://manabitane.jp/guide/moji-no-tane/",
+      "status": "unrecorded",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "線なぞりの課題を選ぶ"
+        },
+        {
+          "sequence": 2,
+          "caption": "見本に沿って指でなぞる"
+        },
+        {
+          "sequence": 3,
+          "caption": "文字の練習につなげよう"
+        }
+      ],
+      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+    },
+    {
+      "id": "kazoekata",
+      "name": "かぞえかた名人",
+      "appUrl": "https://manabitane.jp/kazoekata/",
+      "guideUrl": "https://manabitane.jp/kazoekata/#about",
+      "status": "unrecorded",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "ものの数え方を選ぶ"
+        },
+        {
+          "sequence": 2,
+          "caption": "絵で数え方の違いを比べる"
+        },
+        {
+          "sequence": 3,
+          "caption": "クイズで使い分けを確認"
+        }
+      ],
+      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+    },
+    {
+      "id": "kotoba-no-tatsujin",
+      "name": "ことばの達人",
+      "appUrl": "https://manabitane.jp/kotoba-no-tatsujin/",
+      "guideUrl": "https://manabitane.jp/guide/kotoba-no-tatsujin/",
+      "status": "unrecorded",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "絵本または図鑑を選ぶ"
+        },
+        {
+          "sequence": 2,
+          "caption": "言葉の意味と例を読む"
+        },
+        {
+          "sequence": 3,
+          "caption": "クイズで使い方を確かめる"
+        }
+      ],
+      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+    },
+    {
+      "id": "uchu-scale",
+      "name": "宇宙のものさし",
+      "appUrl": "https://manabitane.jp/uchu-scale/",
+      "guideUrl": "https://manabitane.jp/guide/uchu-scale/",
+      "status": "unrecorded",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "地球と月を選ぶ"
+        },
+        {
+          "sequence": 2,
+          "caption": "同じ縮尺で大きさを比較"
+        },
+        {
+          "sequence": 3,
+          "caption": "倍率や別の天体を調べる"
+        }
+      ],
+      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+    },
+    {
+      "id": "manabi-no-mebae",
+      "name": "まなびのめばえ",
+      "appUrl": "https://manabitane.jp/manabi-no-mebae/",
+      "guideUrl": "https://manabitane.jp/manabi-no-mebae/guide.html",
+      "status": "unrecorded",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "学びの領域を選ぶ"
+        },
+        {
+          "sequence": 2,
+          "caption": "数・形などの遊びを試す"
+        },
+        {
+          "sequence": 3,
+          "caption": "保護者と次の遊びを考える"
+        }
+      ],
+      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+    },
+    {
+      "id": "english-station",
+      "name": "星間通信局",
+      "appUrl": "https://manabitane.jp/english-station/",
+      "guideUrl": "https://manabitane.jp/guide/english-station/",
+      "status": "unrecorded",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "学年の入口を選ぶ"
+        },
+        {
+          "sequence": 2,
+          "caption": "英語のミッションを開く"
+        },
+        {
+          "sequence": 3,
+          "caption": "音と表現を確かめる"
+        }
+      ],
+      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+    },
+    {
+      "id": "denki-no-hoshi",
+      "name": "でんきのほし",
+      "appUrl": "https://manabitane.jp/denki-no-hoshi/",
+      "guideUrl": "https://manabitane.jp/guide/denki-no-hoshi/",
+      "status": "unrecorded",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "学年と回路の課題を選ぶ"
+        },
+        {
+          "sequence": 2,
+          "caption": "仮想の電池・豆電球をつなぐ"
+        },
+        {
+          "sequence": 3,
+          "caption": "点灯を確認して条件を比較"
+        }
+      ],
+      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+    },
+    {
+      "id": "kazu-no-scale",
+      "name": "かずのものさし",
+      "appUrl": "https://manabitane.jp/kazu-no-scale/",
+      "guideUrl": "https://manabitane.jp/guide/kazu-no-scale/",
+      "status": "unrecorded",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "比べたい量のテーマを選ぶ"
+        },
+        {
+          "sequence": 2,
+          "caption": "10倍・100倍の表示にする"
+        },
+        {
+          "sequence": 3,
+          "caption": "大きさの違いを読み取る"
+        }
+      ],
+      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+    },
+    {
+      "id": "kansatsu-garden",
+      "name": "かんさつガーデン",
+      "appUrl": "https://manabitane.jp/kansatsu-garden/",
+      "guideUrl": "https://manabitane.jp/guide/kansatsu-garden/",
+      "status": "unrecorded",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "植物を図鑑で探す"
+        },
+        {
+          "sequence": 2,
+          "caption": "葉や花の特徴を確かめる"
+        },
+        {
+          "sequence": 3,
+          "caption": "架空の観察メモを記入"
+        }
+      ],
+      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+    },
+    {
+      "id": "keisan-flash",
+      "name": "けいさんフラッシュ",
+      "appUrl": "https://manabitane.jp/keisan-flash/",
+      "guideUrl": "https://manabitane.jp/guide/keisan-flash/",
+      "status": "unrecorded",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "計算の種類を選ぶ"
+        },
+        {
+          "sequence": 2,
+          "caption": "練習問題に答える"
+        },
+        {
+          "sequence": 3,
+          "caption": "結果を確認してもう一度"
+        }
+      ],
+      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+    },
+    {
+      "id": "dokusho-no-tane",
+      "name": "どくしょのたね",
+      "appUrl": "https://manabitane.jp/dokusho-no-tane/",
+      "guideUrl": "https://manabitane.jp/guide/dokusho-no-tane/",
+      "status": "unrecorded",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "架空の本を本棚に登録"
+        },
+        {
+          "sequence": 2,
+          "caption": "架空の感想を一言記録"
+        },
+        {
+          "sequence": 3,
+          "caption": "本棚とカレンダーを確認"
+        }
+      ],
+      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+    },
+    {
+      "id": "form-no-tane",
+      "name": "フォームのたね",
+      "appUrl": "https://manabitane.jp/form-no-tane/",
+      "guideUrl": "https://manabitane.jp/guide/form-no-tane/",
+      "status": "unrecorded",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "カメラを使わない動画分析を選ぶ"
+        },
+        {
+          "sequence": 2,
+          "caption": "人物のいない自作の練習動画で操作"
+        },
+        {
+          "sequence": 3,
+          "caption": "コマ送り・比較を確認"
+        }
+      ],
+      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+    },
+    {
+      "id": "ijin-episode",
+      "name": "偉人エピソード図鑑",
+      "appUrl": "https://manabitane.jp/ijin-episode/",
+      "guideUrl": "https://manabitane.jp/guide/ijin-episode/",
+      "status": "unrecorded",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "名前やテーマから人物を探す"
+        },
+        {
+          "sequence": 2,
+          "caption": "エピソードを読む"
+        },
+        {
+          "sequence": 3,
+          "caption": "工夫や挑戦を振り返る"
+        }
+      ],
+      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+    },
+    {
+      "id": "junbi-no-tane",
+      "name": "じゅんびのたね",
+      "appUrl": "https://manabitane.jp/junbi-no-tane/",
+      "guideUrl": "https://manabitane.jp/junbi-no-tane/guide/",
+      "status": "unrecorded",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "準備する場面を選ぶ"
+        },
+        {
+          "sequence": 2,
+          "caption": "準備する順番を確認"
+        },
+        {
+          "sequence": 3,
+          "caption": "一つずつ完了にする"
+        }
+      ],
+      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+    },
+    {
+      "id": "kazu-no-tane",
+      "name": "かずのたね",
+      "appUrl": "https://manabitane.jp/kazu-no-tane/",
+      "guideUrl": "https://manabitane.jp/guide/kazu-no-tane/",
+      "status": "unrecorded",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "数える遊びを選ぶ"
+        },
+        {
+          "sequence": 2,
+          "caption": "絵を一つずつ数える"
+        },
+        {
+          "sequence": 3,
+          "caption": "答えを確認して別の遊びへ"
+        }
+      ],
+      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+    }
+  ]
+}

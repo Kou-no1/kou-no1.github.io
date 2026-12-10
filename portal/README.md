@@ -43,3 +43,7 @@
 世界遺産ちきゅうぎは作者が公開する試作教材。ポータルには本体のアイコンを採用した。地球儀データ・航空写真・地図表示ライブラリの条件は作者のREADMEに掲載されている。 [公式アイコン](https://manabitane.jp/sekaiisan/apple-touch-icon.png)・[作者の説明と素材別の出典](https://github.com/Kou-no1/sekaiisan/blob/d30e22194e9f2993860327969a408b5e7d491be4/README.md)
 
 季節特集の冬の挿絵は今回のトップページ用に生成した作品。明るい背景用のブランドマークは、公式ガイドの芽と軌道のマークをもとに配色を調整した。 [公式ガイドのマーク](../guide/assets/seed-orbit.svg)
+
+## 使い方ガイドの整備
+
+未整備の教材は `guide/_guide-content.json` に3ステップ・活用例・注意事項を追加し、`guide/README.md` の手順でガイドを生成してください。操作デモ未収録分は `guide/_video-plan.json` で管理し、実画面の録画と字幕の確認後に掲載します。
