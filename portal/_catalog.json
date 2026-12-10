@@ -253,8 +253,8 @@
         "とどうふけんパズル"
       ],
       "publishedOn": null,
-      "updatedOn": "2026-10-07",
-      "changeSummary": "アプリの制作クレジットを更新。",
+      "updatedOn": "2026-12-08",
+      "changeSummary": "公開用の図鑑素材と配信ファイルを更新。",
       "seasonalFeature": null,
       "recommended": true,
       "status": "published",
@@ -283,6 +283,14 @@
         {
           "label": "制作クレジット表記の更新",
           "url": "https://github.com/Kou-no1/todofuken/commit/72e0ad28289b80fd9d9d253c422e8c514963bf66"
+        },
+        {
+          "label": "更新内容を含む配信コミット",
+          "url": "https://github.com/Kou-no1/todofuken/commit/3a0a9cb7c388875609a3db08120c3a1f5096a0be"
+        },
+        {
+          "label": "GitHub Actionsの公開配信成功",
+          "url": "https://github.com/Kou-no1/todofuken/actions/runs/48083517263"
         }
       ],
       "quickLabel": "都道府県",
@@ -308,7 +316,7 @@
     {
       "id": "sekaiisan",
       "name": "世界遺産ちきゅうぎ",
-      "description": "地球儀を回して文化遺産や自然遺産の場所と特徴を調べ、日本の都市からそれぞれの遺産までの距離を比べられます。",
+      "description": "地球儀を回して世界遺産の場所や特徴、距離を調べ、絶景シネマやオリジナルツアーで世界を探検できます。",
       "subjects": [
         "社会",
         "理科"
@@ -341,8 +349,8 @@
         "せかいいさんちきゅうぎ"
       ],
       "publishedOn": "2026-12-03",
-      "updatedOn": "2026-12-03",
-      "changeSummary": "世界の遺産を調べられるようになりました。",
+      "updatedOn": "2026-12-08",
+      "changeSummary": "世界遺産テーマパーク、絶景シネマ、オリジナルツアーを追加・強化。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -363,6 +371,14 @@
         {
           "label": "世界の遺産追加",
           "url": "https://github.com/Kou-no1/sekaiisan/commit/d30e22194e9f2993860327969a408b5e7d491be4"
+        },
+        {
+          "label": "更新内容を含む配信コミット",
+          "url": "https://github.com/Kou-no1/sekaiisan/commit/9e48c0b9910eaaa978428d1043d79265bd4df0f7"
+        },
+        {
+          "label": "GitHub Actionsの公開配信成功",
+          "url": "https://github.com/Kou-no1/sekaiisan/actions/runs/48039005578"
         }
       ],
       "subjectGrades": {
@@ -388,7 +404,7 @@
           "junior",
           "senior"
         ],
-        "description": "地球儀を回して、気になる世界遺産を見つけよう。どこの国にあるかな？ 日本からの距離も調べられるよ。",
+        "description": "地球儀を回して、気になる世界遺産を見つけよう。絶景シネマやツアーで世界を探検しよう。",
         "uses": {
           "upper": "地球儀で世界遺産を選んで、場所と特徴を調べよう。",
           "junior": "地理の調べ学習に。国や大陸ごとに遺産の分布を比べよう。",
@@ -438,8 +454,8 @@
         "プリント"
       ],
       "publishedOn": null,
-      "updatedOn": null,
-      "changeSummary": null,
+      "updatedOn": "2026-12-07",
+      "changeSummary": "縦書きの文字表示と、印刷・PDFの読みやすさを改善。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -456,6 +472,14 @@
         {
           "label": "公式配布のブランドアイコン",
           "url": "https://github.com/Kou-no1/kotoba-no-tane/blob/0cb4791aefcae16aba017afd878260f3ce99343e/favicon.svg"
+        },
+        {
+          "label": "更新内容を含む配信コミット",
+          "url": "https://github.com/Kou-no1/kotoba-no-tane/commit/8d08533c878024b901c2e23577d7b119ec59c9e2"
+        },
+        {
+          "label": "GitHub Actionsの公開配信成功",
+          "url": "https://github.com/Kou-no1/kotoba-no-tane/actions/runs/47797838361"
         }
       ],
       "quickLabel": null,
@@ -470,7 +494,7 @@
     {
       "id": "kanken",
       "name": "漢検 まなび帖",
-      "description": "4〜10級の漢字を、読みや書き取りのドリルで練習します。5〜10級の練習検定は、小学校の各学年の復習に使えます。",
+      "description": "10級〜2級（準2級を含む）の漢字学習教材。読み・書き取りなどを練習できます。練習検定は正式な合否判定ではありません。",
       "subjects": [
         "国語"
       ],
@@ -483,7 +507,7 @@
         6
       ],
       "gradeScope": "specified",
-      "gradeLabel": "小1〜6・4級にも対応",
+      "gradeLabel": "小1〜6・中高生向けの級にも対応",
       "audiences": [
         "家庭"
       ],
@@ -509,11 +533,14 @@
         "漢検7級",
         "漢検8級",
         "漢検9級",
-        "漢検10級"
+        "漢検10級",
+        "漢検3級",
+        "漢検準2級",
+        "漢検2級"
       ],
       "publishedOn": null,
-      "updatedOn": null,
-      "changeSummary": null,
+      "updatedOn": "2026-12-09",
+      "changeSummary": "3級・準2級・2級の教材に対応（10級〜2級）。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -534,6 +561,14 @@
         {
           "label": "アプリが描く称号の印。画像は一般公開画面の部分キャプチャ",
           "url": "https://github.com/Kou-no1/kanken/blob/48150dc369a7d98901233b796b0c0497653079ec/js/views/home.js#L99-L107"
+        },
+        {
+          "label": "更新内容を含む配信コミット",
+          "url": "https://github.com/Kou-no1/kanken/commit/4b2b0c304d06f51306657317bab6cbb1aabc5fc6"
+        },
+        {
+          "label": "GitHub Actionsの公開配信成功",
+          "url": "https://github.com/Kou-no1/kanken/actions/runs/48268109191"
         }
       ],
       "quickLabel": null,
@@ -549,14 +584,16 @@
           "lower",
           "middle",
           "upper",
-          "junior"
+          "junior",
+          "senior"
         ],
         "description": "れんしゅうしたい級をえらんで、漢字の読みや書き取りにちょうせんしよう。",
         "uses": {
           "lower": "10級・9級で、小1・小2の漢字をれんしゅうしよう。",
           "middle": "8級・7級で、小3・小4の漢字を練習しよう。",
           "upper": "6級・5級で、小5・小6の漢字を復習しよう。",
-          "junior": "4級で、中学校在学程度の漢字の読み書きを練習しよう。"
+          "junior": "4級で、中学校在学程度の漢字の読み書きを練習しよう。",
+          "senior": "準2級・2級など、学習したい級を選んで漢字を練習しよう。"
         },
         "stageUrls": {
           "lower": "https://manabitane.jp/kanken/?grade=10#/home",
@@ -686,8 +723,8 @@
         "算数"
       ],
       "publishedOn": "2026-10-05",
-      "updatedOn": "2026-12-03",
-      "changeSummary": "図形のタッチ操作と、リンクに付くふりがなを改善。",
+      "updatedOn": "2026-12-06",
+      "changeSummary": "答え合わせ前の入力を、同じ学習課題で再開できるよう改善。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -720,6 +757,14 @@
         {
           "label": "更新内容を含む配信コミット",
           "url": "https://github.com/Kou-no1/katachi-no-hoshi/commit/52f9d6cdd58f794b0b1f2dd5d3736fb927bb0ca7"
+        },
+        {
+          "label": "更新内容を含む配信コミット",
+          "url": "https://github.com/Kou-no1/katachi-no-hoshi/commit/0180b3753ccb59df7b9abf65b7da663a87704941"
+        },
+        {
+          "label": "GitHub Actionsの公開配信成功",
+          "url": "https://github.com/Kou-no1/katachi-no-hoshi/actions/runs/47611067353"
         }
       ],
       "quickLabel": null,
@@ -975,8 +1020,8 @@
         "地図の記号"
       ],
       "publishedOn": null,
-      "updatedOn": null,
-      "changeSummary": null,
+      "updatedOn": "2026-12-07",
+      "changeSummary": "まちづくりで置いた地図記号の削除確認と、公式サイトへのリンクを追加。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -993,6 +1038,14 @@
         {
           "label": "公式画面のタイトル部分を採録。記号の出典は本体に記載",
           "url": "https://github.com/Kou-no1/chizukigo/blob/669ecf33837c75a6cd85882ef0230b24163a9bd0/index.html#L449"
+        },
+        {
+          "label": "更新内容を含む配信コミット",
+          "url": "https://github.com/Kou-no1/chizukigo/commit/715cbfbe3600fcccc97104212287ccd18c7a5f1f"
+        },
+        {
+          "label": "GitHub Actionsの公開配信成功",
+          "url": "https://github.com/Kou-no1/chizukigo/actions/runs/47785911650"
         }
       ],
       "subjectGrades": {
@@ -1291,7 +1344,7 @@
     {
       "id": "detective-science",
       "name": "理科捜査局",
-      "description": "実験データの中から手がかりを選び、証拠に合う結論を考えます。5年生・6年生の理科の単元から事件を選べます。",
+      "description": "科学の手がかりを集め、証拠マップや7つの実験ラボで謎を解き、レポートにまとめられます。",
       "subjects": [
         "理科"
       ],
@@ -1326,8 +1379,8 @@
         "手がかり"
       ],
       "publishedOn": null,
-      "updatedOn": "2026-07-08",
-      "changeSummary": "単元のメニューを折りたためるように更新。",
+      "updatedOn": "2026-12-08",
+      "changeSummary": "捜査本部・証拠マップ・7つの実験ラボ・印刷用レポートを追加。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -1352,6 +1405,14 @@
         {
           "label": "更新内容を含む配信コミット",
           "url": "https://github.com/Kou-no1/detective-science/commit/2303fd367a3d63b27b73c3ac2c4ff5b321b0dc01"
+        },
+        {
+          "label": "更新内容を含む配信コミット",
+          "url": "https://github.com/Kou-no1/detective-science/commit/f6837a418075d47faf198b30d6be0c18126aeb06"
+        },
+        {
+          "label": "GitHub Actionsの公開配信成功",
+          "url": "https://github.com/Kou-no1/detective-science/actions/runs/48038856613"
         }
       ],
       "quickLabel": null,
@@ -1366,7 +1427,7 @@
         "stages": [
           "upper"
         ],
-        "description": "あなたは理科の探偵。実験の記録を読んで、どの手がかりが答えにつながるか考えよう。",
+        "description": "あなたは理科の探偵。実験ラボや証拠マップを使って、事件の謎を解き明かそう。",
         "uses": {
           "upper": "5年・6年の事件を選び、実験の証拠に合う結論を見つけよう。"
         }
@@ -2471,8 +2532,8 @@
         "かぞえかた"
       ],
       "publishedOn": "2026-12-03",
-      "updatedOn": null,
-      "changeSummary": "助数詞の図鑑、場面の比較とクイズを公開。",
+      "updatedOn": "2026-12-08",
+      "changeSummary": "学習ナビ、身近な物を数えるミッション、印刷見本を追加。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -2501,6 +2562,14 @@
         {
           "label": "現在の版のGitHub Pages配信成功（日本時間）",
           "url": "https://api.github.com/repos/Kou-no1/kazoekata/deployments/8248645798/statuses"
+        },
+        {
+          "label": "更新内容を含む配信コミット",
+          "url": "https://github.com/Kou-no1/kazoekata/commit/037f088a1dd87ebf16726edb408ec089eeb807e2"
+        },
+        {
+          "label": "GitHub Actionsの公開配信成功",
+          "url": "https://github.com/Kou-no1/kazoekata/actions/runs/48060029447"
         }
       ],
       "quickLabel": null,
@@ -2560,8 +2629,8 @@
         "語彙"
       ],
       "publishedOn": "2026-12-03",
-      "updatedOn": "2026-12-04",
-      "changeSummary": "本と桜の公式アイコンを更新。",
+      "updatedOn": "2026-12-08",
+      "changeSummary": "冒険の行き先のイラスト表示と、続きから始める案内を改善。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -2590,6 +2659,14 @@
         {
           "label": "現在の版のGitHub Pages配信成功（日本時間）",
           "url": "https://api.github.com/repos/Kou-no1/kotoba-no-tatsujin/deployments/8275511730/statuses"
+        },
+        {
+          "label": "更新内容を含む配信コミット",
+          "url": "https://github.com/Kou-no1/kotoba-no-tatsujin/commit/c31b66c94cc3ee1b952bdd00c2a4ca5a5e6d742c"
+        },
+        {
+          "label": "GitHub Actionsの公開配信成功",
+          "url": "https://github.com/Kou-no1/kotoba-no-tatsujin/actions/runs/48011025828"
         }
       ],
       "quickLabel": null,
@@ -2822,7 +2899,7 @@
     {
       "id": "denki-no-hoshi",
       "name": "でんきのほし",
-      "description": "豆電球の回路からmicro:bitや高校物理まで、回路をつないで動きを試せます。",
+      "description": "豆電球の回路からmicro:bitや高校物理まで、回路をつないで実験。比較実験室・電気のしくみ図鑑・発明工房で学べます。",
       "subjects": [
         "理科"
       ],
@@ -2850,7 +2927,7 @@
       ],
       "aliases": [],
       "publishedOn": null,
-      "updatedOn": null,
+      "updatedOn": "2026-12-09",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -2863,6 +2940,14 @@
         {
           "label": "開発元リポジトリ",
           "url": "https://github.com/Kou-no1/denki-no-hoshi"
+        },
+        {
+          "label": "更新内容を含む配信コミット",
+          "url": "https://github.com/Kou-no1/denki-no-hoshi/commit/4601f973d82dda3547ef63e4fce43778a6749ea0"
+        },
+        {
+          "label": "GitHub Actionsの公開配信成功",
+          "url": "https://github.com/Kou-no1/denki-no-hoshi/actions/runs/48239273111"
         }
       ],
       "student": {
@@ -2872,12 +2957,13 @@
           "junior",
           "senior"
         ],
-        "description": "回路をつないで、豆電球が光る条件を見つけよう。",
+        "description": "回路をつないで豆電球を光らせよう。条件を変えてくらべたり、発明工房でしくみを考えたりできるよ。",
         "uses": {
           "junior": "電気の流れを回路の図と見比べよう。",
           "senior": "高校物理のコースで回路のはたらきを確かめよう。"
         }
-      }
+      },
+      "changeSummary": "学年別の学習ナビ、比較実験室、電気のしくみ図鑑、発明工房を追加。"
     },
     {
       "id": "kazu-no-scale",
@@ -3269,7 +3355,7 @@
       ],
       "aliases": [],
       "publishedOn": null,
-      "updatedOn": null,
+      "updatedOn": "2026-12-05",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -3282,6 +3368,14 @@
         {
           "label": "開発元リポジトリ",
           "url": "https://github.com/Kou-no1/junbi-no-tane"
+        },
+        {
+          "label": "更新内容を含む配信コミット",
+          "url": "https://github.com/Kou-no1/junbi-no-tane/commit/289bc20eca9154e4065f8f518534e4c054200c22"
+        },
+        {
+          "label": "GitHub Actionsの公開配信成功",
+          "url": "https://github.com/Kou-no1/junbi-no-tane/actions/runs/47524258162"
         }
       ],
       "student": {
@@ -3290,12 +3384,13 @@
           "lower"
         ],
         "description": "あさの じゅんびや もちものを、ひとつずつ たしかめよう。"
-      }
+      },
+      "changeSummary": "大人向けの記録に手順の詳細を残し、プロフィールと時間制限なしの操作を改善。"
     },
     {
       "id": "kamakura-shugaku",
       "name": "鎌倉たびクエスト",
-      "description": "地図やクイズで鎌倉を調べ、見学先や班の予定を考える事前学習に使えます。",
+      "description": "地図やクイズで鎌倉を調べ、見学先や班の予定を考え、探究手帳・観察カードで発見をまとめられます。",
       "subjects": [
         "社会",
         "総合"
@@ -3319,7 +3414,7 @@
       ],
       "aliases": [],
       "publishedOn": null,
-      "updatedOn": null,
+      "updatedOn": "2026-12-08",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -3332,19 +3427,28 @@
         {
           "label": "開発元リポジトリ",
           "url": "https://github.com/Kou-no1/kamakura-shugaku"
+        },
+        {
+          "label": "更新内容を含む配信コミット",
+          "url": "https://github.com/Kou-no1/kamakura-shugaku/commit/f9e2cc4308f53d9985a2aa6df364ae1eb21b7836"
+        },
+        {
+          "label": "GitHub Actionsの公開配信成功",
+          "url": "https://github.com/Kou-no1/kamakura-shugaku/actions/runs/47981753397"
         }
       ],
       "student": {
         "stages": [
           "upper"
         ],
-        "description": "鎌倉の地図を見ながら、調べたい場所をえらぼう。"
+        "description": "鎌倉の地図を見ながら、調べたい場所をえらぼう。発見したことを探究手帳や観察カードにまとめよう。"
       },
       "demo": {
         "src": "/portal/assets/demos/t-kamakura-shugaku.mp4",
         "poster": "/portal/assets/demos/t-kamakura-shugaku.webp",
         "label": "班の予定に出発・到着時刻を入力し、予定の重なりを点検する"
-      }
+      },
+      "changeSummary": "探究手帳・観察カードなどを備えた無料アプリの新版を公開。"
     },
     {
       "id": "kazu-no-tane",
