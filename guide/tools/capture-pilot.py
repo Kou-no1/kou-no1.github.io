@@ -5,6 +5,7 @@ import json
 import os
 import subprocess
 import tempfile
+import time
 from pathlib import Path
 from urllib.parse import urlsplit, urljoin, quote
 
@@ -577,23 +578,45 @@ def mebae_acceptance(browser,url,out):
         page.on("pageerror",lambda e: errors.append(str(e)))
         page.goto(url,wait_until="load",timeout=40000)
         expect(page.locator(".module-card")).to_have_count(8)
-        page.wait_for_function("navigator.serviceWorker.getRegistration().then(r=>r?.active?.state==='activated')",timeout=90000)
         def snapshot(p):
             return p.evaluate("""async()=>({url:location.href,secure:isSecureContext,
               controller:navigator.serviceWorker.controller?.scriptURL||null,
-              registrations:(await navigator.serviceWorker.getRegistrations()).map(r=>({scope:r.scope,active:r.active?.scriptURL,state:r.active?.state})),
-              caches:await caches.keys()})""")
+              registrations:(await navigator.serviceWorker.getRegistrations()).map(r=>({scope:r.scope,active:r.active?.scriptURL,state:r.active?.state,installing:r.installing?.state,waiting:r.waiting?.state})),
+              caches:await Promise.all((await caches.keys()).map(async name=>({name,entries:(await (await caches.open(name)).keys()).length})))})""")
+        def active_worker(p,scope,timeout=120):
+            # Await async browser queries in Python. An unresolved Promise is truthy
+            # in a polling predicate and must not be mistaken for an active worker.
+            deadline=time.monotonic()+timeout
+            while time.monotonic()<deadline:
+                state=snapshot(p)
+                if any(r["scope"]==scope and r.get("state")=="activated" and r.get("active") for r in state["registrations"]):
+                    print("ACTIVATED "+json.dumps(state,ensure_ascii=False),flush=True)
+                    return state
+                p.wait_for_timeout(500)
+            state=snapshot(p)
+            print("ACTIVATION TIMEOUT "+json.dumps(state,ensure_ascii=False),flush=True)
+            if scope==url:
+                worker=ctx.request.get(url+"sw.js",timeout=25000)
+                import re
+                files=json.loads(re.search(r"const FILES=(\[.*?\]);",worker.text()).group(1))
+                failures=[]
+                for path in files:
+                    try:
+                        resp=ctx.request.get(urljoin(url,path),timeout=10000)
+                        if not resp.ok:
+                            failures.append([path,resp.status])
+                    except Exception as e:
+                        failures.append([path,str(e)[:200]])
+                print("CACHE ASSET ERRORS "+json.dumps(failures,ensure_ascii=False),flush=True)
+            raise RuntimeError("Service worker did not activate: "+scope)
+        active_worker(page,url)
         print("BEFORE RELOAD "+json.dumps(snapshot(page),ensure_ascii=False),flush=True)
-        page.reload(wait_until="load",timeout=40000)
-        print("AFTER RELOAD "+json.dumps(snapshot(page),ensure_ascii=False),flush=True)
-        if not page.evaluate("!!navigator.serviceWorker.controller"):
-            # A regular fresh top-level navigation (not a force reload) must be controlled.
-            fresh=ctx.new_page()
-            fresh.on("pageerror",lambda e: errors.append(str(e)))
-            fresh.goto(url,wait_until="load",timeout=40000)
-            print("FRESH NAVIGATION "+json.dumps(snapshot(fresh),ensure_ascii=False),flush=True)
-            page.close()
-            page=fresh
+        fresh=ctx.new_page()
+        fresh.on("pageerror",lambda e: errors.append(str(e)))
+        fresh.goto(url,wait_until="load",timeout=40000)
+        print("FRESH NAVIGATION "+json.dumps(snapshot(fresh),ensure_ascii=False),flush=True)
+        page.close()
+        page=fresh
         page.wait_for_function("!!navigator.serviceWorker.controller",timeout=30000)
         assert page.evaluate("navigator.serviceWorker.controller.scriptURL")==url+"sw.js", "unexpected controller"
         print("CONTROLLED "+json.dumps(snapshot(page),ensure_ascii=False),flush=True)
@@ -616,7 +639,7 @@ def mebae_acceptance(browser,url,out):
                     check(m,a)
             for m in modules:
                 scope=urljoin(url,m["launchPath"].rsplit("/",1)[0]+"/")
-                page.wait_for_function("(scope)=>navigator.serviceWorker.getRegistrations().then(rs=>rs.some(r=>r.scope===scope&&r.active?.state==='activated'))",arg=scope,timeout=90000)
+                active_worker(page,scope)
             ctx.set_offline(True)
             for m in modules:
                 check(m,m["activities"][0])

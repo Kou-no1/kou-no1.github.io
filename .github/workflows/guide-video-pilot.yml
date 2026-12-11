@@ -1,4 +1,4 @@
-name: Diagnose Mebae public offline acceptance and capture
+name: Verify Mebae awaited worker activation and capture
 on:
   push:
     branches:
