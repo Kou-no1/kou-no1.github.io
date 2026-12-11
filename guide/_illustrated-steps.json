@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRun": 48710153796,
-  "status": "browser_review_passed",
+  "status": "additional_batch_browser_review",
   "items": {
     "junbi-no-tane": {
       "steps": [
@@ -407,6 +407,363 @@
         "vtt": "2e9f84909593d0877305b63fb87b9543c0bfa6890818865fead5c2c9464643cc"
       },
       "captionCorrection": null
+    },
+    "dokusho-no-tane": {
+      "steps": [
+        {
+          "path": "/guide/assets/steps/dokusho-no-tane/01.webp",
+          "alt": "本の題名などを入力する登録フォーム",
+          "time": 4.87,
+          "width": 1024,
+          "height": 576,
+          "sha256": "8d5cc9777caccd9a6605b16d7d2c1d0c40a33032dc7a42e04ef89d7282529529"
+        },
+        {
+          "path": "/guide/assets/steps/dokusho-no-tane/02.webp",
+          "alt": "架空の見本の本が本棚と読書の記録に表示された画面",
+          "time": 11.29,
+          "width": 1024,
+          "height": 576,
+          "sha256": "a552c2c97c2cdd59d5bdaba3b77c3094493886e91f39a95fc58d0ba6ceb6c7ba"
+        },
+        {
+          "path": "/guide/assets/steps/dokusho-no-tane/03.webp",
+          "alt": "読書記録のある日が色付きで表示されたカレンダー",
+          "time": 16.99,
+          "width": 1024,
+          "height": 576,
+          "sha256": "d0205ba120e95781439d0a144c936d6780369a4fbefa0dbbb1f14a293e9facb4"
+        }
+      ],
+      "sourceCommit": "7f10560c4aaed60836f678314bd1ece6903cc369",
+      "sourceRun": 48713082679,
+      "previousDemo": {
+        "src": "/portal/assets/demos/dokusho-no-tane.mp4",
+        "poster": "/portal/assets/demos/dokusho-no-tane.webp",
+        "label": "架空の本の名前・ページ数・感想を記録して、本棚と読書カレンダーを見る操作例"
+      },
+      "newDemo": {
+        "src": "/portal/assets/demos/dokusho-no-tane-first-use-v21.mp4",
+        "poster": "/portal/assets/demos/dokusho-no-tane-first-use-v21.webp",
+        "label": "架空の本の名前・ページ数・感想を記録して、本棚と読書カレンダーを見る操作例"
+      },
+      "duration": 17.766667,
+      "mediaSha256": {
+        "mp4": "1dbdcb2f115dd07551065d65255292499a3531e557609eec9fdc0f0ff85f5540",
+        "vtt": "e69df2e858fb63d1c914dcd0175c8bbe398015a24d66dff60c48b4beda3ea8b3",
+        "webp": "04b9161afbd259fe578cf9fe84accecf7de8b96b1f8f6c4bb145a1def4418144"
+      },
+      "sourceMediaSha256": {
+        "mp4": "1dbdcb2f115dd07551065d65255292499a3531e557609eec9fdc0f0ff85f5540",
+        "vtt": "e69df2e858fb63d1c914dcd0175c8bbe398015a24d66dff60c48b4beda3ea8b3",
+        "webp": "04b9161afbd259fe578cf9fe84accecf7de8b96b1f8f6c4bb145a1def4418144"
+      }
+    },
+    "ijin-episode": {
+      "steps": [
+        {
+          "path": "/guide/assets/steps/ijin-episode/01.webp",
+          "alt": "紫式部の名前で絞り込んだ人物一覧",
+          "time": 4.16,
+          "width": 1024,
+          "height": 576,
+          "sha256": "b2d65bba3a4ac2f5c6301d87fe5f4ed3f16c2009879c10e43e68456803232f73"
+        },
+        {
+          "path": "/guide/assets/steps/ijin-episode/02.webp",
+          "alt": "紫式部の詳細画面と文字サイズの調整欄",
+          "time": 10.05,
+          "width": 1024,
+          "height": 576,
+          "sha256": "3b1952e0d0d748cf252a7da06474b6bb5b52d13be006c1736465bc22ac41c5e1"
+        },
+        {
+          "path": "/guide/assets/steps/ijin-episode/03.webp",
+          "alt": "大きい文字で表示した紫式部のエピソード",
+          "time": 15.74,
+          "width": 1024,
+          "height": 576,
+          "sha256": "7f63d99e5b6b0bf4971c4dd95d7444a0095f6c43f1e110875a119bdaacc5a849"
+        }
+      ],
+      "sourceCommit": "c102a3eeef31b5619a5ea39b81e3fcb5a565a368",
+      "sourceRun": 48713082679,
+      "previousDemo": {
+        "src": "/portal/assets/demos/ijin-episode.mp4",
+        "poster": "/portal/assets/demos/ijin-episode.webp",
+        "label": "紫式部を検索し、想像図とエピソードを確認して本文の文字を大きくする操作例"
+      },
+      "newDemo": {
+        "src": "/portal/assets/demos/ijin-episode-first-use-v21.mp4",
+        "poster": "/portal/assets/demos/ijin-episode-first-use-v21.webp",
+        "label": "紫式部を検索し、想像図とエピソードを確認して本文の文字を大きくする操作例"
+      },
+      "duration": 16.533333,
+      "mediaSha256": {
+        "mp4": "3cdda5f6c604793192b7c4d12b66ab8990af40a533c42c4828ecac2559ea2efc",
+        "vtt": "ee8367ad1e08cc4d4b82283d7e80c5e73f9910f3ef29f9ee4670afdc903664dd",
+        "webp": "e1e1e581fb9f02690ade08788607b1a706242d57ac12c2ce9b79d47cc81b2ba5"
+      },
+      "sourceMediaSha256": {
+        "mp4": "3cdda5f6c604793192b7c4d12b66ab8990af40a533c42c4828ecac2559ea2efc",
+        "vtt": "ee8367ad1e08cc4d4b82283d7e80c5e73f9910f3ef29f9ee4670afdc903664dd",
+        "webp": "e1e1e581fb9f02690ade08788607b1a706242d57ac12c2ce9b79d47cc81b2ba5"
+      }
+    },
+    "kansatsu-garden": {
+      "steps": [
+        {
+          "path": "/guide/assets/steps/kansatsu-garden/01.webp",
+          "alt": "ヒマワリやアサガオなどの植物図鑑の一覧",
+          "time": 7.17,
+          "width": 1024,
+          "height": 576,
+          "sha256": "b789ac6e4f76954929c0b8921dd52043875959f057ad7c46eb0dc5a840ef5204"
+        },
+        {
+          "path": "/guide/assets/steps/kansatsu-garden/02.webp",
+          "alt": "ヒマワリの図鑑と観察のヒントが開いた画面",
+          "time": 15.44,
+          "width": 1024,
+          "height": 576,
+          "sha256": "0d0d9b8cb1e9e5d47af349f3b4ea5d6baabba67c8ceba314cac4e429f4685659"
+        },
+        {
+          "path": "/guide/assets/steps/kansatsu-garden/03.webp",
+          "alt": "草たけ12cm、葉4枚の架空の見本記録とグラフ",
+          "time": 24.28,
+          "width": 1024,
+          "height": 576,
+          "sha256": "ac94e3beb2b81fb95b19b5a1dba84e31bde420f26526d6ebefd999627f6db85f"
+        }
+      ],
+      "sourceCommit": "951364230632c435d30747ebee2b29da14f1238d",
+      "sourceRun": 48713082679,
+      "previousDemo": {
+        "src": "/portal/assets/demos/kansatsu-garden.mp4",
+        "poster": "/portal/assets/demos/kansatsu-garden.webp",
+        "label": "植物図鑑でヒマワリを調べ、架空の観察記録から成長グラフを確認する操作例"
+      },
+      "newDemo": {
+        "src": "/portal/assets/demos/kansatsu-garden-first-use-v21.mp4",
+        "poster": "/portal/assets/demos/kansatsu-garden-first-use-v21.webp",
+        "label": "植物図鑑でヒマワリを調べ、架空の観察記録から成長グラフを確認する操作例"
+      },
+      "duration": 25.533333,
+      "mediaSha256": {
+        "mp4": "00b13f87171d91e5c4d49f6b5613316cfefde8733739398ccf8e962c9dd8f8ae",
+        "vtt": "b0a7ad0f9b441fbf33a318847f05006e7d7f1ca82bdd149df23103160729e19e",
+        "webp": "549cb937fc1ed589e503e4453283129c9b40246040f6360e854548d4bdb3fc59"
+      },
+      "sourceMediaSha256": {
+        "mp4": "00b13f87171d91e5c4d49f6b5613316cfefde8733739398ccf8e962c9dd8f8ae",
+        "vtt": "b0a7ad0f9b441fbf33a318847f05006e7d7f1ca82bdd149df23103160729e19e",
+        "webp": "549cb937fc1ed589e503e4453283129c9b40246040f6360e854548d4bdb3fc59"
+      }
+    },
+    "kazu-no-scale": {
+      "steps": [
+        {
+          "path": "/guide/assets/steps/kazu-no-scale/01.webp",
+          "alt": "りんご1個を基準にしたものの数の画面",
+          "time": 6.82,
+          "width": 1024,
+          "height": 576,
+          "sha256": "011279f17d30391c67670501deaf2959db73c152f7f94faf408c184b8d1f9897"
+        },
+        {
+          "path": "/guide/assets/steps/kazu-no-scale/02.webp",
+          "alt": "りんご100個と比較の数値が表示された画面",
+          "time": 14.12,
+          "width": 1024,
+          "height": 576,
+          "sha256": "cdbf2860910753752b82e007423a759b9837960fcf6df049f4d3de183c0e6a3e"
+        },
+        {
+          "path": "/guide/assets/steps/kazu-no-scale/03.webp",
+          "alt": "りんご100個を一列のイメージで比べる画面",
+          "time": 19.98,
+          "width": 1024,
+          "height": 576,
+          "sha256": "fb4647846522c110fbdb7f5dfe47ed1adb9d4a97f14791bfcef5a32cc8daf986"
+        }
+      ],
+      "sourceCommit": "b1bfff35eefc13268aded41a45a68a3ffc34f8fc",
+      "sourceRun": 48713082679,
+      "previousDemo": {
+        "src": "/portal/assets/demos/kazu-no-scale.mp4",
+        "poster": "/portal/assets/demos/kazu-no-scale.webp",
+        "label": "りんごを1個から10個、100個へ増やし、集める場合と一列に並べる場合を比較する操作例"
+      },
+      "newDemo": {
+        "src": "/portal/assets/demos/kazu-no-scale-first-use-v21.mp4",
+        "poster": "/portal/assets/demos/kazu-no-scale-first-use-v21.webp",
+        "label": "りんごを1個から10個、100個へ増やし、集める場合と一列に並べる場合を比較する操作例"
+      },
+      "duration": 20.766667,
+      "mediaSha256": {
+        "mp4": "787f62b386b3189d6612e9639dec140d0e866597d0d2b7016eace965fb57a32d",
+        "vtt": "438c1a8adbc74829ca88e1396380d84a7e61a85fbf9826e1a46049dc297deaa1",
+        "webp": "181dbb439941f59ec7bf4aec1089eea130bada8b8a9adc92ff0c30cfa7c141a6"
+      },
+      "sourceMediaSha256": {
+        "mp4": "787f62b386b3189d6612e9639dec140d0e866597d0d2b7016eace965fb57a32d",
+        "vtt": "438c1a8adbc74829ca88e1396380d84a7e61a85fbf9826e1a46049dc297deaa1",
+        "webp": "181dbb439941f59ec7bf4aec1089eea130bada8b8a9adc92ff0c30cfa7c141a6"
+      }
+    },
+    "kotoba-no-tatsujin": {
+      "steps": [
+        {
+          "path": "/guide/assets/steps/kotoba-no-tatsujin/01.webp",
+          "alt": "イラスト付きのことば図鑑の一覧",
+          "time": 7.4,
+          "width": 1024,
+          "height": 576,
+          "sha256": "492de4cc79f2a8b711c9625ceb69ce9f33c3b9e2263ffd6f026351c9f0136434"
+        },
+        {
+          "path": "/guide/assets/steps/kotoba-no-tatsujin/02.webp",
+          "alt": "言葉の意味・例文と説明の切替ボタンが表示された画面",
+          "time": 16.91,
+          "width": 1024,
+          "height": 576,
+          "sha256": "30f329894bc7e0a5eaadc15cdee3f74941bcd9643cee6eeafdf4ec2527995358"
+        },
+        {
+          "path": "/guide/assets/steps/kotoba-no-tatsujin/03.webp",
+          "alt": "不正解後に正しい言葉と解説が表示されたクイズの画面",
+          "time": 25.35,
+          "width": 1024,
+          "height": 576,
+          "sha256": "066068d9b3d620eea8d47f07548f7ed74c6b02dfcaa411b629071b97092c0413"
+        }
+      ],
+      "sourceCommit": "c31b66c94cc3ee1b952bdd00c2a4ca5a5e6d742c",
+      "sourceRun": 48713082679,
+      "previousDemo": {
+        "src": "/portal/assets/demos/kotoba-no-tatsujin.mp4",
+        "poster": "/portal/assets/demos/kotoba-no-tatsujin.webp",
+        "label": "ことば図鑑で意味・例文・やさしい説明を読み、意味から言葉を選ぶクイズに取り組む操作例"
+      },
+      "newDemo": {
+        "src": "/portal/assets/demos/kotoba-no-tatsujin-first-use-v21.mp4",
+        "poster": "/portal/assets/demos/kotoba-no-tatsujin-first-use-v21.webp",
+        "label": "ことば図鑑で意味・例文・やさしい説明を読み、意味から言葉を選ぶクイズに取り組む操作例"
+      },
+      "duration": 26.5,
+      "mediaSha256": {
+        "mp4": "53813150437214b8d1788c900ca73e2b4a1561893dbbe75ee7d1afb56dbc5cb7",
+        "vtt": "d8da435a6320e2c21d6b8294c5c0c6cda6563df1c940bc487570bf52d114d53e",
+        "webp": "4e414db91f327f90117fec672197a53c243541630305a4da5f46d57db885ead9"
+      },
+      "sourceMediaSha256": {
+        "mp4": "53813150437214b8d1788c900ca73e2b4a1561893dbbe75ee7d1afb56dbc5cb7",
+        "vtt": "d8da435a6320e2c21d6b8294c5c0c6cda6563df1c940bc487570bf52d114d53e",
+        "webp": "4e414db91f327f90117fec672197a53c243541630305a4da5f46d57db885ead9"
+      }
+    },
+    "form-no-tane": {
+      "steps": [
+        {
+          "path": "/guide/assets/steps/form-no-tane/01.webp",
+          "alt": "動画AとBを選ぶ2つの空の比較枠",
+          "time": 2.53,
+          "width": 1024,
+          "height": 576,
+          "sha256": "747f9e8c1831865283ec6ece9c2be1c3b507f4a0730d47b7dad0dd2eea260de3"
+        },
+        {
+          "path": "/guide/assets/steps/form-no-tane/02.webp",
+          "alt": "2つの図形の見本動画が左右に並んだ画面",
+          "time": 10.25,
+          "width": 1024,
+          "height": 576,
+          "sha256": "098e7e40ef969c5b8b313c7aef31ec88691da5e7fb4b24a6bab481f16692f798"
+        },
+        {
+          "path": "/guide/assets/steps/form-no-tane/03.webp",
+          "alt": "2つの見本動画の動きの位置が異なる比較画面",
+          "time": 20.64,
+          "width": 1024,
+          "height": 576,
+          "sha256": "e793ff1d7747c130f793dea7499973717e4ccba7325288f5e41a5f912e4e561f"
+        }
+      ],
+      "sourceCommit": "a0903e865d2c7c2e2413b2b66938a7080b5a3f79",
+      "sourceRun": 48718453605,
+      "previousDemo": {
+        "src": "/portal/assets/demos/form-no-tane.mp4",
+        "poster": "/portal/assets/demos/form-no-tane.webp",
+        "label": "人物のいない見本動画を2本読み込み、同時再生・停止・コマ送りで比較する操作例"
+      },
+      "newDemo": {
+        "src": "/portal/assets/demos/form-no-tane-first-use-v21.mp4",
+        "poster": "/portal/assets/demos/form-no-tane-first-use-v21.webp",
+        "label": "人物のいない見本動画を2本読み込み、同時再生・停止・コマ送りで比較する操作例"
+      },
+      "duration": 22.7,
+      "mediaSha256": {
+        "mp4": "d5b3efdf1e9095ef9e1ee7325a218ec23c0fdca386a42571743bd17118d2a4c8",
+        "vtt": "963ec2730ca7ecff47c4bf232a5ca0b8fcc3bc0a608566f5c17a79b261ca424d",
+        "webp": "b50efbecab12d43cda31881994be108a5fe807e2ee6c43e8855be944722ec0f3"
+      },
+      "sourceMediaSha256": {
+        "mp4": "d5b3efdf1e9095ef9e1ee7325a218ec23c0fdca386a42571743bd17118d2a4c8",
+        "vtt": "963ec2730ca7ecff47c4bf232a5ca0b8fcc3bc0a608566f5c17a79b261ca424d",
+        "webp": "b50efbecab12d43cda31881994be108a5fe807e2ee6c43e8855be944722ec0f3"
+      }
+    },
+    "manabi-no-mebae": {
+      "steps": [
+        {
+          "path": "/guide/assets/steps/manabi-no-mebae/01.webp",
+          "alt": "森の学びのカードが並んだホーム画面",
+          "time": 0.96,
+          "width": 1024,
+          "height": 576,
+          "sha256": "d8b687778e16cbcf5a01ceef4cfe46d4917bb3e3ba04ff4266ec2776055167f7"
+        },
+        {
+          "path": "/guide/assets/steps/manabi-no-mebae/02.webp",
+          "alt": "どんぐり1個を数えて正解が表示された画面",
+          "time": 12.97,
+          "width": 1024,
+          "height": 576,
+          "sha256": "0079dcee6c11cc262819891b4ad6f94c27e2a8fdc6f120a0a084c136286d3c46"
+        },
+        {
+          "path": "/guide/assets/steps/manabi-no-mebae/03.webp",
+          "alt": "親子でできる実物を使った遊びの案内画面",
+          "time": 18.69,
+          "width": 1024,
+          "height": 576,
+          "sha256": "8920c652ae75c5c400cabe1a2b710c8e991593c91e164cf7ef0c1b59cedfad4f"
+        }
+      ],
+      "sourceCommit": "a539bf0c4258e44f33e7a9f49d16bfdd6fae98e7",
+      "sourceRun": 48718453605,
+      "previousDemo": {
+        "src": "/portal/assets/demos/manabi-no-mebae.mp4",
+        "poster": "/portal/assets/demos/manabi-no-mebae.webp",
+        "label": "8つの学びの庭から数あそびを選び、絵を数えて答え、親子で遊ぶ方法を確認する操作例"
+      },
+      "newDemo": {
+        "src": "/portal/assets/demos/manabi-no-mebae-first-use-v21.mp4",
+        "poster": "/portal/assets/demos/manabi-no-mebae-first-use-v21.webp",
+        "label": "8つの学びの庭から数あそびを選び、絵を数えて答え、親子で遊ぶ方法を確認する操作例"
+      },
+      "duration": 19.633333,
+      "mediaSha256": {
+        "mp4": "9fa5ee674476a2d651e5bb93b401ad859dd75067dc2decbf466078cd7a4b397f",
+        "vtt": "edb33608d0076ab6a6696dea7bc2037cebfbac75dbc11132d45939474bb55f74",
+        "webp": "39cd66dd51d05b3ca30b6dc51cd81255817c8056035166c3754545e09bf03bae"
+      },
+      "sourceMediaSha256": {
+        "mp4": "9fa5ee674476a2d651e5bb93b401ad859dd75067dc2decbf466078cd7a4b397f",
+        "vtt": "edb33608d0076ab6a6696dea7bc2037cebfbac75dbc11132d45939474bb55f74",
+        "webp": "39cd66dd51d05b3ca30b6dc51cd81255817c8056035166c3754545e09bf03bae"
+      }
     }
   },
   "acceptance": {
@@ -442,5 +799,34 @@
     },
     "physicalDevices": "not tested",
     "catalogCheck": "Only eight demo references changed; all other catalog data, app URLs, and old media preserved."
-  }
+  },
+  "batches": [
+    {
+      "id": "first-use-batch2a",
+      "sourceRun": 48713082679,
+      "sourceCommit": "81437b240549e142843c81acb4091efef4d4e8d4",
+      "items": [
+        "dokusho-no-tane",
+        "ijin-episode",
+        "kansatsu-garden",
+        "kazu-no-scale",
+        "kotoba-no-tatsujin"
+      ],
+      "status": "release_candidate_browser_review",
+      "reviewScope": "第2弾7本63抽出フレームを確認。5作品の各3場面を選定。フォームのたねとまなびのめばえは画面の見切れを改善して別工程で再収録。",
+      "physicalDevices": "not tested"
+    },
+    {
+      "id": "first-use-batch2b",
+      "sourceRun": 48718453605,
+      "sourceCommit": "9536a60439b74eb8c4d84071600b7008cdd06096",
+      "items": [
+        "form-no-tane",
+        "manabi-no-mebae"
+      ],
+      "status": "release_candidate_browser_review",
+      "reviewScope": "撮り直した2本18抽出フレームを確認。比較映像の再表示・正解表示の保持を確認。各3枚の実画面を選定。",
+      "physicalDevices": "not tested"
+    }
+  ]
 }
