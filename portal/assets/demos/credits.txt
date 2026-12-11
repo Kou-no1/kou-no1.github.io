@@ -111,3 +111,11 @@ denki-no-hoshi: https://github.com/Kou-no1/denki-no-hoshi/tree/4601f973d82dda354
 english-station: https://github.com/Kou-no1/english-station/tree/03dffc8499ef79e85ddcf95cb0fa1c9c7b19c77d
 keisan-flash: https://github.com/Kou-no1/keisan-flash/tree/4b2833c6d5fff8225132a176873c56029d30900f
 uchu-scale: https://github.com/Kou-no1/uchu-scale/tree/71c6b4bfd71a011d995a102a4313c6fa77902f84
+
+2026-12-11 初回操作の改訂動画・実画面ガイド（first-use-batch2a）
+既存の作品別出典・ライセンスを引き継いで実画面を抜粋。読書・観察の記録は架空の見本。肖像は想像図。動画右下にまなびたねのクレジットを追加。
+dokusho-no-tane: https://github.com/Kou-no1/dokusho-no-tane/tree/7f10560c4aaed60836f678314bd1ece6903cc369
+ijin-episode: https://github.com/Kou-no1/ijin-episode/tree/c102a3eeef31b5619a5ea39b81e3fcb5a565a368
+kansatsu-garden: https://github.com/Kou-no1/kansatsu-garden/tree/951364230632c435d30747ebee2b29da14f1238d
+kazu-no-scale: https://github.com/Kou-no1/kazu-no-scale/tree/b1bfff35eefc13268aded41a45a68a3ffc34f8fc
+kotoba-no-tatsujin: https://github.com/Kou-no1/kotoba-no-tatsujin/tree/c31b66c94cc3ee1b952bdd00c2a4ca5a5e6d742c

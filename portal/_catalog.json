@@ -2736,8 +2736,8 @@
         }
       },
       "demo": {
-        "src": "/portal/assets/demos/kotoba-no-tatsujin.mp4",
-        "poster": "/portal/assets/demos/kotoba-no-tatsujin.webp",
+        "src": "/portal/assets/demos/kotoba-no-tatsujin-first-use-v21.mp4",
+        "poster": "/portal/assets/demos/kotoba-no-tatsujin-first-use-v21.webp",
         "label": "ことば図鑑で意味・例文・やさしい説明を読み、意味から言葉を選ぶクイズに取り組む操作例"
       }
     },
@@ -3082,8 +3082,8 @@
         "description": "りんごや水の量を10倍ずつ変えて、大きさの違いを見よう。"
       },
       "demo": {
-        "src": "/portal/assets/demos/kazu-no-scale.mp4",
-        "poster": "/portal/assets/demos/kazu-no-scale.webp",
+        "src": "/portal/assets/demos/kazu-no-scale-first-use-v21.mp4",
+        "poster": "/portal/assets/demos/kazu-no-scale-first-use-v21.webp",
         "label": "りんごを1個から10個、100個へ増やし、集める場合と一列に並べる場合を比較する操作例"
       }
     },
@@ -3192,8 +3192,8 @@
         "description": "植物の図鑑を見て、みつけたことを観察ノートに書こう。"
       },
       "demo": {
-        "src": "/portal/assets/demos/kansatsu-garden.mp4",
-        "poster": "/portal/assets/demos/kansatsu-garden.webp",
+        "src": "/portal/assets/demos/kansatsu-garden-first-use-v21.mp4",
+        "poster": "/portal/assets/demos/kansatsu-garden-first-use-v21.webp",
         "label": "植物図鑑でヒマワリを調べ、架空の観察記録から成長グラフを確認する操作例"
       }
     },
@@ -3308,8 +3308,8 @@
         "description": "読んだ本を本棚に入れて、気に入ったところを残そう。"
       },
       "demo": {
-        "src": "/portal/assets/demos/dokusho-no-tane.mp4",
-        "poster": "/portal/assets/demos/dokusho-no-tane.webp",
+        "src": "/portal/assets/demos/dokusho-no-tane-first-use-v21.mp4",
+        "poster": "/portal/assets/demos/dokusho-no-tane-first-use-v21.webp",
         "label": "架空の本の名前・ページ数・感想を記録して、本棚と読書カレンダーを見る操作例"
       }
     },
@@ -3436,8 +3436,8 @@
         "description": "人物を一人えらんで、どんな工夫をしたか読んでみよう。"
       },
       "demo": {
-        "src": "/portal/assets/demos/ijin-episode.mp4",
-        "poster": "/portal/assets/demos/ijin-episode.webp",
+        "src": "/portal/assets/demos/ijin-episode-first-use-v21.mp4",
+        "poster": "/portal/assets/demos/ijin-episode-first-use-v21.webp",
         "label": "紫式部を検索し、想像図とエピソードを確認して本文の文字を大きくする操作例"
       }
     },
