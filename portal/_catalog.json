@@ -2528,8 +2528,8 @@
         }
       },
       "demo": {
-        "src": "/portal/assets/demos/moji-no-tane.mp4",
-        "poster": "/portal/assets/demos/moji-no-tane.webp",
+        "src": "/portal/assets/demos/moji-no-tane-first-use-v2.mp4",
+        "poster": "/portal/assets/demos/moji-no-tane-first-use-v2.webp",
         "label": "横線をなぞって確認し、ひらがな「あ」の筆順と形を練習する操作例"
       }
     },
@@ -2628,8 +2628,8 @@
         }
       },
       "demo": {
-        "src": "/portal/assets/demos/kazoekata.mp4",
-        "poster": "/portal/assets/demos/kazoekata.webp",
+        "src": "/portal/assets/demos/kazoekata-first-use-v2.mp4",
+        "poster": "/portal/assets/demos/kazoekata-first-use-v2.webp",
         "label": "鉛筆の数え方や魚の場面による助数詞の違いを見比べ、クイズで確かめる操作例"
       }
     },
@@ -2839,8 +2839,8 @@
         }
       },
       "demo": {
-        "src": "/portal/assets/demos/uchu-scale.mp4",
-        "poster": "/portal/assets/demos/uchu-scale.webp",
+        "src": "/portal/assets/demos/uchu-scale-first-use-v2.mp4",
+        "poster": "/portal/assets/demos/uchu-scale-first-use-v2.webp",
         "label": "地球と月、地球と木星を同じ縮尺で並べ、直径の比を確認する操作例"
       }
     },
@@ -2954,8 +2954,8 @@
         "description": "英語の音を聞いて、ミッションで単語や会話を練習しよう。"
       },
       "demo": {
-        "src": "/portal/assets/demos/english-station.mp4",
-        "poster": "/portal/assets/demos/english-station.webp",
+        "src": "/portal/assets/demos/english-station-first-use-v2.mp4",
+        "poster": "/portal/assets/demos/english-station-first-use-v2.webp",
         "label": "学年を選び、単語の絵と英語を見比べ、自分で確認して次の単語に進む操作例"
       }
     },
@@ -3028,8 +3028,8 @@
       },
       "changeSummary": "学年別の学習ナビ、比較実験室、電気のしくみ図鑑、発明工房を追加。",
       "demo": {
-        "src": "/portal/assets/demos/denki-no-hoshi.mp4",
-        "poster": "/portal/assets/demos/denki-no-hoshi.webp",
+        "src": "/portal/assets/demos/denki-no-hoshi-first-use-v2.mp4",
+        "poster": "/portal/assets/demos/denki-no-hoshi-first-use-v2.webp",
         "label": "小3の回路で電池と豆電球をつなぎ、比較実験室で電池のつなぎ方による違いを調べる操作例"
       }
     },
@@ -3254,8 +3254,8 @@
         "description": "練習したい計算をえらんで、次々に出る問題にこたえよう。"
       },
       "demo": {
-        "src": "/portal/assets/demos/keisan-flash.mp4",
-        "poster": "/portal/assets/demos/keisan-flash.webp",
+        "src": "/portal/assets/demos/keisan-flash-first-use-v2.mp4",
+        "poster": "/portal/assets/demos/keisan-flash-first-use-v2.webp",
         "label": "たし算の種類を選び、自分のペースで答えを確かめ、5問の練習結果を見る操作例"
       }
     },
@@ -3502,8 +3502,8 @@
       },
       "changeSummary": "大人向けの記録に手順の詳細を残し、プロフィールと時間制限なしの操作を改善。",
       "demo": {
-        "src": "/portal/assets/demos/junbi-no-tane.mp4",
-        "poster": "/portal/assets/demos/junbi-no-tane.webp",
+        "src": "/portal/assets/demos/junbi-no-tane-first-use-v2.mp4",
+        "poster": "/portal/assets/demos/junbi-no-tane-first-use-v2.webp",
         "label": "準備する場面を選び、順番を変更して開始し、一つずつ完了にする操作例"
       }
     },
@@ -3626,8 +3626,8 @@
       },
       "changeSummary": "表紙のサイコロの目を修正し、イラストを更新。",
       "demo": {
-        "src": "/portal/assets/demos/kazu-no-tane.mp4",
-        "poster": "/portal/assets/demos/kazu-no-tane.webp",
+        "src": "/portal/assets/demos/kazu-no-tane-first-use-v2.mp4",
+        "poster": "/portal/assets/demos/kazu-no-tane-first-use-v2.webp",
         "label": "「いくつある？」で絵を一つずつタップして数え、答えを選ぶ操作例"
       }
     }

@@ -1,0 +1,76 @@
+name: Stage illustrated first-use release (unpublished)
+on:
+  push:
+    branches: [guide/illustrated-release]
+  workflow_dispatch:
+concurrency:
+  group: illustrated-release-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: write
+  actions: read
+jobs:
+  stage:
+    if: github.ref == 'refs/heads/guide/illustrated-release'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check whether release media are already staged
+        id: staged
+        run: |
+          if python -c 'import json; d=json.load(open("guide/_illustrated-steps.json")); assert len(d["items"]) == 8'; then
+            echo 'ready=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'ready=false' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Retrieve reviewed artifacts from the pinned completed run
+        if: steps.staged.outputs.ready != 'true'
+        uses: actions/download-artifact@v4
+        with:
+          run-id: 48710153796
+          github-token: ${{ github.token }}
+          pattern: first-use-video-*
+          path: release-input
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-cjk
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chrome
+      - name: Verify media and generate actual-screen illustrations
+        if: steps.staged.outputs.ready != 'true'
+        run: python guide/tools/stage-illustrated-release.py release-input
+      - name: Generate site and verify consistency
+        run: |
+          node --check guide/build.mjs
+          node guide/build.mjs
+          python portal/build.py
+          node guide/build.mjs --check
+          git diff --check
+      - name: Verify rendered guides and video playback
+        run: |
+          python guide/tools/test-benefit-guides.py --out release-qa
+          python guide/tools/test-illustrated-playback.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: illustrated-release-qa
+          path: release-qa
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Commit candidate only after all checks pass
+        if: steps.staged.outputs.ready != 'true'
+        run: |
+          test "$GITHUB_REF" = refs/heads/guide/illustrated-release
+          git add guide portal/_catalog.json portal/demo-media.json portal/assets/demos/credits.txt portal/assets/demos/*-first-use-v2.* index.html learn/index.html sitemap.xml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Stage eight reviewed guide videos and 24 real-screen illustrated steps"
+          git push origin HEAD:refs/heads/guide/illustrated-release
