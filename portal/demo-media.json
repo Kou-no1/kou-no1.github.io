@@ -41,10 +41,10 @@
       }
     },
     {
-      "appUrl": "https://manabitane.jp/kotoba-no-tane/",
+      "appUrl": "https://manabitane.jp/kotoba-no-tane/kanji-home.html",
       "demo": {
         "src": "/portal/assets/demos/kotoba-no-tane.mp4",
-        "label": "「星」を選び、なぞり書きの練習用紙を作る操作例",
+        "label": "「星」を選び、なぞり書きの用紙を作る従来の操作例（旧版画面）",
         "poster": "/portal/assets/demos/kotoba-no-tane.webp"
       }
     },
@@ -526,6 +526,14 @@
         "src": "/portal/assets/demos/todofuken.mp4",
         "label": "地方別パズルで栃木県のピースを関東地図にはめる",
         "poster": "/portal/assets/demos/todofuken.webp"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/kotoba-no-tane/",
+      "demo": {
+        "src": "/portal/assets/demos/kotoba-no-tane.mp4",
+        "label": "「星」を選び、なぞり書きの用紙を作る従来の操作例（旧版画面）",
+        "poster": "/portal/assets/demos/kotoba-no-tane.webp"
       }
     }
   ]
