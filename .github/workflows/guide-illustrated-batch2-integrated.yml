@@ -1,0 +1,87 @@
+name: Integrate seven illustrated guides with current catalog
+on:
+  push:
+    branches: [guide/illustrated-batch2-integrated]
+  workflow_dispatch:
+concurrency:
+  group: illustrated-integrated-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: write
+  actions: read
+jobs:
+  stage:
+    if: github.ref == 'refs/heads/guide/illustrated-batch2-integrated'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Detect existing staged media
+        id: staged
+        run: |
+          if python -c 'import json; d=json.load(open("guide/_illustrated-steps.json"))["items"]; p=[json.load(open("guide/_illustrated-batch2"+b+"-plan.json"))["items"] for b in ("a","b")]; assert all(set(x)<=set(d) for x in p)'; then
+            echo 'ready=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'ready=false' >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/download-artifact@v4
+        if: steps.staged.outputs.ready != 'true'
+        with:
+          run-id: 48713082679
+          github-token: ${{ github.token }}
+          pattern: first-use-batch2-*
+          path: release-input
+      - uses: actions/download-artifact@v4
+        if: steps.staged.outputs.ready != 'true'
+        with:
+          run-id: 48718453605
+          github-token: ${{ github.token }}
+          pattern: first-use-batch2-reframe-*
+          path: release-input
+      - name: Install verified rendering and playback tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-cjk
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chrome
+      - name: Integrate both reviewed batches with current main
+        if: steps.staged.outputs.ready != 'true'
+        run: |
+          python guide/tools/stage-illustrated-batch.py guide/_illustrated-batch2a-plan.json release-input
+          python guide/tools/stage-illustrated-batch.py guide/_illustrated-batch2b-plan.json release-input
+      - name: Verify preservation of existing catalog and new S09 materials
+        run: |
+          python guide/tools/check-batch2-integration.py
+          node --check guide/build.mjs
+          node guide/build.mjs
+          python portal/build.py
+          node guide/build.mjs --check
+          git diff --check
+      - name: Verify all guides and illustrated video playback
+        run: |
+          python guide/tools/test-benefit-guides.py --out release-qa
+          python guide/tools/test-illustrated-playback.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: illustrated-batch2-integrated-qa
+          path: release-qa
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Save candidate on this branch only
+        if: steps.staged.outputs.ready != 'true'
+        run: |
+          test "$GITHUB_REF" = refs/heads/guide/illustrated-batch2-integrated
+          git add guide portal/_catalog.json portal/demo-media.json portal/assets/demos/credits.txt portal/assets/demos/*-first-use-v21.* index.html learn/index.html sitemap.xml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Integrate seven additional illustrated guides while preserving published S09"
+          git push origin HEAD:refs/heads/guide/illustrated-batch2-integrated
