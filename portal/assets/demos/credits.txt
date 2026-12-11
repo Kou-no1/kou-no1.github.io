@@ -26,3 +26,22 @@ https://www.edrdg.org/
 https://creativecommons.org/licenses/by-sa/4.0/
 https://github.com/Kou-no1/kotoba-no-tane
 https://github.com/Kou-no1/kanken/blob/48150dc369a7d98901233b796b0c0497653079ec/ATTRIBUTION.md
+
+でんきのほし（公開版実画面・2026年12月11日収録）
+まなびたね制作の仮想実験・GPT Imagesによる学習用イラスト。実物の配線図ではありません。
+https://github.com/Kou-no1/denki-no-hoshi/blob/4601f973d82dda3547ef63e4fce43778a6749ea0/README.md
+
+宇宙のものさし（公開版実画面・2026年12月11日収録）
+地球：NASA（PIA18033）
+https://science.nasa.gov/resource/earth-by-suomi-npp/
+月：NASA/JPL/USGS（PIA00405）
+https://science.nasa.gov/photojournal/earths-moon/
+木星：NASA/JPL/University of Arizona（PIA02873）
+https://science.nasa.gov/photojournal/pj-high-resolution-globe-of-jupiter/
+天体画像は教材の情報表示用で、直径比は数値と表示枠で比較します。NASA、JPL等による推奨・承認を意味しません。第三者資料を広告・商品素材へ転用しないでください。
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+https://www.jpl.nasa.gov/jpl-image-use-policy/
+
+かずのものさし（公開版実画面・2026年12月11日収録）
+まなびたね制作、ChatGPT Imagesによるイラスト背景・図鑑。背景は縮尺外です。
+https://github.com/Kou-no1/kazu-no-scale/blob/b1bfff35eefc13268aded41a45a68a3ffc34f8fc/README.md
