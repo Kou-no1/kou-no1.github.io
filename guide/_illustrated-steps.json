@@ -1,1 +1,375 @@
-{"schemaVersion":1,"items":{}}
+{
+  "schemaVersion": 1,
+  "sourceRun": 48710153796,
+  "status": "release_candidate_browser_review",
+  "items": {
+    "junbi-no-tane": {
+      "steps": [
+        {
+          "path": "/guide/assets/steps/junbi-no-tane/01.webp",
+          "alt": "朝・学校・授業などの準備を選ぶ最初の画面",
+          "time": 0.9,
+          "sha256": "b28ae98aadc640b5a8f83f90d1b5a66a9c0c8ed0d8185d66725ecb786978f939"
+        },
+        {
+          "path": "/guide/assets/steps/junbi-no-tane/02.webp",
+          "alt": "支度の順番と開始タイミングを決める画面",
+          "time": 9.4,
+          "sha256": "a0a2615aefb0bd224c5da3d77dae32699cccec5f17c145b5ebe6edd412e94404"
+        },
+        {
+          "path": "/guide/assets/steps/junbi-no-tane/03.webp",
+          "alt": "朝ごはんが完了し、次の支度を示す画面",
+          "time": 15.9,
+          "sha256": "1c353d936f068d7fb9f2fae9f89f297914e1104b4d215c119a9ff205c79badb6"
+        }
+      ],
+      "sourceCommit": "289bc20eca9154e4065f8f518534e4c054200c22",
+      "sourceRun": 48710153796,
+      "previousDemo": {
+        "src": "/portal/assets/demos/junbi-no-tane.mp4",
+        "poster": "/portal/assets/demos/junbi-no-tane.webp",
+        "label": "準備する場面を選び、順番を変更して開始し、一つずつ完了にする操作例"
+      },
+      "newDemo": {
+        "src": "/portal/assets/demos/junbi-no-tane-first-use-v2.mp4",
+        "poster": "/portal/assets/demos/junbi-no-tane-first-use-v2.webp",
+        "label": "準備する場面を選び、順番を変更して開始し、一つずつ完了にする操作例"
+      },
+      "duration": 18.633333,
+      "mediaSha256": {
+        "mp4": "cba74a005ecd5c3b3d09c16d7b8de4b30d5ebd8dfed5398e097ddafb9b9f9a0b",
+        "vtt": "3160485ae34321f2bce1042b08f168b83a4a69fcef95c9c4e2fc6537c5742c64",
+        "webp": "a641008a6f2bfc7a53716a2444a4de04fa8ad6427aea74d1b65e58300e38a82f"
+      },
+      "sourceMediaSha256": {
+        "mp4": "cba74a005ecd5c3b3d09c16d7b8de4b30d5ebd8dfed5398e097ddafb9b9f9a0b",
+        "vtt": "3160485ae34321f2bce1042b08f168b83a4a69fcef95c9c4e2fc6537c5742c64",
+        "webp": "a641008a6f2bfc7a53716a2444a4de04fa8ad6427aea74d1b65e58300e38a82f"
+      },
+      "captionCorrection": null
+    },
+    "moji-no-tane": {
+      "steps": [
+        {
+          "path": "/guide/assets/steps/moji-no-tane/01.webp",
+          "alt": "横線のなぞり書きと見本の画面",
+          "time": 4.6,
+          "sha256": "bcc249fb08b0bd02f7193173fb546a187e049c9efa57b19c81aed0d789fdf212"
+        },
+        {
+          "path": "/guide/assets/steps/moji-no-tane/02.webp",
+          "alt": "横線のなぞり書きの結果画面",
+          "time": 13.9,
+          "sha256": "30bf61d86d1e50014470316597a27426e59d5ab0ea6b2a34c09a3f123e45b3ef"
+        },
+        {
+          "path": "/guide/assets/steps/moji-no-tane/03.webp",
+          "alt": "ひらがな「あ」を指示順になぞった画面",
+          "time": 24.8,
+          "sha256": "0bbf975e45b5659ffd15f773909aa25d71445f79faea9a0d55d908d0832af8c2"
+        }
+      ],
+      "sourceCommit": "48f73cb80a457256d26f1113839ef2d255e3f737",
+      "sourceRun": 48710153796,
+      "previousDemo": {
+        "src": "/portal/assets/demos/moji-no-tane.mp4",
+        "poster": "/portal/assets/demos/moji-no-tane.webp",
+        "label": "横線をなぞって確認し、ひらがな「あ」の筆順と形を練習する操作例"
+      },
+      "newDemo": {
+        "src": "/portal/assets/demos/moji-no-tane-first-use-v2.mp4",
+        "poster": "/portal/assets/demos/moji-no-tane-first-use-v2.webp",
+        "label": "横線をなぞって確認し、ひらがな「あ」の筆順と形を練習する操作例"
+      },
+      "duration": 30.9,
+      "mediaSha256": {
+        "mp4": "eac5e3d2a2f9495f9341d224c0fb593cabb0578c9f03828235c02df21bc33741",
+        "vtt": "255722b0fdd07fb6e427d310fb9041eaabafe01d94f6b1714ef42d46fff18e3b",
+        "webp": "509b95d7bebe8ad4e9ccb5f32d949f8eeccb0708e362e10880a4b007230b7054"
+      },
+      "sourceMediaSha256": {
+        "mp4": "eac5e3d2a2f9495f9341d224c0fb593cabb0578c9f03828235c02df21bc33741",
+        "vtt": "255722b0fdd07fb6e427d310fb9041eaabafe01d94f6b1714ef42d46fff18e3b",
+        "webp": "509b95d7bebe8ad4e9ccb5f32d949f8eeccb0708e362e10880a4b007230b7054"
+      },
+      "captionCorrection": null
+    },
+    "kazoekata": {
+      "steps": [
+        {
+          "path": "/guide/assets/steps/kazoekata/01.webp",
+          "alt": "鉛筆3本の読み方を示す画面",
+          "time": 4.5,
+          "sha256": "13c0754f3fdd04cc70e3215ee4015fc9ea098c76997e76cecf45d35a99b5b379"
+        },
+        {
+          "path": "/guide/assets/steps/kazoekata/02.webp",
+          "alt": "魚の切り身を1切れと数える画面",
+          "time": 19.3,
+          "sha256": "cf1188106312fb76ee02d481b9f7df29fe6cba9e3e505dc18c9a6be63743cc74"
+        },
+        {
+          "path": "/guide/assets/steps/kazoekata/03.webp",
+          "alt": "手紙の数え方の正解と説明が表示された画面",
+          "time": 27.2,
+          "sha256": "c7c31d4733ad8380a80239b50d0db07ac6f0fd089d06bbf743c5d4fa16b5ae5c"
+        }
+      ],
+      "sourceCommit": "037f088a1dd87ebf16726edb408ec089eeb807e2",
+      "sourceRun": 48710153796,
+      "previousDemo": {
+        "src": "/portal/assets/demos/kazoekata.mp4",
+        "poster": "/portal/assets/demos/kazoekata.webp",
+        "label": "鉛筆の数え方や魚の場面による助数詞の違いを見比べ、クイズで確かめる操作例"
+      },
+      "newDemo": {
+        "src": "/portal/assets/demos/kazoekata-first-use-v2.mp4",
+        "poster": "/portal/assets/demos/kazoekata-first-use-v2.webp",
+        "label": "鉛筆の数え方や魚の場面による助数詞の違いを見比べ、クイズで確かめる操作例"
+      },
+      "duration": 33.233333,
+      "mediaSha256": {
+        "mp4": "ab798cce5de035b08cc9029e4f35280e6715f81f39f4cc905e8787c4ceb8ca63",
+        "vtt": "56c555bfb78105d046f490720cef7701b76e1d66dd43a5ab7495c8dbab7238bf",
+        "webp": "a9875a8485f265031aced74047f0a587144a1d0d65d815eadcc5fcbd4620609b"
+      },
+      "sourceMediaSha256": {
+        "mp4": "ab798cce5de035b08cc9029e4f35280e6715f81f39f4cc905e8787c4ceb8ca63",
+        "vtt": "56c555bfb78105d046f490720cef7701b76e1d66dd43a5ab7495c8dbab7238bf",
+        "webp": "a9875a8485f265031aced74047f0a587144a1d0d65d815eadcc5fcbd4620609b"
+      },
+      "captionCorrection": null
+    },
+    "kazu-no-tane": {
+      "steps": [
+        {
+          "path": "/guide/assets/steps/kazu-no-tane/01.webp",
+          "alt": "数える前の3枚のクッキー",
+          "time": 2.8,
+          "sha256": "7dce58dc09b4444968650dbb7d0a835d032fa61263660d2dfa1b9fedb47961d3"
+        },
+        {
+          "path": "/guide/assets/steps/kazu-no-tane/02.webp",
+          "alt": "クッキーを3枚数えて数字を選べる状態",
+          "time": 12.4,
+          "sha256": "167fffb2caa81ebf7452b3a0f57f686b641fc1ca46335e03f6d6d8b480aaf378"
+        },
+        {
+          "path": "/guide/assets/steps/kazu-no-tane/03.webp",
+          "alt": "3を選んで正解した画面",
+          "time": 18.1,
+          "sha256": "1ca77a2fb15442eda7a8b8ec703bfc85a9f06a4f31d92e3818b140c7cb387e95"
+        }
+      ],
+      "sourceCommit": "753f1a9956f07e428e67df9809c6839ee39872da",
+      "sourceRun": 48710153796,
+      "previousDemo": {
+        "src": "/portal/assets/demos/kazu-no-tane.mp4",
+        "poster": "/portal/assets/demos/kazu-no-tane.webp",
+        "label": "「いくつある？」で絵を一つずつタップして数え、答えを選ぶ操作例"
+      },
+      "newDemo": {
+        "src": "/portal/assets/demos/kazu-no-tane-first-use-v2.mp4",
+        "poster": "/portal/assets/demos/kazu-no-tane-first-use-v2.webp",
+        "label": "「いくつある？」で絵を一つずつタップして数え、答えを選ぶ操作例"
+      },
+      "duration": 22.6,
+      "mediaSha256": {
+        "mp4": "cf03abe4bb23007835878cf3750c98603bc6a44c2c47a4ae0194ddcd01019f36",
+        "vtt": "fac16d9ce07a95b55be403380a9ce1235dc87808207243e8a1d4ca8462dc5ee1",
+        "webp": "6e76627ec2ac51e50ca2c624b04ab58ea50a877eab55e9fb920b1394a3e133e7"
+      },
+      "sourceMediaSha256": {
+        "mp4": "cf03abe4bb23007835878cf3750c98603bc6a44c2c47a4ae0194ddcd01019f36",
+        "vtt": "fac16d9ce07a95b55be403380a9ce1235dc87808207243e8a1d4ca8462dc5ee1",
+        "webp": "6e76627ec2ac51e50ca2c624b04ab58ea50a877eab55e9fb920b1394a3e133e7"
+      },
+      "captionCorrection": null
+    },
+    "denki-no-hoshi": {
+      "steps": [
+        {
+          "path": "/guide/assets/steps/denki-no-hoshi/01.webp",
+          "alt": "学年別の電気学習の入口",
+          "time": 1.5,
+          "sha256": "2f5d552b71bb80f8ff70cd7af122e128df58ddc3bc83b56a5d25e8609f8f410e"
+        },
+        {
+          "path": "/guide/assets/steps/denki-no-hoshi/02.webp",
+          "alt": "仮想の乾電池と豆電球をつないで点灯した回路",
+          "time": 20.7,
+          "sha256": "68ac94bb331a52ef24ecb716fa30021f638c3187c540e26f0eb7b85b65d89235"
+        },
+        {
+          "path": "/guide/assets/steps/denki-no-hoshi/03.webp",
+          "alt": "直列と並列の比較測定結果",
+          "time": 27.4,
+          "sha256": "1673d70a6e4122c36445f5b346448e696e4a593072ae477564bc73ce8d6e33a8"
+        }
+      ],
+      "sourceCommit": "4601f973d82dda3547ef63e4fce43778a6749ea0",
+      "sourceRun": 48710153796,
+      "previousDemo": {
+        "src": "/portal/assets/demos/denki-no-hoshi.mp4",
+        "poster": "/portal/assets/demos/denki-no-hoshi.webp",
+        "label": "小3の回路で電池と豆電球をつなぎ、比較実験室で電池のつなぎ方による違いを調べる操作例"
+      },
+      "newDemo": {
+        "src": "/portal/assets/demos/denki-no-hoshi-first-use-v2.mp4",
+        "poster": "/portal/assets/demos/denki-no-hoshi-first-use-v2.webp",
+        "label": "小3の回路で電池と豆電球をつなぎ、比較実験室で電池のつなぎ方による違いを調べる操作例"
+      },
+      "duration": 32.133333,
+      "mediaSha256": {
+        "mp4": "66443a228593a65537fd28336ca677387557853df83cf9e50953fb9e64dd23b0",
+        "vtt": "76525f437cbe12502cbf3897ad3feca4b3562a8e7faf4d2ce6ffcc158280fde9",
+        "webp": "a5fbe313ecffc5826946d527434821a885eda712a6cc183b3bdadf5624cdf6cd"
+      },
+      "sourceMediaSha256": {
+        "mp4": "66443a228593a65537fd28336ca677387557853df83cf9e50953fb9e64dd23b0",
+        "vtt": "76525f437cbe12502cbf3897ad3feca4b3562a8e7faf4d2ce6ffcc158280fde9",
+        "webp": "a5fbe313ecffc5826946d527434821a885eda712a6cc183b3bdadf5624cdf6cd"
+      },
+      "captionCorrection": null
+    },
+    "english-station": {
+      "steps": [
+        {
+          "path": "/guide/assets/steps/english-station/01.webp",
+          "alt": "音・会話・単語・表現を選ぶホーム画面",
+          "time": 1.1,
+          "sha256": "483882ec548a03fd803c8bb226c6b4092c701741d2e6bfc831dae62371fad6ef"
+        },
+        {
+          "path": "/guide/assets/steps/english-station/02.webp",
+          "alt": "数字1の英語 one が表示された画面",
+          "time": 9.8,
+          "sha256": "b67ed73c9c4c754be536f2f4df6446afeedaa26efd8ef6e21750325129bb1a42"
+        },
+        {
+          "path": "/guide/assets/steps/english-station/03.webp",
+          "alt": "単語の理解度を記録して次へ進む画面",
+          "time": 16.3,
+          "sha256": "944667729afa396f6af849e70f6bbfec658e01e2cb7332a260b4496fa9ae709f"
+        }
+      ],
+      "sourceCommit": "03dffc8499ef79e85ddcf95cb0fa1c9c7b19c77d",
+      "sourceRun": 48710153796,
+      "previousDemo": {
+        "src": "/portal/assets/demos/english-station.mp4",
+        "poster": "/portal/assets/demos/english-station.webp",
+        "label": "学年を選び、単語の絵と英語を見比べ、自分で確認して次の単語に進む操作例"
+      },
+      "newDemo": {
+        "src": "/portal/assets/demos/english-station-first-use-v2.mp4",
+        "poster": "/portal/assets/demos/english-station-first-use-v2.webp",
+        "label": "学年を選び、単語の絵と英語を見比べ、自分で確認して次の単語に進む操作例"
+      },
+      "duration": 19.966667,
+      "mediaSha256": {
+        "mp4": "c4a6bb8e8a01f48c22edbf4e0e7f37763a98809d41f8d3d5a785acc68368ca13",
+        "vtt": "67d3d6874d0c3207c0d8805643b96136f3339e2f3e6adb5d8d011b362429b916",
+        "webp": "c3cdb60e6ecc5fab9b01094c26b4b356ead586c362a6d8146821585d880bd1e5"
+      },
+      "sourceMediaSha256": {
+        "mp4": "0a6764b7dfe2268afb738509154cfb8a13fc04283dec17f4bf54494cc676a792",
+        "vtt": "ba801b7d13802ce89fa940a694d18894d88939c43c682210c53a3252257229ce",
+        "webp": "c3cdb60e6ecc5fab9b01094c26b4b356ead586c362a6d8146821585d880bd1e5"
+      },
+      "captionCorrection": "知っていた → 合っていた"
+    },
+    "keisan-flash": {
+      "steps": [
+        {
+          "path": "/guide/assets/steps/keisan-flash/01.webp",
+          "alt": "練習方法と問題数を設定する画面",
+          "time": 3.9,
+          "sha256": "371d90e3091038d77022f03e3b282f44cef4abb4b318fd73de62924988359c62"
+        },
+        {
+          "path": "/guide/assets/steps/keisan-flash/02.webp",
+          "alt": "2足す4の答え6を表示した画面",
+          "time": 13.1,
+          "sha256": "61f56459495cf17d0b494ee90093e7c4670ce97526f49fb177ceb4772e3fb106"
+        },
+        {
+          "path": "/guide/assets/steps/keisan-flash/03.webp",
+          "alt": "5問の練習を終えた結果画面",
+          "time": 29.6,
+          "sha256": "307589ea9a9ba7db09f4950f3081c227eaad4b9acf5ffc67e00329c9f05fac83"
+        }
+      ],
+      "sourceCommit": "4b2833c6d5fff8225132a176873c56029d30900f",
+      "sourceRun": 48710153796,
+      "previousDemo": {
+        "src": "/portal/assets/demos/keisan-flash.mp4",
+        "poster": "/portal/assets/demos/keisan-flash.webp",
+        "label": "たし算の種類を選び、自分のペースで答えを確かめ、5問の練習結果を見る操作例"
+      },
+      "newDemo": {
+        "src": "/portal/assets/demos/keisan-flash-first-use-v2.mp4",
+        "poster": "/portal/assets/demos/keisan-flash-first-use-v2.webp",
+        "label": "たし算の種類を選び、自分のペースで答えを確かめ、5問の練習結果を見る操作例"
+      },
+      "duration": 31.533333,
+      "mediaSha256": {
+        "mp4": "ad65abe1522e840ac79b1ae1b5737b6e47e5caf78731a30be92be6c54fa991c6",
+        "vtt": "e6abd8aab8e38d133b94ba0c69ebb219a645094d82d24cde54127a3ef54e6314",
+        "webp": "5676f22ff83699f75621eb7dd50960cb9ed0ae2f8ef1957782184f93e0ebb434"
+      },
+      "sourceMediaSha256": {
+        "mp4": "ad65abe1522e840ac79b1ae1b5737b6e47e5caf78731a30be92be6c54fa991c6",
+        "vtt": "e6abd8aab8e38d133b94ba0c69ebb219a645094d82d24cde54127a3ef54e6314",
+        "webp": "5676f22ff83699f75621eb7dd50960cb9ed0ae2f8ef1957782184f93e0ebb434"
+      },
+      "captionCorrection": null
+    },
+    "uchu-scale": {
+      "steps": [
+        {
+          "path": "/guide/assets/steps/uchu-scale/01.webp",
+          "alt": "地球と月の直径を同じ縮尺で比べる画面",
+          "time": 3.2,
+          "sha256": "4aae985cf151c508d501f1675bf29895c31dc7416da41185a3f09416ae5b792f"
+        },
+        {
+          "path": "/guide/assets/steps/uchu-scale/02.webp",
+          "alt": "月と地球を入れ替えて表示した直径比",
+          "time": 9.2,
+          "sha256": "cdc1802c4ce5cc3be063d7c8636e9bcfdb0678f1f9ec7b65afab5201f78af3dc"
+        },
+        {
+          "path": "/guide/assets/steps/uchu-scale/03.webp",
+          "alt": "同じ縮尺で地球と木星を比較する画面",
+          "time": 14.8,
+          "sha256": "45997a0e50f07cc79e7282e0f52d6e4266018acac13dd4ab53e24f55701dc19a"
+        }
+      ],
+      "sourceCommit": "71c6b4bfd71a011d995a102a4313c6fa77902f84",
+      "sourceRun": 48710153796,
+      "previousDemo": {
+        "src": "/portal/assets/demos/uchu-scale.mp4",
+        "poster": "/portal/assets/demos/uchu-scale.webp",
+        "label": "地球と月、地球と木星を同じ縮尺で並べ、直径の比を確認する操作例"
+      },
+      "newDemo": {
+        "src": "/portal/assets/demos/uchu-scale-first-use-v2.mp4",
+        "poster": "/portal/assets/demos/uchu-scale-first-use-v2.webp",
+        "label": "地球と月、地球と木星を同じ縮尺で並べ、直径の比を確認する操作例"
+      },
+      "duration": 17.6,
+      "mediaSha256": {
+        "mp4": "3d4b3f917edd386bf94bc6fa5cd9abf90c8a38bae996dc9a18bdc01871b3f526",
+        "vtt": "37317dd11b070a4597821d9dda6c2a021767703efc5679beb82dc95737fbd6f5",
+        "webp": "71a787398ccd582db7328e94bb2139658a7cb683ce1f799d2c962c974a697fb6"
+      },
+      "sourceMediaSha256": {
+        "mp4": "3d4b3f917edd386bf94bc6fa5cd9abf90c8a38bae996dc9a18bdc01871b3f526",
+        "vtt": "37317dd11b070a4597821d9dda6c2a021767703efc5679beb82dc95737fbd6f5",
+        "webp": "71a787398ccd582db7328e94bb2139658a7cb683ce1f799d2c962c974a697fb6"
+      },
+      "captionCorrection": null
+    }
+  }
+}

@@ -100,3 +100,14 @@ https://github.com/Kou-no1/ijin-episode/blob/c102a3eeef31b5619a5ea39b81e3fcb5a56
 まなびのめばえ（公開版実画面・2026年12月11日収録）
 まなびたね制作の統合ポータルと数あそび。森・各領域のイラストは同梱済みのGPT Images制作素材。数量・正答判定はプログラムで描画・計算。実在する利用者の記録は使用していません。
 https://github.com/Kou-no1/manabi-no-mebae/blob/a539bf0c4258e44f33e7a9f49d16bfdd6fae98e7/docs/RELEASE-CHECK.md
+
+2026-12-11 初回操作の改訂動画・実画面ガイド（8作品）
+上記各作品の公開版の素材出典を引き継ぎ、同じ確認済みソース版の操作映像から各3枚の実画面を抜粋しています。動画の画面と教材図版は従来記載のライセンスに従います。
+junbi-no-tane: https://github.com/Kou-no1/junbi-no-tane/tree/289bc20eca9154e4065f8f518534e4c054200c22
+moji-no-tane: https://github.com/Kou-no1/moji-no-tane/tree/48f73cb80a457256d26f1113839ef2d255e3f737
+kazoekata: https://github.com/Kou-no1/kazoekata/tree/037f088a1dd87ebf16726edb408ec089eeb807e2
+kazu-no-tane: https://github.com/Kou-no1/kazu-no-tane/tree/753f1a9956f07e428e67df9809c6839ee39872da
+denki-no-hoshi: https://github.com/Kou-no1/denki-no-hoshi/tree/4601f973d82dda3547ef63e4fce43778a6749ea0
+english-station: https://github.com/Kou-no1/english-station/tree/03dffc8499ef79e85ddcf95cb0fa1c9c7b19c77d
+keisan-flash: https://github.com/Kou-no1/keisan-flash/tree/4b2833c6d5fff8225132a176873c56029d30900f
+uchu-scale: https://github.com/Kou-no1/uchu-scale/tree/71c6b4bfd71a011d995a102a4313c6fa77902f84
