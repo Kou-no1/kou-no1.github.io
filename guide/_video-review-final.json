@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "status": "catalog_registered",
+  "items": [
+    {
+      "id": "manabi-no-mebae",
+      "version": "a539bf0c4258e44f33e7a9f49d16bfdd6fae98e7",
+      "sourceRun": 48696556993,
+      "publicAcceptance": {
+        "status": "pass",
+        "url": "https://manabitane.jp/manabi-no-mebae/",
+        "online_activity_routes": 69,
+        "portal_cache_offline_launches": 8,
+        "child_cache_offline_launches": 8,
+        "js_errors": 0,
+        "physical_devices": "not tested"
+      },
+      "versionEvidence": {
+        "commit": "a539bf0c4258e44f33e7a9f49d16bfdd6fae98e7",
+        "files": {
+          "index.html": "a3dfee74b7b6985a3d8591199adb1f30ad0b37a4cc1ff86c4076e4a095bf9f6d",
+          "app.js": "86e9f99a238df94dbb094e4083a848007fa06c38750591bec066201af3488f91",
+          "core.js": "02969222e9e4b32b845d1088419a0181d3ce510732f80b92d179502bafb73fe8",
+          "catalog.js": "6b0101190ea095549ac04dd59df04015120b387bbafad0ee62d5dd88faa78007",
+          "docs/catalog.json": "fb3e90db0ce877376f88e5ead4a01cac3ffb632a638b8f26a9c173c160e5b837",
+          "sw.js": "5b1b8f549743137a8b0f93ea183b240b3d493406bed181bbecbc625c472b5674",
+          "apps/kazu-no-tane/index.html": "a6c4a7829c629f09548a76d2b2a3b0e3962e8771f435c7b4c995109d13afa689",
+          "apps/kazu-no-tane/app.js": "43dc37ca30c28ff24e836137990002c4f7be410ece0aac58b70ffa5e3c34b3dc",
+          "apps/kazu-no-tane/portal-bridge.js": "3e46b202aa1b5a72e6b898be84be459648defda73884bfd1c2d62b11cf8ed7e9"
+        },
+        "scope": "selected runtime files"
+      },
+      "sha256": {
+        "mp4": "ad865a4d96c0d97cfde72b38ef5d93b19c5cfea3c1911a2a57f8eb12c0721bdb",
+        "webp": "10d7adb86087c6bd9688b6337a612dd5949edc807d048b7ce0810018bba5b45c",
+        "vtt": "965cc7e5b36102ccde9a57af828e4f96eca7dcbf6cdae03c8eb3c1805a288eeb"
+      },
+      "duration": 32.466667,
+      "review": "公開版照合・69活動起動・オフライン16件・抽出フレームと字幕・3画面幅Chrome再生確認済み。物理端末未確認。"
+    }
+  ],
+  "playbackRun": 48697906907,
+  "playbackChecks": {
+    "browser": "Google Chrome",
+    "viewports": [
+      "390x844",
+      "768x1024",
+      "1280x900"
+    ],
+    "passed": 3,
+    "physicalDevices": "not tested"
+  }
+}

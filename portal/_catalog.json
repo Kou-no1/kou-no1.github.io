@@ -2332,7 +2332,7 @@
         "先生"
       ],
       "appUrl": "https://manabitane.jp/ruby-transparent-generator/",
-      "guideUrl": "https://github.com/Kou-no1/ruby-transparent-generator/blob/66a201a28933be540aca1f97a6ab5cfaa6ecffdc/README.md#json%E3%81%AE%E6%83%B3%E5%AE%9A%E5%BD%A2%E5%BC%8F",
+      "guideUrl": "https://manabitane.jp/guide/ruby-transparent-generator/",
       "images": [
         {
           "kind": "screenshot",
@@ -2368,6 +2368,10 @@
         {
           "label": "先生向けポータルに掲載されている実際の教材制作ツール",
           "url": "https://manabitane.jp/apli_portal/"
+        },
+        {
+          "label": "従来の詳しい使い方・仕様の案内",
+          "url": "https://github.com/Kou-no1/ruby-transparent-generator/blob/66a201a28933be540aca1f97a6ab5cfaa6ecffdc/README.md#json%E3%81%AE%E6%83%B3%E5%AE%9A%E5%BD%A2%E5%BC%8F"
         }
       ],
       "quickLabel": null,
@@ -2850,7 +2854,7 @@
         "家庭"
       ],
       "appUrl": "https://manabitane.jp/manabi-no-mebae/",
-      "guideUrl": "https://manabitane.jp/manabi-no-mebae/guide.html",
+      "guideUrl": "https://manabitane.jp/guide/manabi-no-mebae/",
       "images": [
         {
           "kind": "icon",
@@ -2874,6 +2878,10 @@
         {
           "label": "開発元リポジトリ",
           "url": "https://github.com/Kou-no1/manabi-no-mebae"
+        },
+        {
+          "label": "従来の詳しい使い方・仕様の案内",
+          "url": "https://manabitane.jp/manabi-no-mebae/guide.html"
         }
       ],
       "student": {
@@ -2881,6 +2889,11 @@
           "early"
         ],
         "description": "かずや かたち、ことばの あそびを えらぼう。"
+      },
+      "demo": {
+        "src": "/portal/assets/demos/manabi-no-mebae.mp4",
+        "poster": "/portal/assets/demos/manabi-no-mebae.webp",
+        "label": "8つの学びの庭から数あそびを選び、絵を数えて答え、親子で遊ぶ方法を確認する操作例"
       }
     },
     {

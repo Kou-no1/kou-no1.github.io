@@ -99,23 +99,23 @@
       "id": "manabi-no-mebae",
       "name": "まなびのめばえ",
       "appUrl": "https://manabitane.jp/manabi-no-mebae/",
-      "guideUrl": "https://manabitane.jp/manabi-no-mebae/guide.html",
-      "status": "unrecorded",
+      "guideUrl": "https://manabitane.jp/guide/manabi-no-mebae/",
+      "status": "catalog_registered",
       "shots": [
         {
           "sequence": 1,
-          "caption": "学びの領域を選ぶ"
+          "caption": "8つの学びから数あそびを選ぶ"
         },
         {
           "sequence": 2,
-          "caption": "数・形などの遊びを試す"
+          "caption": "絵を一つずつ数えて答える"
         },
         {
           "sequence": 3,
-          "caption": "保護者と次の遊びを考える"
+          "caption": "森に戻って親子で遊ぶ方法を見る"
         }
       ],
-      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+      "recordingNotes": "公開版の実画面・操作状態・映像字幕を確認。69活動のオンライン起動、ポータルキャッシュ・領域キャッシュでのオフライン起動各8件に合格。物理端末未確認。"
     },
     {
       "id": "english-station",
