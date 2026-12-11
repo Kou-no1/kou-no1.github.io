@@ -265,6 +265,14 @@
       }
     },
     {
+      "appUrl": "https://manabitane.jp/manabi-no-mebae/",
+      "demo": {
+        "src": "/portal/assets/demos/manabi-no-mebae.mp4",
+        "label": "8つの学びの庭から数あそびを選び、絵を数えて答え、親子で遊ぶ方法を確認する操作例",
+        "poster": "/portal/assets/demos/manabi-no-mebae.webp"
+      }
+    },
+    {
       "appUrl": "https://manabitane.jp/english-station/",
       "demo": {
         "src": "/portal/assets/demos/english-station.mp4",

@@ -96,3 +96,7 @@ https://github.com/Kou-no1/form-no-tane/blob/a0903e865d2c7c2e2413b2b66938a7080b5
 まなびたねの教材画面。肖像イラストは写真ではなく、紫式部はアプリ内で想像図と明記。参考資料は教材内のリンクを参照してください。
 https://github.com/Kou-no1/ijin-episode/blob/c102a3eeef31b5619a5ea39b81e3fcb5a565a368/index.html
 参考資料：https://www.kyohaku.go.jp/jp/exhibitions/special/2026_genji/
+
+まなびのめばえ（公開版実画面・2026年12月11日収録）
+まなびたね制作の統合ポータルと数あそび。森・各領域のイラストは同梱済みのGPT Images制作素材。数量・正答判定はプログラムで描画・計算。実在する利用者の記録は使用していません。
+https://github.com/Kou-no1/manabi-no-mebae/blob/a539bf0c4258e44f33e7a9f49d16bfdd6fae98e7/docs/RELEASE-CHECK.md
