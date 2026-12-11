@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRun": 48710153796,
-  "status": "additional_batch_browser_review",
+  "status": "browser_review_passed",
   "items": {
     "junbi-no-tane": {
       "steps": [
@@ -376,19 +376,19 @@
         {
           "path": "/guide/assets/steps/kodomo-keizai-city/01.webp",
           "alt": "W01から20コインのおつかいを始める画面",
-          "time": 2.0,
+          "time": 2,
           "sha256": "bd55f48e75c58fbb4977e452239a2eec8b74d97e1a7de76d3e4cd0c9c887f628"
         },
         {
           "path": "/guide/assets/steps/kodomo-keizai-city/02.webp",
           "alt": "水とパンを選んで代金10Cと残額を確かめる画面",
-          "time": 14.0,
+          "time": 14,
           "sha256": "8fb30c44f437501ec3d8a46c0ad2876240fbad0c82eeebb042b40c48f9737b96"
         },
         {
           "path": "/guide/assets/steps/kodomo-keizai-city/03.webp",
           "alt": "おつりが合ったことを確認し、記録を残す画面",
-          "time": 31.0,
+          "time": 31,
           "sha256": "207c4e7ec11551904401d8c2293626f572dd16b27f32be42d809f9530b3453c7"
         }
       ],
@@ -812,9 +812,16 @@
         "kazu-no-scale",
         "kotoba-no-tatsujin"
       ],
-      "status": "release_candidate_browser_review",
+      "status": "browser_review_passed",
       "reviewScope": "第2弾7本63抽出フレームを確認。5作品の各3場面を選定。フォームのたねとまなびのめばえは画面の見切れを改善して別工程で再収録。",
-      "physicalDevices": "not tested"
+      "physicalDevices": "not tested",
+      "acceptance": {
+        "run": 48726432010,
+        "guideChecks": 188,
+        "videoPlaybackChecks": 48,
+        "visualReview": "7 new guides and S09 at 390 and 1280 px (16 screenshots)",
+        "physicalDevices": "not tested"
+      }
     },
     {
       "id": "first-use-batch2b",
@@ -824,9 +831,40 @@
         "form-no-tane",
         "manabi-no-mebae"
       ],
-      "status": "release_candidate_browser_review",
+      "status": "browser_review_passed",
       "reviewScope": "撮り直した2本18抽出フレームを確認。比較映像の再表示・正解表示の保持を確認。各3枚の実画面を選定。",
-      "physicalDevices": "not tested"
+      "physicalDevices": "not tested",
+      "acceptance": {
+        "run": 48726432010,
+        "guideChecks": 188,
+        "videoPlaybackChecks": 48,
+        "visualReview": "7 new guides and S09 at 390 and 1280 px (16 screenshots)",
+        "physicalDevices": "not tested"
+      }
     }
-  ]
+  ],
+  "latestAcceptance": {
+    "run": 48726432010,
+    "guideChecks": {
+      "passed": 188,
+      "total": 188,
+      "widths": [
+        320,
+        390,
+        768,
+        1280
+      ]
+    },
+    "videoChecks": {
+      "passed": 48,
+      "total": 48,
+      "widths": [
+        390,
+        768,
+        1280
+      ]
+    },
+    "preservedCatalog": "47 items, S09 and all existing non-demo data unchanged",
+    "physicalDevices": "not tested"
+  }
 }
