@@ -57,3 +57,20 @@ https://github.com/Kou-no1/kazu-no-tane/blob/753f1a9956f07e428e67df9809c6839ee39
 じゅんびのたね（公開版実画面・2026年12月11日収録）
 まなびたね制作の準備リストと絵カードの操作例。既定の見本リストのみ。実在する利用者情報・写真・音声は使用していません。
 https://github.com/Kou-no1/junbi-no-tane/blob/289bc20eca9154e4065f8f518534e4c054200c22/README.md
+
+もじのたね（公開版実画面・2026年12月11日収録）
+線なぞり・アプリUIはまなびたねの教材。動画に表示されるかな筆順データは KanjiVG by Ulrich Apel and contributors, Copyright 2009–2024、CC BY-SA 3.0 Unported。funclosure/kanakana-strokesからの抽出を含む。JSONからJavaScriptへの変換・抽出・画面表示を経たもの。動画内のKanjiVG由来筆順図・その派生部分も同ライセンスに従います。
+https://kanjivg.tagaini.net/
+https://github.com/KanjiVG/kanjivg
+https://github.com/funclosure/kanakana-strokes
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/Kou-no1/moji-no-tane/blob/48f73cb80a457256d26f1113839ef2d255e3f737/THIRD_PARTY.md
+筆順判定は教材内の目安であり、教科書の字形・筆順指導や成績評価に代わるものではありません。
+
+かぞえかた名人（公開版実画面・2026年12月11日収録）
+まなびたねの独自教材・イラスト。鉛筆・りんごの画像はGPT Imagesによる制作素材、その他の比較・クイズは独自の図解を使用。
+https://github.com/Kou-no1/kazoekata/blob/037f088a1dd87ebf16726edb408ec089eeb807e2/README.md
+
+ことばの達人（公開版実画面・2026年12月11日収録）
+まなびたねの独自制作の語彙教材・イラスト。開発版v0.9.23の画面例。公式検定・受験範囲の保証ではありません。
+https://github.com/Kou-no1/kotoba-no-tatsujin/tree/c31b66c94cc3ee1b952bdd00c2a4ca5a5e6d742c

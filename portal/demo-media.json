@@ -233,6 +233,30 @@
       }
     },
     {
+      "appUrl": "https://manabitane.jp/moji-no-tane/",
+      "demo": {
+        "src": "/portal/assets/demos/moji-no-tane.mp4",
+        "label": "横線をなぞって確認し、ひらがな「あ」の筆順と形を練習する操作例",
+        "poster": "/portal/assets/demos/moji-no-tane.webp"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/kazoekata/",
+      "demo": {
+        "src": "/portal/assets/demos/kazoekata.mp4",
+        "label": "鉛筆の数え方や魚の場面による助数詞の違いを見比べ、クイズで確かめる操作例",
+        "poster": "/portal/assets/demos/kazoekata.webp"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/kotoba-no-tatsujin/",
+      "demo": {
+        "src": "/portal/assets/demos/kotoba-no-tatsujin.mp4",
+        "label": "ことば図鑑で意味・例文・やさしい説明を読み、意味から言葉を選ぶクイズに取り組む操作例",
+        "poster": "/portal/assets/demos/kotoba-no-tatsujin.webp"
+      }
+    },
+    {
       "appUrl": "https://manabitane.jp/uchu-scale/",
       "demo": {
         "src": "/portal/assets/demos/uchu-scale.mp4",
