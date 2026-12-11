@@ -1,0 +1,100 @@
+[
+  {
+    "id": "first-shopping",
+    "title": "はじめてのおつかい",
+    "audience": "家庭・低学年",
+    "art": "glossary/budget.webp",
+    "description": "20Cの買い物を始めて、おつりと残額を確かめる。",
+    "entry": "index.html?worksheet=S09-W01",
+    "steps": [
+      {
+        "seconds": 5,
+        "caption": "ワークW01から「この体験をはじめる」を選びます。"
+      },
+      {
+        "seconds": 6,
+        "caption": "水4Cとパン6Cを、＋ボタンでかごに入れます。"
+      },
+      {
+        "seconds": 6,
+        "caption": "合計10C、残るお金10Cを確認してレジへ。"
+      },
+      {
+        "seconds": 5,
+        "caption": "20Cを出す金額として選びます。"
+      },
+      {
+        "seconds": 6,
+        "caption": "20 − 10 ＝ 10。おつりを入力して確かめます。"
+      },
+      {
+        "seconds": 6,
+        "caption": "必要な品と残額を振り返り、記録を残します。"
+      }
+    ]
+  },
+  {
+    "id": "glossary",
+    "title": "経済大図鑑で数字を比べる",
+    "audience": "家庭・授業",
+    "art": "glossary/profit.webp",
+    "description": "利益の意味を読み、販売価格を変えてグラフで比較する。",
+    "entry": "glossary.html?term=profit",
+    "steps": [
+      {
+        "seconds": 5,
+        "caption": "用語の意味とイラストで、利益について確認します。"
+      },
+      {
+        "seconds": 6,
+        "caption": "売値を3Cに変更し、赤字になる条件を確かめます。"
+      },
+      {
+        "seconds": 6,
+        "caption": "「条件をまとめて比べる」で比較グラフを開きます。"
+      },
+      {
+        "seconds": 6,
+        "caption": "利益の比較では、0より左に赤字を表示します。"
+      },
+      {
+        "seconds": 6,
+        "caption": "比較する項目を売上に変更。利益との違いを考えます。"
+      }
+    ]
+  },
+  {
+    "id": "teacher-demo",
+    "title": "先生向け・授業デモの使い方",
+    "audience": "先生・大型提示",
+    "art": "glossary/supply-overview.webp",
+    "description": "物流の条件を選び、予想してから結果を見せる。",
+    "entry": "teacher.html?topic=logistics",
+    "steps": [
+      {
+        "seconds": 5,
+        "caption": "授業デモから、物流のテーマを開きます。"
+      },
+      {
+        "seconds": 6,
+        "caption": "配送が混雑したときの結果を、先に予想します。"
+      },
+      {
+        "seconds": 5,
+        "caption": "「結果を見せる」を選び、通常時との違いを確認。"
+      },
+      {
+        "seconds": 6,
+        "caption": "差の表で、届く数・価格・不足の変化を考えます。"
+      },
+      {
+        "seconds": 6,
+        "caption": "大きく表示・ふりがな・高コントラストも選べます。"
+      },
+      {
+        "seconds": 6,
+        "caption": "関連教材で深めたり、結果を印刷したりできます。"
+      }
+    ]
+  }
+]

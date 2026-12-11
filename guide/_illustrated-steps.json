@@ -370,6 +370,43 @@
         "webp": "71a787398ccd582db7328e94bb2139658a7cb683ce1f799d2c962c974a697fb6"
       },
       "captionCorrection": null
+    },
+    "kodomo-keizai-city": {
+      "steps": [
+        {
+          "path": "/guide/assets/steps/kodomo-keizai-city/01.webp",
+          "alt": "W01から20コインのおつかいを始める画面",
+          "time": 2.0,
+          "sha256": "bd55f48e75c58fbb4977e452239a2eec8b74d97e1a7de76d3e4cd0c9c887f628"
+        },
+        {
+          "path": "/guide/assets/steps/kodomo-keizai-city/02.webp",
+          "alt": "水とパンを選んで代金10Cと残額を確かめる画面",
+          "time": 14.0,
+          "sha256": "8fb30c44f437501ec3d8a46c0ad2876240fbad0c82eeebb042b40c48f9737b96"
+        },
+        {
+          "path": "/guide/assets/steps/kodomo-keizai-city/03.webp",
+          "alt": "おつりが合ったことを確認し、記録を残す画面",
+          "time": 31.0,
+          "sha256": "207c4e7ec11551904401d8c2293626f572dd16b27f32be42d809f9530b3453c7"
+        }
+      ],
+      "sourceCommit": "04b3456dc7601edcfa3c1b141ad4634dcc9a86bd",
+      "sourceRun": 48687257353,
+      "previousDemo": null,
+      "newDemo": {
+        "src": "/portal/assets/demos/kodomo-keizai-city-first-shopping.mp4",
+        "poster": "/portal/assets/demos/kodomo-keizai-city-first-shopping.png",
+        "label": "20コインで水とパンを選び、おつりを計算して記録する実画面操作例"
+      },
+      "duration": 34,
+      "mediaSha256": {
+        "mp4": "f2c276cf3af1ac956f518275893995b05b7bcc8011bb996e2edcf536394df0e4",
+        "png": "342beb91fffef3c6a69ec1acdcea38eb160e3ec3e6e587bc97049de4cd2ba666",
+        "vtt": "2e9f84909593d0877305b63fb87b9543c0bfa6890818865fead5c2c9464643cc"
+      },
+      "captionCorrection": null
     }
   },
   "acceptance": {

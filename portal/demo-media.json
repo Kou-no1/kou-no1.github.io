@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "appUrl": "https://manabitane.jp/kodomo-keizai-city/",
+      "demo": {
+        "src": "/portal/assets/demos/kodomo-keizai-city-first-shopping.mp4",
+        "label": "20コインで水とパンを選び、おつりを計算して記録する実画面操作例",
+        "poster": "/portal/assets/demos/kodomo-keizai-city-first-shopping.png"
+      }
+    },
+    {
       "appUrl": "https://manabitane.jp/nawatobi-card/",
       "demo": {
         "src": "/portal/assets/demos/nawatobi-card.mp4",

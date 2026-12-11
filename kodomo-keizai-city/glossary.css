@@ -1,0 +1,56 @@
+/* Glossary: independent, responsive reading page. */
+.glossary-header{padding:20px max(16px,calc((100% - 1160px)/2));display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;color:white;background:#20564c}
+.glossary-header h1{margin:3px 0 10px;font-size:clamp(1.8rem,4vw,3rem)}.glossary-header small,.glossary-header p{color:#edf5ec}.glossary-header p{margin-bottom:0}.glossary-header a,.glossary-link{display:inline-flex;min-height:46px;align-items:center;padding:10px 14px;border-radius:12px;background:#20564c;color:#fff;font-weight:800;overflow-wrap:anywhere}
+.glossary-header a{background:#fffdf7;color:#20564c}.glossary main{max-width:1160px;padding:18px clamp(12px,3vw,26px)}
+.glossary-search,.word-actions,.word-next{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.glossary-search input{flex:1;min-width:130px;width:100%;padding:10px;border-radius:12px;border:2px solid #b1c3b7;background:#fff;color:#183c38;min-height:48px}
+.glossary-categories{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.glossary-categories button{min-height:46px;flex:1 1 auto}.glossary-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.word-card{display:flex;flex-direction:column;align-items:stretch;text-align:left;padding:0;overflow:hidden;min-width:0;white-space:normal;line-height:1.5;font-weight:400}.word-card[aria-expanded=true]{border:3px solid #20564c}.word-card img{width:100%;height:118px;object-fit:cover}.word-card img[hidden],.word-detail-head img[hidden]{display:none}.word-copy{padding:12px;display:grid;gap:5px;min-width:0}.word-copy strong{font-size:1.25rem;overflow-wrap:anywhere}.word-reading{color:#4f625b;font-size:.9rem}.word-card p{margin:0;overflow-wrap:anywhere}.word-cta{color:#20564c;font-weight:900;margin-top:4px}
+.word-detail-card{background:#fffdf7;border:2px solid #91b3a3;border-radius:20px;padding:clamp(15px,3vw,30px);margin:18px 0;overflow-wrap:anywhere}.word-detail-head{display:grid;grid-template-columns:minmax(90px,180px) minmax(0,1fr) auto;gap:15px;align-items:center;margin-bottom:18px}.word-detail-head img{width:100%;height:112px;object-fit:cover;border-radius:12px}.word-detail-head h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:0}.word-detail-head p{margin:0}.word-definition{font-size:clamp(1.1rem,2vw,1.4rem);font-weight:800}
+.word-example,.word-quiz{background:#f1f4ec;border:1px solid #c3d5c7;border-radius:14px;padding:16px;margin:14px 0}.word-quiz{background:#fff2d5;border-color:#decb96}.word-choices{display:flex;flex-wrap:wrap;gap:10px}.word-choices button{flex:1 1 140px;min-width:0;white-space:normal;overflow-wrap:anywhere}.word-correct,.word-retry{padding:12px;margin:12px 0 0;background:#fff;border-left:4px solid #287d6f}.word-retry{border-color:#ad7424}.word-next{margin-top:18px}.word-next h3,.word-next p{flex-basis:100%;margin:0}.glossary-empty{grid-column:1/-1}.word-detail-card ruby rt{font-size:.55em}
+@media(max-width:800px){.glossary-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.glossary-grid{gap:8px}.word-card img{height:90px}.word-copy{padding:9px}.word-copy strong{font-size:1.1rem}.word-detail-head{grid-template-columns:85px minmax(0,1fr)}.word-detail-head img{height:85px}.word-detail-head button{grid-column:1/-1}.glossary-header{padding:14px}.glossary-search button{flex:0 1 auto}.word-next a{width:100%;justify-content:center}}
+
+/* RC7: dedicated original art and data-driven interactive examples. */
+.word-card img.word-specific-art{height:auto;aspect-ratio:1.3;object-fit:cover;object-position:center 48%}
+.word-detail-head.word-has-hero{grid-template-columns:minmax(0,1fr) auto}
+.word-figure{margin:0 auto 20px;max-width:507px;border-radius:18px;background:#f4eee2;overflow:hidden;border:1px solid #d9cdbb}
+.word-figure img{width:100%;height:auto;display:block;object-fit:contain}.word-figure img[hidden]{display:none}.word-figure figcaption{padding:12px 14px;color:#46564d;font-size:.92rem}
+.word-visual-panel,.word-related{padding:clamp(14px,2.8vw,22px);background:#edf4ee;border:1px solid #bdd0c2;border-radius:16px;margin:16px 0}
+.word-visual-panel h4{margin:12px 0 6px}.word-fixed{color:#4f625b;font-size:.92rem}.word-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,135px),1fr));gap:10px;margin:15px 0}.word-metric{display:grid;gap:4px;background:#fffdf7;border:1px solid #c5d5ca;border-radius:12px;padding:12px;min-width:0}.word-metric span{font-weight:700}.word-metric strong{font-size:clamp(1.3rem,3.3vw,2rem);font-variant-numeric:tabular-nums;color:#20564c}.word-formula{font-size:clamp(1.1rem,3vw,1.55rem);font-weight:900;line-height:1.6;margin:0;overflow-wrap:anywhere}
+.word-related{background:#f6f1e4;border-color:#d9ccb0}.word-related button{min-height:48px}
+@media(max-width:480px){.word-detail-head.word-has-hero button{grid-column:auto}.word-detail-head.word-has-hero{grid-template-columns:minmax(0,1fr) auto}.word-figure{margin-bottom:16px}.word-card img.word-specific-art{height:auto;aspect-ratio:1}}
+
+.word-metric.word-loss{background:#fff0e9;border:2px solid #a55e3d;color:#873c22}.word-loss small{display:block;color:inherit;line-height:1.5}
+
+/* Numerical schedules: explicit column labels and scoped horizontal scrolling on small screens. */
+.word-table-wrap{overflow-x:auto;max-width:100%;margin:14px 0;border:1px solid #c6d7cb;border-radius:12px;background:#fffdf7}.word-year-table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;table-layout:fixed;font-size:.9rem}.word-year-table caption{font-weight:800;text-align:left;padding:10px;background:#e8f2e9}.word-year-table th,.word-year-table td{border-bottom:1px solid #d7e0d6;padding:9px 6px;text-align:right;overflow-wrap:anywhere}.word-year-table th:first-child{text-align:left;width:17%}.word-year-table thead th{font-size:.82rem;background:#f2f5ef}.word-year-table tbody tr:last-child{background:#e5efe4;font-weight:800}.word-year-table td{white-space:normal}@media(max-width:480px){.word-year-table{font-size:.78rem}.word-year-table thead th{font-size:.73rem}.word-year-table th,.word-year-table td{padding:7px 4px}}
+
+/* RC13: common zero-based exact scales, not decorative approximate quantities. */
+.word-diagram{margin:16px 0;padding:14px;border:1px solid #acc6c0;border-radius:14px;background:#f6faf7;color:#183c38;min-width:0}
+.word-diagram figcaption{font-weight:800;line-height:1.5;font-size:1.05rem}
+.word-diagram-scale{font-size:.86rem;color:#405e58;margin:5px 0 14px}
+.word-bar-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.word-bar-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:5px 10px;min-width:0}
+.word-bar-row>span:first-child{font-weight:700;overflow-wrap:anywhere}
+.word-bar-row strong{font-variant-numeric:tabular-nums;white-space:nowrap}
+.word-bar-track{grid-column:1/-1;height:15px;display:block;border:1px solid #889e98;border-radius:5px;background:#fff;overflow:hidden}
+.word-bar-fill{display:block;height:100%;background:#367f71}
+.word-visual-panel [data-word-action=visual]{min-height:48px}
+@media(max-width:360px){.word-diagram{padding:10px}.word-bar-row{gap:4px 8px}.word-bar-row strong{font-size:.85rem}}
+
+.word-balance small{display:block;color:#294943;font-weight:700;line-height:1.5}.word-balance{border:2px solid #527c73}
+
+/* RC18: visual observation and comparison of all presets; signed values use an explicit zero line. */
+.word-scenes{margin:16px 0;padding:clamp(12px,2.5vw,20px);border:1px solid #b7cbbd;border-radius:16px;background:#fffdf7}
+.word-scene-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:12px}
+.word-scene{margin:0;min-width:0;border:1px solid #c5d5ca;border-radius:13px;overflow:hidden;background:#f5f1e7}
+.word-scene img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;display:block}.word-scene img[hidden]{display:none}.word-scene figcaption{font-size:.92rem;padding:12px;overflow-wrap:anywhere}
+.word-comparison-section{margin:16px 0}.word-comparison-section>[data-word-action=compare-toggle]{min-height:52px;width:100%;white-space:normal;background:#fffdf7;border:2px solid #20564c;color:#20564c}.word-comparison-section>[aria-expanded=true]{background:#20564c;color:#fff}
+.word-comparison{margin-top:12px;background:#fffdf7;border:1px solid #b5ccc0;border-radius:14px;padding:clamp(10px,2.4vw,18px);min-width:0}.word-comparison[hidden]{display:none}
+.word-comparison [data-word-action=compare-metric]{min-height:48px}.word-comparison-chart{margin:16px 0 4px;min-width:0}.word-comparison-chart figcaption{font-weight:800;font-size:1.05rem}
+.word-comparison-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 10px;min-width:0;border-radius:8px;padding:6px;align-items:baseline}.word-comparison-row>span:first-child{overflow-wrap:anywhere}.word-comparison-row strong{white-space:nowrap;font-variant-numeric:tabular-nums}.word-comparison-row[data-selected=true]{outline:2px solid #20564c;background:#e5f1e9}.word-current{font-weight:800;color:#20564c}
+.word-comparison-track{position:relative;grid-column:1/-1;height:18px;border:1px solid #809a90;border-radius:4px;background:#fff;overflow:hidden}.word-comparison-fill{position:absolute;top:0;bottom:0;background:#367f71}.word-comparison-fill.negative{background:repeating-linear-gradient(135deg,#9f542e 0 5px,#edc6ad 5px 8px)}.word-zero-line{position:absolute;top:0;bottom:0;width:2px;background:#172f2b;transform:translateX(-1px)}
+@media(max-width:360px){.word-comparison-row{gap:4px}.word-comparison-row strong{font-size:.85rem}}
+
+/* RC19 category introduction uses checked illustrations or existing category fallback. */
+.word-category-overview{display:grid;grid-template-columns:minmax(90px,160px) minmax(0,1fr);gap:12px;align-items:center;margin:12px 0 0;padding:10px;border:1px solid #c5d5ca;border-radius:14px;background:#f5f1e7}.word-category-overview[hidden]{display:none}.word-category-overview img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;border-radius:10px}.word-category-overview img[hidden]{display:none}.word-category-overview figcaption{font-weight:700;font-size:.92rem;overflow-wrap:anywhere}

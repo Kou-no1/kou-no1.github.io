@@ -1,0 +1,33 @@
+{
+  "status": "reviewed",
+  "source_commit": "6eb2002b0c8180e391485c5b99dfd63a37f1c459",
+  "videos": [
+    {
+      "id": "first-shopping",
+      "seconds": 34,
+      "src": "assets/tutorial/first-shopping.mp4",
+      "poster": "assets/tutorial/first-shopping-poster.png",
+      "captions": "assets/tutorial/first-shopping.vtt",
+      "bytes": 386003,
+      "sha256": "f2c276cf3af1ac956f518275893995b05b7bcc8011bb996e2edcf536394df0e4"
+    },
+    {
+      "id": "glossary",
+      "seconds": 29,
+      "src": "assets/tutorial/glossary.mp4",
+      "poster": "assets/tutorial/glossary-poster.png",
+      "captions": "assets/tutorial/glossary.vtt",
+      "bytes": 309736,
+      "sha256": "1181947f86a006b9ef0620ba9c75082fbef1e27fd4868a748ce3f9171ae4e62c"
+    },
+    {
+      "id": "teacher-demo",
+      "seconds": 34,
+      "src": "assets/tutorial/teacher-demo.mp4",
+      "poster": "assets/tutorial/teacher-demo-poster.png",
+      "captions": "assets/tutorial/teacher-demo.vtt",
+      "bytes": 555034,
+      "sha256": "5f13d6f157e4c84927b965ecfef7fdd0dfef026155960941db3da2adaa3f8be3"
+    }
+  ]
+}

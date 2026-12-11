@@ -1,0 +1,36 @@
+/* Scoped projection layout; no changes to the child-facing learning layout. */
+.teacher-demo{background:#f5f1e7}
+.demo-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px max(16px,calc((100% - 1440px)/2));background:#20564c;color:white;flex-wrap:wrap}
+.demo-header h1{margin:0;font-size:clamp(1.45rem,3.2vw,2.6rem)}.demo-header small{color:#e6f0e9}
+.demo-header button,.demo-header a{background:#fffdf7;color:#183c38;border:2px solid #b2c8bc}
+.demo-header button[aria-pressed=true]{background:#e8b95c;color:#183c38}
+.demo-header a{padding:8px 14px;border-radius:12px;font-weight:700;min-height:46px;display:inline-flex;align-items:center}
+.teacher-demo main{max-width:1440px;padding:20px clamp(12px,2vw,28px) 36px;min-height:0}
+.demo-notice{font-size:.92rem;padding:10px 14px;border:1px solid #b9c9bc;background:#eaf3e9;border-radius:12px}
+.demo-topics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.demo-topics button{min-width:0;text-align:left;line-height:1.5;min-height:80px;overflow-wrap:anywhere}
+.demo-topics small{display:block;color:inherit}
+.demo-card{background:#fffdf7;border:2px solid #c5d7cd;border-radius:22px;padding:clamp(14px,2vw,28px)}
+.demo-intro{display:grid;grid-template-columns:minmax(90px,180px) minmax(0,1fr);gap:18px;align-items:center;margin-bottom:20px}
+.demo-intro img{display:block;width:100%;max-height:180px;object-fit:cover;border-radius:14px}
+.demo-intro img[hidden]{display:none}
+.demo-kicker{color:#20564c;font-weight:900;margin-bottom:4px}.demo-intro h2{font-size:clamp(1.3rem,2.9vw,2.3rem);line-height:1.45}
+.demo-fixed{font-size:1rem;color:#4f625b}
+.demo-choices,.demo-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.demo-choices button{flex:1 1 140px;min-width:0;min-height:52px;white-space:normal;overflow-wrap:anywhere}
+.demo-actions button{min-height:48px}.demo-placeholder{padding:24px;text-align:center;background:#ecf2ec;border:1px dashed #8fafa0;border-radius:14px;font-weight:700}
+.demo-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.demo-column{min-width:0;padding:15px;border-radius:14px;border:2px solid #bbc9c4;background:#f5f4ee}.demo-column.selected{border-color:#20564c;background:#e6f0e9}
+.demo-column h3{font-size:clamp(1.05rem,2vw,1.5rem)}.demo-metric{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px;align-items:baseline;padding:10px 0;border-top:1px solid #bdcfc6}
+.demo-metric span{font-weight:700;min-width:0;overflow-wrap:anywhere}.demo-metric strong{font-size:clamp(1.4rem,3vw,2.3rem);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.demo-think{background:#fff1ce;border:1px solid #dbbf76;border-radius:14px;padding:18px;margin-top:18px}
+.demo-think p{margin:0;font-weight:700}.demo-big main{max-width:1660px;font-size:1.3rem}.demo-big .demo-intro h2{font-size:clamp(1.65rem,3.5vw,3rem)}.demo-big .demo-metric strong{font-size:clamp(1.8rem,4vw,3.5rem)}.demo-big button{min-height:60px}
+@media(max-width:850px){.demo-topics{grid-template-columns:repeat(2,minmax(0,1fr))}.demo-topics button{min-height:64px}.demo-intro{grid-template-columns:100px minmax(0,1fr)}}
+@media(max-width:480px){.demo-intro{grid-template-columns:1fr}.demo-intro img{width:120px;height:90px}.demo-results{grid-template-columns:1fr}.demo-header{padding:12px}.demo-topics button{padding:9px}.demo-card{padding:12px}}
+@media print{.demo-header .demo-actions,.demo-topics,.demo-choices,.demo-card .demo-actions,#demo-status{display:none!important}.demo-card{border:0}.demo-results{grid-template-columns:1fr 1fr}}
+
+/* RC25: projector comparison, print and independent local reading options. */
+.demo-diff-wrap{overflow-x:auto;max-width:100%;margin:16px 0;border:1px solid #b3c9be;border-radius:12px;background:#fff}.demo-difference{width:100%;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums;font-size:.95rem}.demo-difference caption{font-weight:800;padding:10px;text-align:left;background:#e8f1e9}.demo-difference th,.demo-difference td{padding:9px 5px;text-align:right;border-bottom:1px solid #d0ddd5;overflow-wrap:anywhere}.demo-difference th:first-child{text-align:left;width:40%}.demo-difference thead th{background:#f2f5ef}.demo-difference td:last-child{font-weight:800}.demo-next{margin-top:16px;padding:14px;border:1px solid #b3c9be;border-radius:14px;background:#f6faf7}.demo-related-link{display:inline-flex;justify-content:center;align-items:center;min-height:48px;flex:1 1 145px;min-width:0;border-radius:10px;background:#20564c;color:white;padding:8px 10px;font-weight:800;overflow-wrap:anywhere;text-align:center}.demo-big .demo-difference{font-size:1.1rem}.demo-big .demo-next p{font-size:1.1rem}.demo-header .demo-actions{margin-bottom:0}
+.demo-contrast{background:#fff;color:#111}.demo-contrast .demo-card,.demo-contrast .demo-column,.demo-contrast .demo-think,.demo-contrast .demo-next,.demo-contrast .demo-diff-wrap,.demo-contrast .demo-notice,.demo-contrast .demo-placeholder{background:#fff;color:#111;border:2px solid #111}.demo-contrast .demo-header{background:#111;color:#fff}.demo-contrast .demo-fixed,.demo-contrast .demo-kicker{color:#111}.demo-contrast button,.demo-contrast .demo-related-link{background:#fff;color:#111;border:2px solid #111}.demo-contrast button[aria-pressed=true],.demo-contrast button.primary{background:#111;color:#fff;border:2px solid #111}.demo-contrast .demo-header button[aria-pressed=true]{background:#fff;color:#111;outline:3px solid #fff;outline-offset:2px}.demo-contrast .demo-difference caption,.demo-contrast .demo-difference thead th{background:#fff;color:#111}.demo-contrast .demo-difference th,.demo-contrast .demo-difference td,.demo-contrast .demo-metric{border-color:#555}
+@media(max-width:480px){.demo-difference{font-size:.83rem}.demo-big .demo-difference{font-size:.92rem}.demo-header .demo-actions button{flex:1 1 110px;min-width:0;white-space:normal}}
+@media print{.demo-next,.demo-placeholder,.demo-header .demo-actions,.demo-card .demo-actions{display:none!important}.demo-diff-wrap{overflow:visible;border:1px solid #777}.demo-difference tr,.demo-column,.demo-think{break-inside:avoid}.demo-header{background:white!important;color:black!important;padding:4px}.demo-header small{color:black!important}}
