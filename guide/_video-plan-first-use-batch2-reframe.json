@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "policy": {
+    "format": "v2.2: visible paired motion and correct-answer feedback, actual browser viewport 1440×810, no CSS replacement; 2-line captions and credit.",
+    "captions": "画面下の独立した字幕帯。重要な操作部を隠さない。1枚2行以内。既存の芽イラストは許諾済み原本を使用可能。",
+    "recording": "公開HTTPS版を新規ブラウザープロファイルで起動。個人情報・実際の児童記録・顔・音声を使わない。アプリ内の架空のデータのみ。フォームのたねは人物なしの自作練習動画。",
+    "qa": "収録版・URL・操作成功、映像内の字幕・文字・アスペクト比、画面の識別情報なし、素材出典、MP4/H.264再生、ポスター、実画面との一致を確認後にcatalog.demoへ登録。未収録は公開しない。"
+  },
+  "items": [
+    {
+      "id": "manabi-no-mebae",
+      "name": "まなびのめばえ",
+      "appUrl": "https://manabitane.jp/manabi-no-mebae/",
+      "guideUrl": "https://manabitane.jp/guide/manabi-no-mebae/",
+      "status": "candidate_planned",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "学びの入口から数を選ぶ\n数える遊びを始めよう"
+        },
+        {
+          "sequence": 2,
+          "caption": "絵を一つずつ数えて答える\nできたね！を確かめよう"
+        },
+        {
+          "sequence": 3,
+          "caption": "森に戻って親子で遊ぶ\n「おうちのひとと」を開く"
+        }
+      ],
+      "recordingNotes": "第2弾の目視検査で見切れを発見。実画面の比較映像・正解表示の見える位置まで戻り、結果を保持する。"
+    },
+    {
+      "id": "form-no-tane",
+      "name": "フォームのたね",
+      "appUrl": "https://manabitane.jp/form-no-tane/",
+      "guideUrl": "https://manabitane.jp/guide/form-no-tane/",
+      "status": "candidate_planned",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "動画比較を開く\nカメラを使わずに始める"
+        },
+        {
+          "sequence": 2,
+          "caption": "2本の見本動画を選ぶ\n左右に動画が並ぶ"
+        },
+        {
+          "sequence": 3,
+          "caption": "いっしょに再生・停止・1コマ\n2つの動きの違いを見よう"
+        }
+      ],
+      "recordingNotes": "第2弾の目視検査で見切れを発見。実画面の比較映像・正解表示の見える位置まで戻り、結果を保持する。"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+name: First-use batch 2 reframed screen video candidates
+on:
+  push:
+    branches: [guide/first-use-batch2-reframe]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        app: [form-no-tane, manabi-no-mebae]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install recording tools
+        run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-cjk fonts-noto-color-emoji
+      - name: Capture actual public application
+        run: python guide/tools/capture-first-use.py --plan guide/_video-plan-first-use-batch2-reframe.json --editor guide/tools/prepare-first-use-demo-credited.py --id "${{ matrix.app }}" --out "candidate-output/${{ matrix.app }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: first-use-batch2-reframe-${{ matrix.app }}
+          path: candidate-output/${{ matrix.app }}
+          if-no-files-found: warn
+          retention-days: 14

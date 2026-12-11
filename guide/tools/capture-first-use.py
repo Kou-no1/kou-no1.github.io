@@ -464,9 +464,9 @@ def reading_act(page, shot):
 
 def make_motion_sample(path, speed):
     # Local synthetic illustration of a moving block; no persons or original footage.
-    run("ffmpeg","-v","error","-nostdin","-f","lavfi","-i","color=c=0xF2F5E8:s=480x270:r=24:d=6",
-        "-f","lavfi","-i","color=c=0x2D8078:s=56x56:r=24:d=6",
-        "-filter_complex",f"[0:v][1:v]overlay=x='20+{speed}*t':y='95+35*sin(2*t)':shortest=1",
+    run("ffmpeg","-v","error","-nostdin","-f","lavfi","-i","color=c=0xF2F5E8:s=480x270:r=24:d=10",
+        "-f","lavfi","-i","color=c=0x2D8078:s=56x56:r=24:d=10",
+        "-filter_complex",f"[0:v][1:v]overlay=x='20+mod({speed}*t,360)':y='95+35*sin(2*t)':shortest=1",
         "-an","-c:v","libvpx","-b:v","220k","-pix_fmt","yuv420p","-threads","2",str(path))
 
 def form_open(page):
@@ -496,17 +496,23 @@ def form_act(page,shot):
         form_open(page)
     elif shot==2:
         form_load(page)
-        page.locator("#videoCompare").scroll_into_view_if_needed()
+        page.locator(".vc-pair").evaluate("el=>el.scrollIntoView({block:'start',behavior:'instant'})")
     else:
-        guided_click(page.locator("#vcGrid"))
-        expect(page.locator("#vcGrid")).to_have_attribute("aria-pressed","true")
         guided_click(page.locator("#vcPlay"))
+        # Return to the actual video pair immediately after starting playback.
+        page.locator(".vc-pair").evaluate("el=>el.scrollIntoView({block:'start',behavior:'instant'})")
         page.wait_for_function("document.querySelector('#vcVideoA').currentTime>0.8 && document.querySelector('#vcVideoB').currentTime>0.8",timeout=12000)
+        page.wait_for_timeout(1600)
+        assert page.locator("#vcScreenA").evaluate("el=>{const r=el.getBoundingClientRect();return r.top>=0 && r.bottom<=innerHeight+1}")
+        assert page.locator("#vcScreenB").evaluate("el=>{const r=el.getBoundingClientRect();return r.top>=0 && r.bottom<=innerHeight+1}")
         guided_click(page.locator("#vcPause"))
         expect(page.locator("#vcState")).to_contain_text("とめた")
         before=page.locator("#vcSeek").input_value()
         guided_click(page.locator("#vcNext"))
         assert float(page.locator("#vcSeek").input_value())>float(before)
+        page.locator(".vc-pair").evaluate("el=>el.scrollIntoView({block:'start',behavior:'instant'})")
+        page.wait_for_timeout(1900)
+
 
 def ijin_find(page):
     page.locator("#search-input").fill("紫式部")
@@ -555,10 +561,14 @@ def mebae_setup(page,shot):
 def mebae_act(page,shot):
     if shot==1:
         mebae_open_count(page)
+        page.locator(".objects").scroll_into_view_if_needed()
     elif shot==2:
         count=count_mark(page,True)
         guided_click(page.locator('[data-act="answer"][data-val="'+str(count)+'"]'))
         expect(page.locator(".feedback")).to_contain_text("できたね")
+        page.locator(".feedback").evaluate("el=>el.scrollIntoView({block:'center',behavior:'instant'})")
+        assert page.locator(".feedback").evaluate("el=>{const r=el.getBoundingClientRect();return r.top>=0&&r.bottom<=innerHeight+1}")
+        page.wait_for_timeout(2600)
     else:
         guided_click(page.locator(".portal-return"))
         expect(page.locator(".module-card")).to_have_count(8)
@@ -828,8 +838,9 @@ def record_continuous(browser, app, url, temp, evidence):
     """Same browser and question from start to finish; no jump between exercises."""
     ranges=[]
     clips=[]
-    with browser.new_context(viewport={"width":1120,"height":630},device_scale_factor=1,
-                             record_video_dir=str(temp/"continuous"),record_video_size={"width":1120,"height":630},
+    viewport={"width":1440,"height":810} if app in {"form-no-tane","manabi-no-mebae"} else {"width":1120,"height":630}
+    with browser.new_context(viewport=viewport,device_scale_factor=1,
+                             record_video_dir=str(temp/"continuous"),record_video_size=viewport,
                              reduced_motion="reduce",locale="ja-JP",service_workers="block",permissions=[]) as context:
         context.add_init_script(CLICK_INDICATOR)
         page=context.new_page()
