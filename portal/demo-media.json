@@ -321,6 +321,22 @@
       }
     },
     {
+      "appUrl": "https://manabitane.jp/form-no-tane/",
+      "demo": {
+        "src": "/portal/assets/demos/form-no-tane.mp4",
+        "label": "人物のいない見本動画を2本読み込み、同時再生・停止・コマ送りで比較する操作例",
+        "poster": "/portal/assets/demos/form-no-tane.webp"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/ijin-episode/",
+      "demo": {
+        "src": "/portal/assets/demos/ijin-episode.mp4",
+        "label": "紫式部を検索し、想像図とエピソードを確認して本文の文字を大きくする操作例",
+        "poster": "/portal/assets/demos/ijin-episode.webp"
+      }
+    },
+    {
       "appUrl": "https://manabitane.jp/junbi-no-tane/",
       "demo": {
         "src": "/portal/assets/demos/junbi-no-tane.mp4",
