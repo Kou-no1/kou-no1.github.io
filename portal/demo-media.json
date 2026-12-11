@@ -265,11 +265,35 @@
       }
     },
     {
+      "appUrl": "https://manabitane.jp/keisan-flash/",
+      "demo": {
+        "src": "/portal/assets/demos/keisan-flash.mp4",
+        "label": "たし算の種類を選び、自分のペースで答えを確かめ、5問の練習結果を見る操作例",
+        "poster": "/portal/assets/demos/keisan-flash.webp"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/junbi-no-tane/",
+      "demo": {
+        "src": "/portal/assets/demos/junbi-no-tane.mp4",
+        "label": "準備する場面を選び、順番を変更して開始し、一つずつ完了にする操作例",
+        "poster": "/portal/assets/demos/junbi-no-tane.webp"
+      }
+    },
+    {
       "appUrl": "https://manabitane.jp/kamakura-shugaku/",
       "demo": {
         "src": "/portal/assets/demos/t-kamakura-shugaku.mp4",
         "label": "班の予定に出発・到着時刻を入力し、予定の重なりを点検する",
         "poster": "/portal/assets/demos/t-kamakura-shugaku.webp"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/kazu-no-tane/",
+      "demo": {
+        "src": "/portal/assets/demos/kazu-no-tane.mp4",
+        "label": "「いくつある？」で絵を一つずつタップして数え、答えを選ぶ操作例",
+        "poster": "/portal/assets/demos/kazu-no-tane.webp"
       }
     },
     {

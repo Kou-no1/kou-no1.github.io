@@ -210,19 +210,19 @@
       "name": "けいさんフラッシュ",
       "appUrl": "https://manabitane.jp/keisan-flash/",
       "guideUrl": "https://manabitane.jp/guide/keisan-flash/",
-      "status": "unrecorded",
+      "status": "staged_for_review",
       "shots": [
         {
           "sequence": 1,
-          "caption": "計算の種類を選ぶ"
+          "caption": "たし算の種類と練習方法を選ぶ"
         },
         {
           "sequence": 2,
-          "caption": "練習問題に答える"
+          "caption": "自分のペースで答えを確かめる"
         },
         {
           "sequence": 3,
-          "caption": "結果を確認してもう一度"
+          "caption": "5問の練習結果を見る"
         }
       ],
       "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
@@ -298,7 +298,7 @@
       "name": "じゅんびのたね",
       "appUrl": "https://manabitane.jp/junbi-no-tane/",
       "guideUrl": "https://manabitane.jp/junbi-no-tane/guide/",
-      "status": "unrecorded",
+      "status": "staged_for_review",
       "shots": [
         {
           "sequence": 1,
@@ -306,11 +306,11 @@
         },
         {
           "sequence": 2,
-          "caption": "準備する順番を確認"
+          "caption": "順番を決めてスタート"
         },
         {
           "sequence": 3,
-          "caption": "一つずつ完了にする"
+          "caption": "できたら一つずつ完了にする"
         }
       ],
       "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
@@ -320,19 +320,19 @@
       "name": "かずのたね",
       "appUrl": "https://manabitane.jp/kazu-no-tane/",
       "guideUrl": "https://manabitane.jp/guide/kazu-no-tane/",
-      "status": "unrecorded",
+      "status": "staged_for_review",
       "shots": [
         {
           "sequence": 1,
-          "caption": "数える遊びを選ぶ"
+          "caption": "「いくつある？」を選ぶ"
         },
         {
           "sequence": 2,
-          "caption": "絵を一つずつ数える"
+          "caption": "絵を一つずつタップして数える"
         },
         {
           "sequence": 3,
-          "caption": "答えを確認して別の遊びへ"
+          "caption": "答えを選んで次の問題へ"
         }
       ],
       "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
