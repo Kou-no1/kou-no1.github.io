@@ -566,7 +566,7 @@
     {
       "id": "kotoba-no-tane",
       "name": "ことばのたね",
-      "description": "漢字と熟語を選んで、なぞり書きや読み書きテストを作れます。学年に合わせて印刷やPDF保存ができます。",
+      "description": "全1,026字の筆順を見て、熟語や意味の使い分けを練習。苦手な字のプリントや、授業に合う漢字テストを印刷・PDF保存できます。",
       "subjects": [
         "国語",
         "授業支援"
@@ -585,7 +585,7 @@
         "家庭",
         "先生"
       ],
-      "appUrl": "https://manabitane.jp/kotoba-no-tane/",
+      "appUrl": "https://manabitane.jp/kotoba-no-tane/kanji-home.html",
       "guideUrl": "https://manabitane.jp/guide/kotoba-no-tane/",
       "images": [
         {
@@ -602,35 +602,53 @@
         "漢字練習",
         "語彙",
         "書き取り",
-        "プリント"
+        "プリント",
+        "筆順",
+        "書き順",
+        "同音異義語",
+        "家庭学習",
+        "漢字テスト",
+        "復習プリント"
       ],
       "publishedOn": null,
-      "updatedOn": "2026-12-07",
-      "changeSummary": "縦書きの文字表示と、印刷・PDFの読みやすさを改善。",
+      "updatedOn": "2026-12-11",
+      "changeSummary": "v0.63：全教育漢字1,026字の筆順図鑑、4,812語の教材、学年別10コース、誤答だけの別文復習・解説付きプリントを公開。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
       "review": "eligible",
       "evidence": [
         {
-          "label": "まなびたね制作・配当学年・辞書利用時の通信・EDRDGライセンス",
-          "url": "https://github.com/Kou-no1/kotoba-no-tane/blob/0cb4791aefcae16aba017afd878260f3ce99343e/README.md"
+          "label": "学年・目的を選ぶ総合入口",
+          "url": "https://manabitane.jp/kotoba-no-tane/kanji-home.html"
         },
         {
-          "label": "教材作成画面の氏名欄は印刷用の空欄、先生・保護者向けの確認案内",
-          "url": "https://github.com/Kou-no1/kotoba-no-tane/blob/0cb4791aefcae16aba017afd878260f3ce99343e/index.html#L57-L89"
+          "label": "子どもと使う漢字ミニ図鑑・書き順",
+          "url": "https://manabitane.jp/kotoba-no-tane/kanji-study.html"
         },
         {
-          "label": "公式配布のブランドアイコン",
-          "url": "https://github.com/Kou-no1/kotoba-no-tane/blob/0cb4791aefcae16aba017afd878260f3ce99343e/favicon.svg"
+          "label": "家庭で意味の使い分けを練習する",
+          "url": "https://manabitane.jp/kotoba-no-tane/kanji-contrast.html#familyCourse"
         },
         {
-          "label": "更新内容を含む配信コミット",
-          "url": "https://github.com/Kou-no1/kotoba-no-tane/commit/8d08533c878024b901c2e23577d7b119ec59c9e2"
+          "label": "先生向け：10問・50問・自由設定の漢字テスト",
+          "url": "https://manabitane.jp/kotoba-no-tane/test.html"
         },
         {
-          "label": "GitHub Actionsの公開配信成功",
-          "url": "https://github.com/Kou-no1/kotoba-no-tane/actions/runs/47797838361"
+          "label": "先生向け：漢字テストメーカーの詳しい使い方",
+          "url": "https://manabitane.jp/kotoba-no-tane/guide.html"
+        },
+        {
+          "label": "v0.63の教材・出典・保存方法",
+          "url": "https://github.com/Kou-no1/kotoba-no-tane/blob/c6a23151cc49cb98613b8ef762a1668cec008f87/README.md"
+        },
+        {
+          "label": "全字・印刷・配布用ビルド検証",
+          "url": "https://github.com/Kou-no1/kotoba-no-tane/actions/runs/48726663748"
+        },
+        {
+          "label": "v0.63の本番配信成功",
+          "url": "https://github.com/Kou-no1/kotoba-no-tane/actions/runs/48726945125"
         }
       ],
       "quickLabel": null,
@@ -639,7 +657,7 @@
       "demo": {
         "src": "/portal/assets/demos/kotoba-no-tane.mp4",
         "poster": "/portal/assets/demos/kotoba-no-tane.webp",
-        "label": "「星」を選び、なぞり書きの練習用紙を作る操作例"
+        "label": "「星」を選び、なぞり書きの用紙を作る従来の操作例（旧版画面）"
       }
     },
     {
@@ -3934,6 +3952,14 @@
         "src": "/portal/assets/demos/todofuken.mp4",
         "poster": "/portal/assets/demos/todofuken.webp",
         "label": "地方別パズルで栃木県のピースを関東地図にはめる"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/kotoba-no-tane/",
+      "demo": {
+        "src": "/portal/assets/demos/kotoba-no-tane.mp4",
+        "poster": "/portal/assets/demos/kotoba-no-tane.webp",
+        "label": "「星」を選び、なぞり書きの用紙を作る従来の操作例（旧版画面）"
       }
     }
   ]
