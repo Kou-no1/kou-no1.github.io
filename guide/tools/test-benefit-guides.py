@@ -12,6 +12,7 @@ ROOT=Path(__file__).resolve().parents[2]
 CAT=json.loads((ROOT/"portal/_catalog.json").read_text(encoding="utf-8"))
 BEN=json.loads((ROOT/"guide/_benefits.json").read_text(encoding="utf-8"))["items"]
 WORKS=[i for i in CAT["items"] if i["status"]=="published" and i["review"]=="eligible"]
+ILLUSTRATED=json.loads((ROOT/"guide/_illustrated-steps.json").read_text(encoding="utf-8"))["items"]
 SAMPLE={"keisan-no-hoshi","nawatobi-card","todofuken","katachi-no-hoshi","junbi-no-tane","teacherchi","denki-no-hoshi","manabi-no-mebae","ruby-transparent-generator"}
 WIDTHS=[(320,720),(390,844),(768,1024),(1280,900)]
 
@@ -87,6 +88,19 @@ def main():
                                 expect(page.locator(".guide-hero .action")).to_have_text(b["cta"])
                                 expect(page.locator(".guide-steps li")).to_have_count(3)
                                 expect(page.locator("#how-to .guide-step-copy strong")).to_have_count(3)
+                                pictures=page.locator("#how-to .guide-step-picture img")
+                                expect(pictures).to_have_count(3 if id in ILLUSTRATED else 0)
+                                if id in ILLUSTRATED:
+                                    for index in range(3):
+                                        picture=pictures.nth(index)
+                                        picture.scroll_into_view_if_needed()
+                                        expect(picture).to_have_attribute("alt",ILLUSTRATED[id]["steps"][index]["alt"])
+                                        expect(picture).to_have_attribute("src",ILLUSTRATED[id]["steps"][index]["path"])
+                                        page.wait_for_function("(img)=>img.complete && img.naturalWidth===1064 && img.naturalHeight===600",arg=picture.element_handle())
+                                        assert picture.evaluate("el=>{const r=el.getBoundingClientRect(); return r.left>=0 && r.right<=innerWidth+1 && r.width>0}")
+                                    if width in (390,1280):
+                                        page.locator("#how-to").screenshot(path=str(out/f"{id}-{width}-illustrated.png"),animations="disabled")
+
                                 expect(page.locator("#how-to a[href='#demo']")).to_be_visible()
                                 expect(page.locator("#how-to .action")).to_have_attribute("href",i["appUrl"])
                                 assert page.locator("#how-to").evaluate("el=>Boolean(el.compareDocumentPosition(document.querySelector('#demo')) & Node.DOCUMENT_POSITION_FOLLOWING)")
