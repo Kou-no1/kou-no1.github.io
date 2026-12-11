@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "policy": {
+    "format": "v2.1: real public screen, one continuous browser session, independent 2-line Japanese captions and brand credit; never publish unreviewed candidates",
+    "review": "selected runtime source hashes verified; Vite build artifacts matched; actual user-facing controls only; no real learner data, no fabricated interface or outcome"
+  },
+  "items": [
+    {
+      "id": "katachi-no-hoshi",
+      "name": "カタチのほし",
+      "appUrl": "https://manabitane.jp/katachi-no-hoshi/",
+      "guideUrl": "https://manabitane.jp/guide/katachi-no-hoshi/",
+      "status": "candidate_planned",
+      "version": "0180b3753ccb59df7b9abf65b7da663a87704941",
+      "deployRun": 47611067353,
+      "files": [],
+      "build": "vite",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "問題集で「くるっと あわせよう」\n点線とピースの向きを見る"
+        },
+        {
+          "sequence": 2,
+          "caption": "「くるっと」で右に90度\n形の向きが変わるよ"
+        },
+        {
+          "sequence": 3,
+          "caption": "点線まで運んで確かめる\nぴったり合うか見てみよう"
+        }
+      ]
+    },
+    {
+      "id": "kanken",
+      "name": "漢検 まなび帖",
+      "appUrl": "https://manabitane.jp/kanken/",
+      "guideUrl": "https://manabitane.jp/guide/kanken/",
+      "status": "candidate_planned",
+      "version": "4b2b0c304d06f51306657317bab6cbb1aabc5fc6",
+      "deployRun": 48268109191,
+      "files": [
+        "index.html",
+        "js/main.js",
+        "js/views/grades.js",
+        "js/views/strokes.js",
+        "js/handwrite.js",
+        "js/stroke-drawing.js",
+        "data/grades.json"
+      ],
+      "build": "static",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "学年を選んで学習を始める\n「書きじゅん・なぞり書き」へ"
+        },
+        {
+          "sequence": 2,
+          "caption": "「一」を選び「一画すすむ」\n書き始めと進む向きを確認"
+        },
+        {
+          "sequence": 3,
+          "caption": "見本をなぞって練習する\n自動採点ではなく見比べよう"
+        }
+      ]
+    },
+    {
+      "id": "kotoba-no-tane",
+      "name": "ことばのたね",
+      "appUrl": "https://manabitane.jp/kotoba-no-tane/",
+      "guideUrl": "https://manabitane.jp/guide/kotoba-no-tane/",
+      "status": "candidate_planned",
+      "version": "c6a23151cc49cb98613b8ef762a1668cec008f87",
+      "deployRun": 48726945125,
+      "files": [
+        "index.html",
+        "kotoba-core.js"
+      ],
+      "build": "static",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "学年と漢字を選ぶ\n小学2年の「星」で試そう"
+        },
+        {
+          "sequence": 2,
+          "caption": "「漢字なぞり書き」を選ぶ\n練習用のマスを用意する"
+        },
+        {
+          "sequence": 3,
+          "caption": "プリントの見た目を確認\n「印刷 / PDF保存」から出力"
+        }
+      ]
+    },
+    {
+      "id": "detective-science",
+      "name": "理科捜査局",
+      "appUrl": "https://manabitane.jp/detective-science/",
+      "guideUrl": "https://manabitane.jp/guide/detective-science/",
+      "status": "candidate_planned",
+      "version": "f6837a418075d47faf198b30d6be0c18126aeb06",
+      "deployRun": 48038856613,
+      "files": [
+        "index.html",
+        "sw.js"
+      ],
+      "build": "static",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "通常捜査で小3の磁石へ\n最初の事件を開こう"
+        },
+        {
+          "sequence": 2,
+          "caption": "証拠AとBを選ぶ\n違う材料の結果を比べよう"
+        },
+        {
+          "sequence": 3,
+          "caption": "結論と根拠を選んで提出\n事件解決と解説を確かめる"
+        }
+      ]
+    }
+  ]
+}
