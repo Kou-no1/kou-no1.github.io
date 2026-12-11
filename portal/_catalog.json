@@ -819,7 +819,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/graph-no-tane/dist/index.html",
-      "guideUrl": "https://manabitane.jp/graph-no-tane/#%E3%81%99%E3%81%90%E8%A9%A6%E3%81%99",
+      "guideUrl": "https://manabitane.jp/guide/graph-no-tane/",
       "images": [
         {
           "kind": "screenshot",
@@ -869,6 +869,10 @@
         {
           "label": "更新版のPages配信成功（日本時間）",
           "url": "https://api.github.com/repos/Kou-no1/graph-no-tane/deployments/6344472630/statuses"
+        },
+        {
+          "label": "アプリ内の詳しい使い方・利用条件",
+          "url": "https://manabitane.jp/graph-no-tane/#%E3%81%99%E3%81%90%E8%A9%A6%E3%81%99"
         }
       ],
       "quickLabel": null,
@@ -1448,7 +1452,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/enotane/",
-      "guideUrl": "https://manabitane.jp/enotane/?view=help",
+      "guideUrl": "https://manabitane.jp/guide/enotane/",
       "images": [
         {
           "kind": "icon",
@@ -1540,7 +1544,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/recorder-quest/",
-      "guideUrl": "https://manabitane.jp/recorder-quest/#guide",
+      "guideUrl": "https://manabitane.jp/guide/recorder-quest/",
       "images": [
         {
           "kind": "screenshot",
@@ -2544,7 +2548,7 @@
         "授業"
       ],
       "appUrl": "https://manabitane.jp/kazoekata/",
-      "guideUrl": "https://manabitane.jp/kazoekata/#about",
+      "guideUrl": "https://manabitane.jp/guide/kazoekata/",
       "images": [
         {
           "kind": "icon",
@@ -3451,7 +3455,7 @@
         "家庭"
       ],
       "appUrl": "https://manabitane.jp/junbi-no-tane/",
-      "guideUrl": "https://manabitane.jp/junbi-no-tane/guide/",
+      "guideUrl": "https://manabitane.jp/guide/junbi-no-tane/",
       "images": [
         {
           "kind": "icon",
@@ -3483,6 +3487,10 @@
         {
           "label": "GitHub Actionsの公開配信成功",
           "url": "https://github.com/Kou-no1/junbi-no-tane/actions/runs/47524258162"
+        },
+        {
+          "label": "アプリ内の詳しい使い方・利用条件",
+          "url": "https://manabitane.jp/junbi-no-tane/guide/"
         }
       ],
       "student": {
