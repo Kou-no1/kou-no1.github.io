@@ -41,13 +41,13 @@ def action(page, name, target=None):
     sel = '[data-action="' + name + '"]'
     if target is not None:
         sel += '[data-target="' + target + '"]'
-    page.locator(sel).first.click()
+    guided_click(page.locator(sel).first)
 
 def denki_setup(page, shot):
     expect(page.locator(".grade-entry").first).to_be_visible(timeout=25000)
     if shot == 2:
-        page.locator('.grade-entry[data-course="g3"]').click()
-        page.locator('[data-lesson="3-1"]').first.click()
+        guided_click(page.locator('.grade-entry[data-course="g3"]'))
+        guided_click(page.locator('[data-lesson="3-1"]').first)
         expect(page.locator("#circuit")).to_be_visible()
         page.locator("#circuit").scroll_into_view_if_needed()
     if shot == 3:
@@ -58,15 +58,15 @@ def denki_setup(page, shot):
 
 def denki_act(page, shot):
     if shot == 1:
-        page.locator('.grade-entry[data-course="g3"]').click()
+        guided_click(page.locator('.grade-entry[data-course="g3"]'))
         expect(page.locator('[data-lesson="3-1"]').first).to_be_visible()
         page.wait_for_timeout(800)
-        page.locator('[data-lesson="3-1"]').first.click()
+        guided_click(page.locator('[data-lesson="3-1"]').first)
         expect(page.locator("#circuit")).to_be_visible()
         page.locator("#circuit").scroll_into_view_if_needed()
     elif shot == 2:
         for terminal in ["b:a", "l:a", "b:b", "l:b"]:
-            page.locator('[data-terminal="' + terminal + '"]').click()
+            guided_click(page.locator('[data-terminal="' + terminal + '"]'))
             page.wait_for_timeout(600)
         expect(page.locator('[data-wire]').first).to_be_visible()
         # This is the same sequence used by the deployed version's browser regression test.
@@ -81,25 +81,25 @@ def denki_act(page, shot):
 def uchu_setup(page, shot):
     expect(page.locator('[data-mode="compare"]')).to_be_visible(timeout=25000)
     if shot >= 2:
-        page.locator('[data-mode="compare"]').click()
-        page.locator("#presets").get_by_role("button", name="地球と月", exact=True).click()
+        guided_click(page.locator('[data-mode="compare"]'))
+        guided_click(page.locator("#presets").get_by_role("button", name="地球と月", exact=True))
         expect(page.locator("#ratio")).to_contain_text("3.67", timeout=10000)
         page.locator("#compareView").scroll_into_view_if_needed()
 
 def uchu_act(page, shot):
     if shot == 1:
-        page.locator('[data-mode="compare"]').click()
-        page.locator("#presets").get_by_role("button", name="地球と月", exact=True).click()
+        guided_click(page.locator('[data-mode="compare"]'))
+        guided_click(page.locator("#presets").get_by_role("button", name="地球と月", exact=True))
         expect(page.locator("#left")).to_have_value("earth")
         expect(page.locator("#right")).to_have_value("moon")
         page.locator("#compareView").scroll_into_view_if_needed()
     elif shot == 2:
-        page.locator("#swap").click()
+        guided_click(page.locator("#swap"))
         expect(page.locator("#left")).to_have_value("moon")
         expect(page.locator("#right")).to_have_value("earth")
         page.locator("#compareView").scroll_into_view_if_needed()
     else:
-        page.locator("#presets").get_by_role("button", name="地球と木星", exact=True).click()
+        guided_click(page.locator("#presets").get_by_role("button", name="地球と木星", exact=True))
         expect(page.locator("#right")).to_have_value("jupiter")
         expect(page.locator("#ratio")).to_contain_text("11")
         page.locator("#ratio").scroll_into_view_if_needed()
@@ -107,53 +107,53 @@ def uchu_act(page, shot):
 def kazu_setup(page, shot):
     expect(page.locator("#next")).to_be_visible(timeout=25000)
     if shot >= 2:
-        page.locator('[data-category="things"]').click()
-        page.locator('[data-object="apple"]').click()
+        guided_click(page.locator('[data-category="things"]'))
+        guided_click(page.locator('[data-object="apple"]'))
         expect(page.locator("#range")).to_have_value("0")
         if shot == 3:
-            page.locator("#next").click()
-            page.locator("#next").click()
+            guided_click(page.locator("#next"))
+            guided_click(page.locator("#next"))
             expect(page.locator("#decimal")).to_have_text("100")
             page.locator("#next").scroll_into_view_if_needed()
 
 def kazu_act(page, shot):
     if shot == 1:
-        page.locator('[data-category="water"]').click()
+        guided_click(page.locator('[data-category="water"]'))
         expect(page.locator("#waterBar")).to_be_visible()
         page.wait_for_timeout(800)
-        page.locator('[data-category="things"]').click()
-        page.locator('[data-object="apple"]').click()
+        guided_click(page.locator('[data-category="things"]'))
+        guided_click(page.locator('[data-object="apple"]'))
         expect(page.locator('[data-object="apple"]')).to_have_attribute("aria-pressed","true")
     elif shot == 2:
-        page.locator("#next").click()
+        guided_click(page.locator("#next"))
         expect(page.locator("#decimal")).to_have_text("10")
         page.wait_for_timeout(900)
-        page.locator("#next").click()
+        guided_click(page.locator("#next"))
         expect(page.locator("#decimal")).to_have_text("100")
     else:
-        page.locator('[data-mode="line"]').click()
+        guided_click(page.locator('[data-mode="line"]'))
         expect(page.locator('[data-mode="line"]')).to_have_attribute("aria-pressed","true")
         expect(page.locator("#ratio")).not_to_be_empty()
         page.locator("#ratio").scroll_into_view_if_needed()
 
 def flash_ready(page):
-    page.locator('[data-action="op"][data-value="add"]').click()
-    page.locator('.level-button[data-action="level"]').first.click()
+    guided_click(page.locator('[data-action="op"][data-value="add"]'))
+    guided_click(page.locator('.level-button[data-action="level"]').first)
     expect(page.locator("body")).to_have_attribute("data-screen","ready")
-    page.locator("details.settings summary").click()
+    guided_click(page.locator("details.settings summary"))
     page.locator('input[name="mode"][value="manual"]').check()
     page.locator('input[name="count"][value="5"]').check()
-    page.locator("details.settings summary").click()
+    guided_click(page.locator("details.settings summary"))
 
 def flash_setup(page, shot):
     expect(page.locator('[data-action="op"][data-value="add"]')).to_be_visible(timeout=25000)
     if shot >= 2:
         flash_ready(page)
-        page.locator('[data-action="start"]').click()
+        guided_click(page.locator('[data-action="start"]'))
         expect(page.locator(".equation")).to_be_visible()
     if shot == 3:
         for _ in range(8):
-            page.locator('[data-action="advance"]').click()
+            guided_click(page.locator('[data-action="advance"]'))
         expect(page.locator("body")).to_have_attribute("data-screen","play")
 
 def flash_act(page, shot):
@@ -161,29 +161,29 @@ def flash_act(page, shot):
         flash_ready(page)
         expect(page.locator(".ready-preview")).to_be_visible()
     elif shot == 2:
-        page.locator('[data-action="advance"]').click()
+        guided_click(page.locator('[data-action="advance"]'))
         expect(page.locator(".solution")).not_to_be_empty()
         page.wait_for_timeout(800)
-        page.locator('[data-action="advance"]').click()
+        guided_click(page.locator('[data-action="advance"]'))
         expect(page.locator(".play-meta")).to_contain_text("2 / 5")
     else:
-        page.locator('[data-action="advance"]').click()
+        guided_click(page.locator('[data-action="advance"]'))
         page.wait_for_timeout(700)
-        page.locator('[data-action="advance"]').click()
+        guided_click(page.locator('[data-action="advance"]'))
         expect(page.locator(".result")).to_be_visible()
         expect(page.locator(".result-number")).to_contain_text("5")
 
 def count_open(page):
-    page.locator('.tile[data-act="open"][data-val="count"]').click()
+    guided_click(page.locator('.tile[data-act="open"][data-val="count"]'))
     expect(page.locator('.objbutton[data-act="mark"]').first).to_be_visible()
 
 def count_mark(page, slow=False):
     count=page.locator('.objbutton[data-act="mark"]').count()
     assert 1 <= count <= 30, "unexpected counting exercise"
     for _ in range(count):
-        page.locator('.objbutton[data-act="mark"]:not([disabled])').first.click()
+        guided_click(page.locator('.objbutton[data-act="mark"]:not([disabled])').first)
         if slow:
-            page.wait_for_timeout(230)
+            page.wait_for_timeout(350)
     expect(page.locator('.count-tools')).to_contain_text(str(count)+"こ")
     expect(page.locator('[data-act="answer"][data-val="'+str(count)+'"]')).to_be_visible()
     return count
@@ -203,43 +203,44 @@ def tane_act(page, shot):
         count_mark(page, True)
     else:
         count=page.locator('.objbutton[data-act="mark"]').count()
-        page.locator('[data-act="answer"][data-val="'+str(count)+'"]').click()
+        guided_click(page.locator('[data-act="answer"][data-val="'+str(count)+'"]'))
         expect(page.locator(".feedback")).to_contain_text("できたね")
-        page.wait_for_timeout(1000)
-        page.locator('[data-act="next"]').first.click()
+        page.locator(".feedback").scroll_into_view_if_needed()
+        page.wait_for_timeout(2700)
+        guided_click(page.locator('[data-act="next"]').first)
         expect(page.locator('.objbutton[data-act="mark"]').first).to_be_visible()
 
 def junbi_setup(page, shot):
     expect(page.locator('.tile [data-act="start"]').first).to_be_visible(timeout=25000)
     if shot >= 2:
-        page.locator('.tile [data-act="start"]').first.click()
+        guided_click(page.locator('.tile [data-act="start"]').first)
         expect(page.locator(".setup-list")).to_be_visible()
     if shot == 3:
-        page.locator('[data-act="setup-start"]').click()
+        guided_click(page.locator('[data-act="setup-start"]'))
         expect(page.locator(".runmain")).to_be_visible()
 
 def junbi_act(page, shot):
     if shot == 1:
-        page.locator('.tile [data-act="start"]').first.click()
+        guided_click(page.locator('.tile [data-act="start"]').first)
         expect(page.locator(".setup-list")).to_be_visible()
     elif shot == 2:
         expect(page.locator(".setup-row").first).to_be_visible()
         before=page.locator(".setup-row .setup-task strong").all_text_contents()
         assert len(before)>1, "sample list needs two steps"
-        page.locator('[data-act="setup-down"]:not([disabled])').first.click()
+        guided_click(page.locator('[data-act="setup-down"]:not([disabled])').first)
         after=page.locator(".setup-row .setup-task strong").all_text_contents()
         assert before[0]==after[1] and before[1]==after[0], "order did not change"
         page.wait_for_timeout(1000)
-        page.locator('[data-act="setup-start"]').click()
+        guided_click(page.locator('[data-act="setup-start"]'))
         expect(page.locator(".runmain")).to_be_visible()
     else:
         old=page.locator(".progress").inner_text()
         if page.locator(".task-start.primary").count():
-            page.locator(".task-start.primary").click()
+            guided_click(page.locator(".task-start.primary"))
         for step in page.locator('[data-act="step-check"][aria-pressed="false"]').all():
             if step.is_visible() and step.is_enabled():
-                step.click()
-        page.locator('[data-act="done"]:not([disabled])').click()
+                guided_click(step)
+        guided_click(page.locator('[data-act="done"]:not([disabled])'))
         expect(page.locator(".progress")).not_to_have_text(old)
         expect(page.locator(".progress")).to_contain_text("1 /")
 
@@ -247,7 +248,7 @@ def moji_click(page, action, value=None):
     selector='button[data-action="'+action+'"]'
     if value is not None:
         selector+='[data-value="'+value+'"]'
-    page.locator(selector).first.click()
+    guided_click(page.locator(selector).first)
 
 def moji_open(page, letter=False):
     moji_click(page,"catalog","hira") if letter else moji_click(page,"pen")
@@ -290,39 +291,40 @@ def moji_act(page, shot):
 def kazoekata_setup(page, shot):
     expect(page.locator(".action-card").first).to_be_visible(timeout=25000)
     if shot==2:
-        page.locator('.action-card[href="#compare"]').click()
+        guided_click(page.locator('.action-card[href="#compare"]'))
         expect(page.locator(".scene-theme-card").first).to_be_visible()
         page.goto("https://manabitane.jp/kazoekata/#scene/0")
         expect(page.locator("#sceneReveal")).to_be_visible()
     elif shot==3:
-        page.locator('.action-card[href="#quiz"]').click()
-        page.locator('.level-action[data-start="1"]').click()
+        guided_click(page.locator('.action-card[href="#quiz"]'))
+        guided_click(page.locator('.level-action[data-start="1"]'))
         expect(page.locator(".choice").first).to_be_visible()
 
 def kazoekata_act(page, shot):
     if shot==1:
-        page.locator('.action-card[href="#reading"]').click()
-        page.locator('.lab-number[data-lab-number="3"]').click()
+        guided_click(page.locator('.action-card[href="#reading"]'))
+        guided_click(page.locator('.lab-number[data-lab-number="3"]'))
         expect(page.locator(".lab-reading")).to_have_text("さんぼん")
         page.locator(".lab-result").scroll_into_view_if_needed()
     elif shot==2:
-        page.locator("#sceneReveal").click()
+        guided_click(page.locator("#sceneReveal"))
         expect(page.locator(".scene-reading")).to_contain_text("いっぴき")
-        page.wait_for_timeout(700)
-        page.locator('.scene-choice[data-scene-index="2"]').click()
-        page.locator("#sceneReveal").click()
+        page.locator(".scene-reading").scroll_into_view_if_needed()
+        page.wait_for_timeout(2500)
+        guided_click(page.locator('.scene-choice[data-scene-index="2"]'))
+        guided_click(page.locator("#sceneReveal"))
         expect(page.locator(".scene-reading")).to_contain_text("ひときれ")
         page.locator("#sceneAnswer").scroll_into_view_if_needed()
     else:
-        page.locator(".choice").first.click()
+        check_quiz_answer(page)
         expect(page.locator("#next")).to_be_visible()
         page.locator("#next").scroll_into_view_if_needed()
         page.wait_for_timeout(900)
-        page.locator("#next").click()
+        guided_click(page.locator("#next"))
         expect(page.locator(".progressrow")).to_contain_text("2 / 10")
 
 def kotoba_dictionary(page):
-    page.locator('header nav a[href="#/dictionary"]').click()
+    guided_click(page.locator('header nav a[href="#/dictionary"]'))
     expect(page.locator('main h1')).to_contain_text("ことば図鑑")
     page.locator(".entry-link").first.wait_for(state="visible")
 
@@ -332,11 +334,11 @@ def kotoba_setup(page, shot):
     if shot==2:
         kotoba_dictionary(page)
     elif shot==3:
-        page.locator('header nav a[href="#/quiz"]').click()
-        page.get_by_role("button",name="すべてのことば",exact=False).click()
-        page.get_by_role("button",name="すべてのレベル",exact=False).click()
-        page.get_by_role("button",name="意味から言葉を選ぶ",exact=False).click()
-        page.get_by_role("button",name="5問",exact=False).click()
+        guided_click(page.locator('header nav a[href="#/quiz"]'))
+        guided_click(page.get_by_role("button",name="すべてのことば",exact=False))
+        guided_click(page.get_by_role("button",name="すべてのレベル",exact=False))
+        guided_click(page.get_by_role("button",name="意味から言葉を選ぶ",exact=False))
+        guided_click(page.get_by_role("button",name="5問",exact=False))
         expect(page.locator(".quiz-option").first).to_be_visible()
 
 def kotoba_act(page, shot):
@@ -345,26 +347,26 @@ def kotoba_act(page, shot):
         expect(page.locator(".illustrated-list")).to_be_visible()
         page.locator(".entry-link").first.scroll_into_view_if_needed()
     elif shot==2:
-        page.locator(".entry-link").first.click()
+        guided_click(page.locator(".entry-link").first)
         expect(page.locator(".dictionary-heading")).to_be_visible()
         expect(page.locator(".meaning")).not_to_be_empty()
         expect(page.locator(".example")).not_to_be_empty()
         page.locator(".meaning").scroll_into_view_if_needed()
         page.wait_for_timeout(700)
-        page.locator(".easy-button").click()
+        guided_click(page.locator(".easy-button"))
         expect(page.locator(".easy-button")).to_have_attribute("aria-pressed","true")
         page.locator(".example").scroll_into_view_if_needed()
     else:
-        page.locator(".quiz-option").first.click()
+        guided_click(page.locator(".quiz-option").first)
         expect(page.locator(".quiz-feedback")).to_be_visible()
         page.locator(".quiz-feedback").scroll_into_view_if_needed()
 
 def english_vocab(page):
-    page.locator("#grade-34").click()
+    guided_click(page.locator("#grade-34"))
     expect(page.locator("#grade-34")).to_have_attribute("aria-pressed","true")
-    page.locator('.nav-button[data-view="vocab"]').click()
+    guided_click(page.locator('.nav-button[data-view="vocab"]'))
     expect(page.locator("#view-vocab")).to_have_class("view active")
-    page.locator('[data-vocab-mode="flash"]').click()
+    guided_click(page.locator('[data-vocab-mode="flash"]'))
     expect(page.locator(".view.active .flash-card")).to_be_visible()
 
 def english_setup(page, shot):
@@ -372,26 +374,26 @@ def english_setup(page, shot):
     if shot>=2:
         english_vocab(page)
     if shot==3:
-        page.locator(".view.active [data-vocab-reveal]").click()
+        guided_click(page.locator(".view.active [data-vocab-reveal]"))
         expect(page.locator(".view.active .word-en")).not_to_be_empty()
 
 def english_act(page, shot):
     if shot==1:
         english_vocab(page)
     elif shot==2:
-        page.locator(".view.active [data-vocab-reveal]").click()
+        guided_click(page.locator(".view.active [data-vocab-reveal]"))
         expect(page.locator(".view.active .word-en")).not_to_be_empty()
         expect(page.locator(".view.active [data-vocab-known]")).to_be_visible()
         page.locator(".view.active .flash-card").scroll_into_view_if_needed()
     else:
-        page.locator(".view.active [data-vocab-known]").click()
+        guided_click(page.locator(".view.active [data-vocab-known]"))
         expect(page.locator('.view.active [data-feedback="main"]')).not_to_be_empty()
         page.wait_for_timeout(1100)
-        page.locator(".view.active [data-vocab-next]").click()
+        guided_click(page.locator(".view.active [data-vocab-next]"))
         expect(page.locator(".view.active [data-vocab-reveal]")).to_be_visible()
 
 def garden_book(page):
-    page.locator('.main-nav a[data-page="book"]').click()
+    guided_click(page.locator('.main-nav a[data-page="book"]'))
     expect(page.locator(".gv-book-card").first).to_be_visible()
 
 def garden_setup(page, shot):
@@ -399,8 +401,8 @@ def garden_setup(page, shot):
     if shot==2:
         garden_book(page)
     if shot==3:
-        page.locator('.main-nav a[data-page="notebook"]').click()
-        page.locator('[data-ob="record"]').first.click()
+        guided_click(page.locator('.main-nav a[data-page="notebook"]'))
+        guided_click(page.locator('[data-ob="record"]').first)
         expect(page.locator("#garden-dialog[open] .ob-form")).to_be_visible()
 
 def garden_act(page, shot):
@@ -408,7 +410,7 @@ def garden_act(page, shot):
         garden_book(page)
         page.locator(".gv-book-card").first.scroll_into_view_if_needed()
     elif shot==2:
-        page.locator(".gv-book-card").first.click()
+        guided_click(page.locator(".gv-book-card").first)
         expect(page.locator("#garden-dialog[open] .gv-learn-block")).to_be_visible()
         expect(page.locator(".gv-look-block")).not_to_be_empty()
         page.locator(".gv-look-block").scroll_into_view_if_needed()
@@ -428,16 +430,16 @@ BOOK_TITLE="ほしの森（見本）"
 BOOK_NOTE="見本：森の動物のお話が楽しかった。"
 
 def reading_open(page):
-    page.locator("#addBook").click()
+    guided_click(page.locator("#addBook"))
     expect(page.locator("#overlay.open #bookForm")).to_be_visible()
     page.locator('#bookForm [name="title"]').fill(BOOK_TITLE)
     page.locator('#bookForm [name="pages"]').fill("32")
 
 def reading_save(page):
     page.locator('#bookForm [name="note"]').fill(BOOK_NOTE)
-    page.locator('#bookForm [type="submit"]').click()
+    guided_click(page.locator('#bookForm [type="submit"]'))
     expect(page.locator("#overlay")).not_to_have_class("overlay open")
-    page.locator('button[data-tab="shelf"]').click()
+    guided_click(page.locator('button[data-tab="shelf"]'))
     expect(page.locator(".record").filter(has_text=BOOK_TITLE)).to_be_visible()
 
 def reading_setup(page, shot):
@@ -456,7 +458,7 @@ def reading_act(page, shot):
         page.locator(".record").filter(has_text=BOOK_TITLE).scroll_into_view_if_needed()
     else:
         expect(page.locator(".spine").filter(has_text=BOOK_TITLE)).to_be_visible()
-        page.locator('button[data-tab="calendar"]').click()
+        guided_click(page.locator('button[data-tab="calendar"]'))
         expect(page.locator(".calendar .day.marked")).to_have_count(1)
         page.locator(".calendar").scroll_into_view_if_needed()
 
@@ -468,7 +470,7 @@ def make_motion_sample(path, speed):
         "-an","-c:v","libvpx","-b:v","220k","-pix_fmt","yuv420p","-threads","2",str(path))
 
 def form_open(page):
-    page.locator("#videoCompareLaunch").click()
+    guided_click(page.locator("#videoCompareLaunch"))
     expect(page.locator("#videoCompare")).to_be_visible()
 
 def form_load(page):
@@ -496,14 +498,14 @@ def form_act(page,shot):
         form_load(page)
         page.locator("#videoCompare").scroll_into_view_if_needed()
     else:
-        page.locator("#vcGrid").click()
+        guided_click(page.locator("#vcGrid"))
         expect(page.locator("#vcGrid")).to_have_attribute("aria-pressed","true")
-        page.locator("#vcPlay").click()
+        guided_click(page.locator("#vcPlay"))
         page.wait_for_function("document.querySelector('#vcVideoA').currentTime>0.8 && document.querySelector('#vcVideoB').currentTime>0.8",timeout=12000)
-        page.locator("#vcPause").click()
+        guided_click(page.locator("#vcPause"))
         expect(page.locator("#vcState")).to_contain_text("とめた")
         before=page.locator("#vcSeek").input_value()
-        page.locator("#vcNext").click()
+        guided_click(page.locator("#vcNext"))
         assert float(page.locator("#vcSeek").input_value())>float(before)
 
 def ijin_find(page):
@@ -512,7 +514,7 @@ def ijin_find(page):
     expect(page.locator(".person-card")).to_have_count(1)
 
 def ijin_detail(page):
-    page.locator('.person-card[data-id="053"]').click()
+    guided_click(page.locator('.person-card[data-id="053"]'))
     expect(page.locator("#detail")).to_be_visible()
     expect(page.locator("#detail .portrait-label")).to_contain_text("想像図")
     expect(page.locator("#detail .episode-body").first).not_to_be_empty()
@@ -532,15 +534,15 @@ def ijin_act(page,shot):
         ijin_detail(page)
         page.locator("#detail .episode-title").first.scroll_into_view_if_needed()
     else:
-        page.locator('#detail [data-size="large"]').click()
+        guided_click(page.locator('#detail [data-size="large"]'))
         expect(page.locator('#detail [data-size="large"]')).to_have_class("is-active")
         assert page.evaluate("document.documentElement.style.getPropertyValue('--fs-body')")=="22px"
         page.locator("#detail .episode-body").first.scroll_into_view_if_needed()
 
 def mebae_open_count(page):
-    page.locator('.module-card[data-val="kazu"]').click()
+    guided_click(page.locator('.module-card[data-val="kazu"]'))
     expect(page.locator(".module-head h1")).to_have_text("かずのたね")
-    page.locator('[data-act="launch"][data-val="kazu.count"]').click()
+    guided_click(page.locator('[data-act="launch"][data-val="kazu.count"]'))
     expect(page.locator(".portal-return")).to_be_visible()
     expect(page.locator('.objbutton[data-act="mark"]').first).to_be_visible()
 
@@ -555,12 +557,12 @@ def mebae_act(page,shot):
         mebae_open_count(page)
     elif shot==2:
         count=count_mark(page,True)
-        page.locator('[data-act="answer"][data-val="'+str(count)+'"]').click()
+        guided_click(page.locator('[data-act="answer"][data-val="'+str(count)+'"]'))
         expect(page.locator(".feedback")).to_contain_text("できたね")
     else:
-        page.locator(".portal-return").click()
+        guided_click(page.locator(".portal-return"))
         expect(page.locator(".module-card")).to_have_count(8)
-        page.locator('[data-act="nav"][data-val="family"]').click()
+        guided_click(page.locator('[data-act="nav"][data-val="family"]'))
         expect(page.locator(".real-card").first).to_be_visible()
         page.locator(".real-card").first.scroll_into_view_if_needed()
 
@@ -627,7 +629,7 @@ def mebae_acceptance(browser,url,out):
             assert m["name"] in page.title(),m["id"]
             expr={"kazu":"mode","measure":"mode","shape":"cfg.kind"}.get(m["id"],"window.MebaeApp.getState().meta?.id")
             assert page.evaluate(expr)==a["route"],(m["id"],a["route"],page.evaluate(expr))
-            page.locator(".portal-return").click()
+            guided_click(page.locator(".portal-return"))
             expect(page.locator(".module-card")).to_have_count(8)
         try:
             ctx.set_offline(True)
@@ -697,23 +699,167 @@ def verify_version(context, app, url):
 
 CLICK_INDICATOR = """
 (() => {
-  window.addEventListener('pointerdown', event => {
-    if (!document.body || !event.isTrusted) return;
-    const marker = document.createElement('div');
-    marker.setAttribute('aria-hidden', 'true');
+  window.__guideCaptureActive = false;
+  let marker = null, target = null, timer = null, frame = null;
+  function clear() {
+    if (timer !== null) clearTimeout(timer);
+    if (frame !== null) cancelAnimationFrame(frame);
+    marker?.remove(); marker = null; target = null; timer = null; frame = null;
+  }
+  window.__guideClear = clear;
+  window.__guideMark = function(el, x, y) {
+    if (!window.__guideCaptureActive || !document.body) return;
+    clear();
+    target = el;
+    const bounds = el.getBoundingClientRect();
+    const start = {x:bounds.left, y:bounds.top, w:bounds.width, h:bounds.height};
+    x = x ?? (bounds.left+bounds.width/2);
+    y = y ?? (bounds.top+bounds.height/2);
+    marker = document.createElement('div');
+    marker.setAttribute('aria-hidden','true');
     Object.assign(marker.style, {
-      position: 'fixed', left: (event.clientX - 20) + 'px',
-      top: (event.clientY - 20) + 'px', width: '40px', height: '40px',
-      border: '4px solid #f6b900', borderRadius: '50%',
-      boxShadow: '0 0 0 2px #10171a, 0 0 0 6px rgba(255,255,255,.85)',
-      background: 'transparent', zIndex: '2147483647', pointerEvents: 'none',
-      boxSizing: 'border-box'
+      position:'fixed', left:(x-22)+'px', top:(y-22)+'px',
+      width:'44px', height:'44px', border:'4px solid #f6b900',
+      borderRadius:'50%', boxShadow:'0 0 0 2px #10171a,0 0 0 5px rgba(255,255,255,.9)',
+      background:'transparent', zIndex:'2147483647', pointerEvents:'none', boxSizing:'border-box'
     });
     document.body.appendChild(marker);
-    setTimeout(() => marker.remove(), 1100);
-  }, true);
+    const watch = () => {
+      if (!target?.isConnected) return clear();
+      const b=target.getBoundingClientRect();
+      if (Math.abs(b.left-start.x)>4 || Math.abs(b.top-start.y)>4 ||
+          Math.abs(b.width-start.w)>4 || Math.abs(b.height-start.h)>4) return clear();
+      frame=requestAnimationFrame(watch);
+    };
+    frame=requestAnimationFrame(watch);
+    timer=setTimeout(clear,1250);
+  };
+  // Drawing actions also use real pointer events. Only a single indicator
+  // survives, and it disappears on scroll, navigation or changed geometry.
+  window.addEventListener('pointerdown',e=>{
+    if (window.__guideCaptureActive && e.isTrusted && e.target instanceof Element)
+      window.__guideMark(e.target,e.clientX,e.clientY);
+  },true);
+  window.addEventListener('scroll',clear,true);
+  window.addEventListener('hashchange',clear);
+  window.addEventListener('pagehide',clear);
 })();
 """
+
+
+def guided_click(locator):
+    locator.scroll_into_view_if_needed()
+    # Place an off-screen control into the middle of the viewport before
+    # marking it, instead of leaving an old marker on a scrolled screen.
+    active=locator.evaluate("""el=>{
+        if (!window.__guideCaptureActive) return false;
+        const r=el.getBoundingClientRect();
+        if(r.top<24 || r.bottom>innerHeight-24 || r.left<8 || r.right>innerWidth-8)
+            el.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});
+        return true;
+    }""")
+    if active:
+        locator.evaluate("el=>window.__guideMark(el)")
+        locator.page.wait_for_timeout(650)
+    locator.click()
+
+
+def activate(page):
+    page.evaluate("window.__guideClear?.(); window.__guideCaptureActive=true")
+
+
+def settle(page):
+    page.evaluate("window.__guideClear?.()")
+
+
+def check_quiz_answer(page):
+    # Use the public app's question pool to choose a correct example;
+    # never pre-fill, replace or manipulate the visible quiz state.
+    index=page.evaluate("""()=>{
+      const s=JSON.parse(localStorage.getItem('kazoekata-session-v2'));
+      const q=s.questions[s.index];
+      const source=Object.values(window.QUESTION_POOLS).flat().find(x=>x.id===q.id);
+      if(!source || !q.choices.includes(source.correct)) throw Error('Unmatched public question');
+      return q.choices.indexOf(source.correct);
+    }""")
+    guided_click(page.locator('.choice').nth(index))
+    expect(page.locator('.choice.correct')).to_be_visible()
+    expect(page.locator('.progressrow')).to_contain_text("正解 1")
+    page.wait_for_timeout(2300)
+
+
+CONTINUOUS={"junbi-no-tane","kazu-no-tane","english-station","uchu-scale","keisan-flash"}
+
+
+def continuous_act(page, app, shot):
+    if app=="keisan-flash":
+        if shot==1:
+            flash_ready(page)
+            expect(page.locator(".ready-preview")).to_be_visible()
+        elif shot==2:
+            guided_click(page.locator('[data-action="start"]'))
+            expect(page.locator(".equation")).to_be_visible()
+            page.wait_for_timeout(1000)
+            guided_click(page.locator('[data-action="advance"]'))
+            expect(page.locator(".solution")).not_to_be_empty()
+            page.wait_for_timeout(2600)
+            guided_click(page.locator('[data-action="advance"]'))
+            expect(page.locator(".play-meta")).to_contain_text("2 / 5")
+        else:
+            for n in range(4):
+                guided_click(page.locator('[data-action="advance"]'))
+                expect(page.locator(".solution")).not_to_be_empty()
+                page.wait_for_timeout(650)
+                guided_click(page.locator('[data-action="advance"]'))
+            expect(page.locator(".result")).to_be_visible()
+            expect(page.locator(".result-number")).to_contain_text("5")
+        return
+    HANDLERS[app][1](page,shot)
+
+
+def trim_recording(source, clip, start, length):
+    if not 2 <= length <= 25:
+        raise RuntimeError(f"Action clip duration outside 2–25s: {length}")
+    run("ffmpeg","-v","error","-nostdin","-ss",str(start),"-i",str(source),
+        "-t",str(length),"-map","0:v:0","-an","-c:v","libx264","-pix_fmt","yuv420p","-threads","2",str(clip))
+
+
+def record_continuous(browser, app, url, temp, evidence):
+    """Same browser and question from start to finish; no jump between exercises."""
+    ranges=[]
+    clips=[]
+    with browser.new_context(viewport={"width":1120,"height":630},device_scale_factor=1,
+                             record_video_dir=str(temp/"continuous"),record_video_size={"width":1120,"height":630},
+                             reduced_motion="reduce",locale="ja-JP",service_workers="block",permissions=[]) as context:
+        context.add_init_script(CLICK_INDICATOR)
+        page=context.new_page()
+        errors=[]
+        page.on("pageerror",lambda err: errors.append(str(err)))
+        response=page.goto(url,wait_until="domcontentloaded",timeout=40000)
+        if not response or not response.ok or not page.url.startswith(url):
+            raise RuntimeError(f"Public navigation failed: {page.url}")
+        page.evaluate("document.fonts.ready")
+        HANDLERS[app][0](page,1)
+        activate(page)
+        for shot in range(1,4):
+            start=time.monotonic()
+            page.wait_for_timeout(1250)
+            continuous_act(page,app,shot)
+            page.wait_for_timeout(1300)
+            settle(page)
+            page.screenshot(path=str(evidence/f"{shot:02}.png"))
+            page.wait_for_timeout(2200)
+            ranges.append((start,time.monotonic()))
+        if errors: raise RuntimeError("App JS errors: "+str(errors[:4]))
+        record_stop=time.monotonic()
+        recorded=page.video
+    source=Path(recorded.path())
+    total=duration(source)
+    for n,(start,end) in enumerate(ranges,1):
+        clip=temp/f"{n:02}.mp4"
+        trim_recording(source,clip,max(0,total-(record_stop-start)),end-start)
+        clips.append(clip)
+    return clips
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
@@ -740,45 +886,50 @@ def main():
                 version=verify_version(verify,a.id,url)
             if a.id=="manabi-no-mebae":
                 mebae_acceptance(browser,url,out)
-            for shot in range(1,4):
-                raw=temp/f"raw-{shot}"
-                with browser.new_context(viewport={"width":1120,"height":630},device_scale_factor=1,
-                                         record_video_dir=str(raw),record_video_size={"width":1120,"height":630},
-                                         reduced_motion="reduce", locale="ja-JP",
-                                         service_workers="block", permissions=[]) as context:
-                    context.add_init_script(CLICK_INDICATOR)
-                    page=context.new_page()
-                    errors=[]
-                    page.on("pageerror",lambda err: errors.append(str(err)))
-                    response=page.goto(url,wait_until="domcontentloaded",timeout=40000)
-                    if not response or not response.ok or not page.url.startswith(url):
-                        raise RuntimeError(f"Public navigation failed: {page.url}")
-                    page.evaluate("document.fonts.ready")
-                    setup(page,shot)
-                    page.wait_for_timeout(1800)
-                    action_at=time.monotonic()
-                    act(page,shot)
-                    # Preserve the app's actual rendered end state; no fabricated screenshots.
-                    page.wait_for_timeout(1200)
-                    page.screenshot(path=str(evidence/f"{shot:02}.png"))
-                    if errors:
-                        raise RuntimeError("App JS errors: "+str(errors[:4]))
-                    page.wait_for_timeout(4000)
-                    record_stop=time.monotonic()
-                    recorded=page.video
-                src=Path(recorded.path())
-                clip=temp/f"{shot:02}.mp4"
-                length=duration(src)
-                if length<6:
-                    raise RuntimeError(f"Recording unexpectedly short: {length}")
-                # Keep the full action and a short preceding hold; never cut the first click.
-                start=max(0,length-(record_stop-action_at)-1.8)
-                clip_length=length-start
-                if clip_length>25:
-                    raise RuntimeError(f"Action clip too long: {clip_length}; split and review")
-                run("ffmpeg","-v","error","-nostdin","-ss",str(start),"-i",str(src),
-                    "-t",str(clip_length),"-map","0:v:0","-an","-c:v","libx264","-pix_fmt","yuv420p","-threads","2",str(clip))
-                clips.append(clip)
+            if a.id in CONTINUOUS:
+                clips=record_continuous(browser,a.id,url,temp,evidence)
+            else:
+                for shot in range(1,4):
+                    raw=temp/f"raw-{shot}"
+                    with browser.new_context(viewport={"width":1120,"height":630},device_scale_factor=1,
+                                             record_video_dir=str(raw),record_video_size={"width":1120,"height":630},
+                                             reduced_motion="reduce", locale="ja-JP",
+                                             service_workers="block", permissions=[]) as context:
+                        context.add_init_script(CLICK_INDICATOR)
+                        page=context.new_page()
+                        errors=[]
+                        page.on("pageerror",lambda err: errors.append(str(err)))
+                        response=page.goto(url,wait_until="domcontentloaded",timeout=40000)
+                        if not response or not response.ok or not page.url.startswith(url):
+                            raise RuntimeError(f"Public navigation failed: {page.url}")
+                        page.evaluate("document.fonts.ready")
+                        setup(page,shot)
+                        activate(page)
+                        page.wait_for_timeout(1800)
+                        action_at=time.monotonic()
+                        act(page,shot)
+                        # Preserve the app's actual rendered end state; no fabricated screenshots.
+                        page.wait_for_timeout(1600)
+                        settle(page)
+                        page.screenshot(path=str(evidence/f"{shot:02}.png"))
+                        if errors:
+                            raise RuntimeError("App JS errors: "+str(errors[:4]))
+                        page.wait_for_timeout(4000)
+                        record_stop=time.monotonic()
+                        recorded=page.video
+                    src=Path(recorded.path())
+                    clip=temp/f"{shot:02}.mp4"
+                    length=duration(src)
+                    if length<6:
+                        raise RuntimeError(f"Recording unexpectedly short: {length}")
+                    # Keep the full action and a short preceding hold; never cut the first click.
+                    start=max(0,length-(record_stop-action_at)-1.8)
+                    clip_length=length-start
+                    if clip_length>25:
+                        raise RuntimeError(f"Action clip too long: {clip_length}; split and review")
+                    run("ffmpeg","-v","error","-nostdin","-ss",str(start),"-i",str(src),
+                        "-t",str(clip_length),"-map","0:v:0","-an","-c:v","libx264","-pix_fmt","yuv420p","-threads","2",str(clip))
+                    clips.append(clip)
         finally:
             browser.close()
         cmd=["python3",str(ROOT/"guide/tools/prepare-first-use-demo.py"),"--plan",str(PLAN),"--id",a.id]
@@ -787,7 +938,7 @@ def main():
         cmd.extend(["--out",str(out/"candidate")])
         run(*cmd)
     metadata={"id":a.id,"public_url":url,"version":version,"status":"recorded_candidate_needs_human_review",
-              "checks":["HTTPS response","reviewed source hash match","three scripted real operations","no browser JS exceptions","fresh profile per clip"],
+              "checks":["HTTPS response","reviewed source hash match","three scripted real operations","no browser JS exceptions","fresh isolated profile; continuous exercise where required","single position-bound marker enabled only during the recorded action"],
               "still_required":["verify final footage visually including clipping and captions","check every displayed third-party asset attribution","phone/tablet playback","approve before catalog update"]}
     (out/"capture.json").write_text(json.dumps(metadata,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps(metadata,ensure_ascii=False))

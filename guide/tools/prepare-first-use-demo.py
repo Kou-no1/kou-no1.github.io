@@ -33,7 +33,7 @@ def ass_text(s):
 def caption_file(path, caption, duration):
     path.write_text('[Script Info]\nScriptType: v4.00+\nPlayResX: 1280\nPlayResY: 720\nWrapStyle: 0\n'
                     '[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n'
-                    'Style: Default,Noto Sans CJK JP,38,&H00FFFFFF,&H00FFFFFF,&H0010171A,&H0010171A,-1,0,0,0,100,100,0,0,1,0,0,2,42,42,18,1\n'
+                    'Style: Default,Noto Sans CJK JP,46,&H00FFFFFF,&H00FFFFFF,&H0010171A,&H0010171A,-1,0,0,0,100,100,0,0,1,0,0,2,42,42,10,1\n'
                     '[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n'
                     f'Dialogue: 0,0:00:00.00,{stamp(duration, True)},Default,,0,0,0,,{ass_text(caption)}\n', encoding='utf-8')
 
@@ -64,7 +64,7 @@ def main():
             if not any(s['codec_type'] == 'video' for s in info['streams']) or not 2 <= duration <= 25:
                 p.error('Every clip must contain video and be 2–25 seconds: ' + str(file))
             caption = f'{n:02d}　{shot["caption"]}'
-            if len(caption) > 52:
+            if len(caption) > 52 or len(caption.splitlines()) > 2 or max(map(len, caption.splitlines())) > 25:
                 p.error('Caption too long: ' + caption)
             caption_file(temp / f'{n}.ass', caption, duration + 0.1)
             # Render the real screen above an independent caption band; never cover controls.
