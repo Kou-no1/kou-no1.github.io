@@ -2935,6 +2935,11 @@
           "upper"
         ],
         "description": "英語の音を聞いて、ミッションで単語や会話を練習しよう。"
+      },
+      "demo": {
+        "src": "/portal/assets/demos/english-station.mp4",
+        "poster": "/portal/assets/demos/english-station.webp",
+        "label": "学年を選び、単語の絵と英語を見比べ、自分で確認して次の単語に進む操作例"
       }
     },
     {
@@ -3168,6 +3173,11 @@
           "upper"
         ],
         "description": "植物の図鑑を見て、みつけたことを観察ノートに書こう。"
+      },
+      "demo": {
+        "src": "/portal/assets/demos/kansatsu-garden.mp4",
+        "poster": "/portal/assets/demos/kansatsu-garden.webp",
+        "label": "植物図鑑でヒマワリを調べ、架空の観察記録から成長グラフを確認する操作例"
       }
     },
     {
@@ -3279,6 +3289,11 @@
           "upper"
         ],
         "description": "読んだ本を本棚に入れて、気に入ったところを残そう。"
+      },
+      "demo": {
+        "src": "/portal/assets/demos/dokusho-no-tane.mp4",
+        "poster": "/portal/assets/demos/dokusho-no-tane.webp",
+        "label": "架空の本の名前・ページ数・感想を記録して、本棚と読書カレンダーを見る操作例"
       }
     },
     {

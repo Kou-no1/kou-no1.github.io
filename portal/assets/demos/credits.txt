@@ -74,3 +74,16 @@ https://github.com/Kou-no1/kazoekata/blob/037f088a1dd87ebf16726edb408ec089eeb807
 ことばの達人（公開版実画面・2026年12月11日収録）
 まなびたねの独自制作の語彙教材・イラスト。開発版v0.9.23の画面例。公式検定・受験範囲の保証ではありません。
 https://github.com/Kou-no1/kotoba-no-tatsujin/tree/c31b66c94cc3ee1b952bdd00c2a4ca5a5e6d742c
+
+星間通信局（公開版実画面・2026年12月11日収録）
+まなびたねの英語学習アプリの画面操作例。無音のため発音練習の音声は収録していません。
+https://github.com/Kou-no1/english-station/blob/03dffc8499ef79e85ddcf95cb0fa1c9c7b19c77d/README.md
+
+かんさつガーデン（公開版実画面・2026年12月11日収録）
+まなびたねの植物学習・観察記録画面。植物図鑑のイラストはアプリ内素材。ヒマワリの解説はアプリ内に示された参考資料を参照しています。観察の数値・文章は撮影用の架空の見本で、実測値ではありません。
+https://github.com/Kou-no1/kansatsu-garden/tree/951364230632c435d30747ebee2b29da14f1238d
+参考資料：東京学芸大学 https://www2.u-gakugei.ac.jp/~planttgu/dokodemo/pc/066.htm
+
+どくしょのたね（公開版実画面・2026年12月11日収録）
+まなびたね制作の読書記録アプリ、オリジナルの図書館イラスト。本の題名・ページ数・感想はすべて架空の見本。実在する利用者の記録や書籍の表紙画像は使用していません。
+https://github.com/Kou-no1/dokusho-no-tane/blob/7f10560c4aaed60836f678314bd1ece6903cc369/README.md

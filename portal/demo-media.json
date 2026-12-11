@@ -265,6 +265,14 @@
       }
     },
     {
+      "appUrl": "https://manabitane.jp/english-station/",
+      "demo": {
+        "src": "/portal/assets/demos/english-station.mp4",
+        "label": "学年を選び、単語の絵と英語を見比べ、自分で確認して次の単語に進む操作例",
+        "poster": "/portal/assets/demos/english-station.webp"
+      }
+    },
+    {
       "appUrl": "https://manabitane.jp/denki-no-hoshi/",
       "demo": {
         "src": "/portal/assets/demos/denki-no-hoshi.mp4",
@@ -289,11 +297,27 @@
       }
     },
     {
+      "appUrl": "https://manabitane.jp/kansatsu-garden/",
+      "demo": {
+        "src": "/portal/assets/demos/kansatsu-garden.mp4",
+        "label": "植物図鑑でヒマワリを調べ、架空の観察記録から成長グラフを確認する操作例",
+        "poster": "/portal/assets/demos/kansatsu-garden.webp"
+      }
+    },
+    {
       "appUrl": "https://manabitane.jp/keisan-flash/",
       "demo": {
         "src": "/portal/assets/demos/keisan-flash.mp4",
         "label": "たし算の種類を選び、自分のペースで答えを確かめ、5問の練習結果を見る操作例",
         "poster": "/portal/assets/demos/keisan-flash.webp"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/dokusho-no-tane/",
+      "demo": {
+        "src": "/portal/assets/demos/dokusho-no-tane.mp4",
+        "label": "架空の本の名前・ページ数・感想を記録して、本棚と読書カレンダーを見る操作例",
+        "poster": "/portal/assets/demos/dokusho-no-tane.webp"
       }
     },
     {
