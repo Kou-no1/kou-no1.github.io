@@ -22,6 +22,9 @@ VERSIONS = {
     "moji-no-tane": ("48f73cb80a457256d26f1113839ef2d255e3f737", ["index.html", "app.js", "core.js", "data.js", "plus.js", "style.css"]),
     "kazoekata": ("037f088a1dd87ebf16726edb408ec089eeb807e2", ["index.html", "app.js", "data.js", "questions.js", "illustrations.js", "style.css"]),
     "kotoba-no-tatsujin": ("c31b66c94cc3ee1b952bdd00c2a4ca5a5e6d742c", ["public/sw.js", "public/manifest.webmanifest", "public/illustrations/catalog.json"]),
+    "english-station": ("03dffc8499ef79e85ddcf95cb0fa1c9c7b19c77d", ["index.html", "station.css", "sw.js"]),
+    "kansatsu-garden": ("951364230632c435d30747ebee2b29da14f1238d", ["index.html", "garden.js", "virtual.js", "field-study.js", "observations.js", "species.js", "garden.css"]),
+    "dokusho-no-tane": ("7f10560c4aaed60836f678314bd1ece6903cc369", ["index.html", "reading-tools.js", "reading-guide.js"]),
 }
 # Only public, fixed URLs from the reviewed catalog; no login, private profiles or uploads.
 def run(*args):
@@ -352,6 +355,107 @@ def kotoba_act(page, shot):
         expect(page.locator(".quiz-feedback")).to_be_visible()
         page.locator(".quiz-feedback").scroll_into_view_if_needed()
 
+def english_vocab(page):
+    page.locator("#grade-34").click()
+    expect(page.locator("#grade-34")).to_have_attribute("aria-pressed","true")
+    page.locator('.nav-button[data-view="vocab"]').click()
+    expect(page.locator("#view-vocab")).to_have_class("view active")
+    page.locator('[data-vocab-mode="flash"]').click()
+    expect(page.locator(".view.active .flash-card")).to_be_visible()
+
+def english_setup(page, shot):
+    expect(page.locator("#grade-34")).to_be_visible(timeout=25000)
+    if shot>=2:
+        english_vocab(page)
+    if shot==3:
+        page.locator(".view.active [data-vocab-reveal]").click()
+        expect(page.locator(".view.active .word-en")).not_to_be_empty()
+
+def english_act(page, shot):
+    if shot==1:
+        english_vocab(page)
+    elif shot==2:
+        page.locator(".view.active [data-vocab-reveal]").click()
+        expect(page.locator(".view.active .word-en")).not_to_be_empty()
+        expect(page.locator(".view.active [data-vocab-known]")).to_be_visible()
+        page.locator(".view.active .flash-card").scroll_into_view_if_needed()
+    else:
+        page.locator(".view.active [data-vocab-known]").click()
+        expect(page.locator('.view.active [data-feedback="main"]')).not_to_be_empty()
+        page.wait_for_timeout(1100)
+        page.locator(".view.active [data-vocab-next]").click()
+        expect(page.locator(".view.active [data-vocab-reveal]")).to_be_visible()
+
+def garden_book(page):
+    page.locator('.main-nav a[data-page="book"]').click()
+    expect(page.locator(".gv-book-card").first).to_be_visible()
+
+def garden_setup(page, shot):
+    expect(page.locator(".main-nav")).to_be_visible(timeout=25000)
+    if shot==2:
+        garden_book(page)
+    if shot==3:
+        page.locator('.main-nav a[data-page="notebook"]').click()
+        page.locator('[data-ob="record"]').first.click()
+        expect(page.locator("#garden-dialog[open] .ob-form")).to_be_visible()
+
+def garden_act(page, shot):
+    if shot==1:
+        garden_book(page)
+        page.locator(".gv-book-card").first.scroll_into_view_if_needed()
+    elif shot==2:
+        page.locator(".gv-book-card").first.click()
+        expect(page.locator("#garden-dialog[open] .gv-learn-block")).to_be_visible()
+        expect(page.locator(".gv-look-block")).not_to_be_empty()
+        page.locator(".gv-look-block").scroll_into_view_if_needed()
+    else:
+        form=page.locator("#garden-dialog[open] .ob-form")
+        form.locator('[name="nickname"]').fill("かんさつ例（見本）")
+        form.locator('[name="height"]').fill("12")
+        form.locator('[name="leaves"]').fill("4")
+        form.locator('[name="note"]').fill("見本：葉が4枚になったよ。")
+        page.wait_for_timeout(700)
+        form.locator('[type="submit"]').click()
+        expect(page.locator(".ob-entry-text")).to_contain_text("見本：葉が4枚になったよ。")
+        expect(page.locator(".ob-readout")).to_contain_text("12")
+        page.locator(".ob-entry-text").scroll_into_view_if_needed()
+
+BOOK_TITLE="ほしの森（見本）"
+BOOK_NOTE="見本：森の動物のお話が楽しかった。"
+
+def reading_open(page):
+    page.locator("#addBook").click()
+    expect(page.locator("#overlay.open #bookForm")).to_be_visible()
+    page.locator('#bookForm [name="title"]').fill(BOOK_TITLE)
+    page.locator('#bookForm [name="pages"]').fill("32")
+
+def reading_save(page):
+    page.locator('#bookForm [name="note"]').fill(BOOK_NOTE)
+    page.locator('#bookForm [type="submit"]').click()
+    expect(page.locator("#overlay")).not_to_have_class("overlay open")
+    page.locator('button[data-tab="shelf"]').click()
+    expect(page.locator(".record").filter(has_text=BOOK_TITLE)).to_be_visible()
+
+def reading_setup(page, shot):
+    expect(page.locator("#addBook")).to_be_visible(timeout=25000)
+    if shot>=2:
+        reading_open(page)
+    if shot==3:
+        reading_save(page)
+
+def reading_act(page, shot):
+    if shot==1:
+        reading_open(page)
+    elif shot==2:
+        reading_save(page)
+        expect(page.locator(".spine").filter(has_text=BOOK_TITLE)).to_be_visible()
+        page.locator(".record").filter(has_text=BOOK_TITLE).scroll_into_view_if_needed()
+    else:
+        expect(page.locator(".spine").filter(has_text=BOOK_TITLE)).to_be_visible()
+        page.locator('button[data-tab="calendar"]').click()
+        expect(page.locator(".calendar .day.marked")).to_have_count(1)
+        page.locator(".calendar").scroll_into_view_if_needed()
+
 HANDLERS = {
     "denki-no-hoshi": (denki_setup, denki_act),
     "uchu-scale": (uchu_setup, uchu_act),
@@ -362,6 +466,9 @@ HANDLERS = {
     "moji-no-tane": (moji_setup, moji_act),
     "kazoekata": (kazoekata_setup, kazoekata_act),
     "kotoba-no-tatsujin": (kotoba_setup, kotoba_act),
+    "english-station": (english_setup, english_act),
+    "kansatsu-garden": (garden_setup, garden_act),
+    "dokusho-no-tane": (reading_setup, reading_act),
 }
 
 def verify_version(context, app, url):
