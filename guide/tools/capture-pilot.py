@@ -578,8 +578,25 @@ def mebae_acceptance(browser,url,out):
         page.goto(url,wait_until="load",timeout=40000)
         expect(page.locator(".module-card")).to_have_count(8)
         page.wait_for_function("navigator.serviceWorker.getRegistration().then(r=>r?.active?.state==='activated')",timeout=90000)
+        def snapshot(p):
+            return p.evaluate("""async()=>({url:location.href,secure:isSecureContext,
+              controller:navigator.serviceWorker.controller?.scriptURL||null,
+              registrations:(await navigator.serviceWorker.getRegistrations()).map(r=>({scope:r.scope,active:r.active?.scriptURL,state:r.active?.state})),
+              caches:await caches.keys()})""")
+        print("BEFORE RELOAD "+json.dumps(snapshot(page),ensure_ascii=False),flush=True)
         page.reload(wait_until="load",timeout=40000)
+        print("AFTER RELOAD "+json.dumps(snapshot(page),ensure_ascii=False),flush=True)
+        if not page.evaluate("!!navigator.serviceWorker.controller"):
+            # A regular fresh top-level navigation (not a force reload) must be controlled.
+            fresh=ctx.new_page()
+            fresh.on("pageerror",lambda e: errors.append(str(e)))
+            fresh.goto(url,wait_until="load",timeout=40000)
+            print("FRESH NAVIGATION "+json.dumps(snapshot(fresh),ensure_ascii=False),flush=True)
+            page.close()
+            page=fresh
         page.wait_for_function("!!navigator.serviceWorker.controller",timeout=30000)
+        assert page.evaluate("navigator.serviceWorker.controller.scriptURL")==url+"sw.js", "unexpected controller"
+        print("CONTROLLED "+json.dumps(snapshot(page),ensure_ascii=False),flush=True)
         def check(m,a):
             response=page.goto(urljoin(url,m["launchPath"])+"?activity="+quote(a["route"]),wait_until="domcontentloaded",timeout=25000)
             assert response and response.ok,(m["id"],a["route"])

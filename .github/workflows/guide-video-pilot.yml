@@ -1,4 +1,4 @@
-name: Guide video capture final batch (candidate only)
+name: Diagnose Mebae public offline acceptance and capture
 on:
   push:
     branches:
@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        app: [form-no-tane, ijin-episode, manabi-no-mebae]
+        app: [manabi-no-mebae]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
