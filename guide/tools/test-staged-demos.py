@@ -7,13 +7,59 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright, expect
 ROOT=Path(__file__).resolve().parents[2]
 IDS=["denki-no-hoshi","uchu-scale","kazu-no-scale"]
-server=http.server.ThreadingHTTPServer(("127.0.0.1",0),functools.partial(http.server.SimpleHTTPRequestHandler,directory=str(ROOT)))
+import re
+class MediaHandler(http.server.SimpleHTTPRequestHandler):
+    # Emulate the byte-range semantics of static hosting for the MP4 player.
+    def send_head(self):
+        self.remaining = None
+        path=Path(self.translate_path(self.path))
+        if path.suffix.lower() != ".mp4" or not path.is_file():
+            return super().send_head()
+        total=path.stat().st_size
+        header=self.headers.get("Range")
+        start,end=0,total-1
+        if header:
+            m=re.fullmatch(r"bytes=(\d*)-(\d*)",header)
+            if not m or not any(m.groups()):
+                self.send_error(416)
+                return None
+            if m[1]:
+                start=int(m[1])
+                end=min(total-1,int(m[2])) if m[2] else total-1
+            else:
+                start=max(0,total-int(m[2]))
+            if start>end or start>=total:
+                self.send_response(416)
+                self.send_header("Content-Range",f"bytes */{total}")
+                self.end_headers()
+                return None
+        file=path.open("rb")
+        file.seek(start)
+        self.remaining=end-start+1
+        self.send_response(206 if header else 200)
+        self.send_header("Content-Type","video/mp4")
+        self.send_header("Accept-Ranges","bytes")
+        self.send_header("Content-Length",str(self.remaining))
+        if header:
+            self.send_header("Content-Range",f"bytes {start}-{end}/{total}")
+        self.end_headers()
+        return file
+    def copyfile(self,source,out):
+        if self.remaining is None:
+            return super().copyfile(source,out)
+        while self.remaining:
+            chunk=source.read(min(65536,self.remaining))
+            if not chunk:
+                break
+            out.write(chunk)
+            self.remaining-=len(chunk)
+server=http.server.ThreadingHTTPServer(("127.0.0.1",0),functools.partial(MediaHandler,directory=str(ROOT)))
 thread=threading.Thread(target=server.serve_forever,daemon=True)
 thread.start()
 base=f"http://127.0.0.1:{server.server_port}"
 try:
     with sync_playwright() as p:
-        browser=p.chromium.launch(headless=True)
+        browser=p.chromium.launch(channel="chrome",headless=True)
         for w,h in [(390,844),(768,1024),(1280,900)]:
             with browser.new_context(viewport={"width":w,"height":h}, service_workers="block") as context:
                 page=context.new_page()
@@ -27,7 +73,9 @@ try:
                     video.scroll_into_view_if_needed()
                     assert video.evaluate("v=>v.getBoundingClientRect().width <= window.innerWidth"),app
                     video.evaluate("v=>{v.preload='auto';v.load()}")
-                    page.wait_for_function("document.querySelector('video').readyState>=2",timeout=20000)
+                    page.wait_for_function("document.querySelector('video').readyState>=2 || document.querySelector('video').error",timeout=20000)
+                    diagnostic=video.evaluate("v=>({ready:v.readyState,error:v.error?.message,code:v.error?.code,canPlay:v.canPlayType('video/mp4; codecs=avc1.42001E'),duration:v.duration})")
+                    assert diagnostic["ready"]>=2 and not diagnostic["error"],diagnostic
                     assert video.evaluate("v=>v.videoWidth===1280&&v.videoHeight===720&&v.duration>=30&&v.duration<=45")
                     video.evaluate("v=>{v.muted=true;return v.play()}")
                     page.wait_for_function("document.querySelector('video').currentTime>0.2",timeout=15000)
