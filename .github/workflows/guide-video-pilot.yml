@@ -1,4 +1,4 @@
-name: Guide video capture batch 2 (candidate only)
+name: Guide video capture batch 3 (candidate only)
 on:
   push:
     branches:
@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        app: [keisan-flash, kazu-no-tane, junbi-no-tane]
+        app: [moji-no-tane, kazoekata, kotoba-no-tatsujin]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

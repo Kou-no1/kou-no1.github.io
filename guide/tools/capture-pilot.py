@@ -19,6 +19,9 @@ VERSIONS = {
     "keisan-flash": ("4b2833c6d5fff8225132a176873c56029d30900f", ["index.html"]),
     "kazu-no-tane": ("753f1a9956f07e428e67df9809c6839ee39872da", ["index.html", "app.js", "engine.js", "style.css", "storage.js"]),
     "junbi-no-tane": ("289bc20eca9154e4065f8f518534e4c054200c22", ["index.html", "phases.css"]),
+    "moji-no-tane": ("48f73cb80a457256d26f1113839ef2d255e3f737", ["index.html", "app.js", "core.js", "data.js", "plus.js", "style.css"]),
+    "kazoekata": ("037f088a1dd87ebf16726edb408ec089eeb807e2", ["index.html", "app.js", "data.js", "questions.js", "illustrations.js", "style.css"]),
+    "kotoba-no-tatsujin": ("c31b66c94cc3ee1b952bdd00c2a4ca5a5e6d742c", ["public/sw.js", "public/manifest.webmanifest", "public/illustrations/catalog.json"]),
 }
 # Only public, fixed URLs from the reviewed catalog; no login, private profiles or uploads.
 def run(*args):
@@ -233,6 +236,122 @@ def junbi_act(page, shot):
         expect(page.locator(".progress")).not_to_have_text(old)
         expect(page.locator(".progress")).to_contain_text("1 /")
 
+def moji_click(page, action, value=None):
+    selector='button[data-action="'+action+'"]'
+    if value is not None:
+        selector+='[data-value="'+value+'"]'
+    page.locator(selector).first.click()
+
+def moji_open(page, letter=False):
+    moji_click(page,"catalog","hira") if letter else moji_click(page,"pen")
+    if letter:
+        moji_click(page,"letter","あ")
+    else:
+        moji_click(page,"penStart","_p0")
+    expect(page.locator("#drawBoard")).to_be_visible()
+    page.locator("#drawBoard").scroll_into_view_if_needed()
+
+def moji_trace(page):
+    board=page.locator("#drawBoard")
+    board.scroll_into_view_if_needed()
+    paths=page.evaluate("""()=>[...document.querySelectorAll('#drawBoard [data-model]')].map(el=>{const l=el.getTotalLength();return Array.from({length:40},(_,i)=>{const p=el.getPointAtLength(l*i/39);const q=new DOMPoint(p.x,p.y).matrixTransform(el.getScreenCTM());return {x:q.x,y:q.y}})})""")
+    assert len(paths)>0
+    for points in paths:
+        page.mouse.move(points[0]["x"],points[0]["y"])
+        page.mouse.down()
+        for point in points[1:]:
+            page.mouse.move(point["x"],point["y"])
+            page.wait_for_timeout(12)
+        page.mouse.up()
+    expect(page.locator("#userInk path")).to_have_count(len(paths))
+    moji_click(page,"check")
+    expect(page.locator(".result.pass")).to_be_visible()
+    page.locator(".result.pass").scroll_into_view_if_needed()
+
+def moji_setup(page, shot):
+    expect(page.locator('body[data-screen="home"]')).to_be_visible(timeout=25000)
+    if shot >= 2:
+        moji_open(page,letter=shot==3)
+
+def moji_act(page, shot):
+    if shot==1:
+        moji_open(page)
+        expect(page.locator(".practice-title h1")).to_contain_text("よこの")
+    else:
+        moji_trace(page)
+
+def kazoekata_setup(page, shot):
+    expect(page.locator(".action-card").first).to_be_visible(timeout=25000)
+    if shot==2:
+        page.locator('.action-card[href="#compare"]').click()
+        expect(page.locator(".scene-theme-card").first).to_be_visible()
+        page.goto("https://manabitane.jp/kazoekata/#scene/0")
+        expect(page.locator("#sceneReveal")).to_be_visible()
+    elif shot==3:
+        page.locator('.action-card[href="#quiz"]').click()
+        page.locator('.level-action[data-start="1"]').click()
+        expect(page.locator(".choice").first).to_be_visible()
+
+def kazoekata_act(page, shot):
+    if shot==1:
+        page.locator('.action-card[href="#reading"]').click()
+        page.locator('.lab-number[data-lab-number="3"]').click()
+        expect(page.locator(".lab-reading")).to_have_text("さんぼん")
+        page.locator(".lab-result").scroll_into_view_if_needed()
+    elif shot==2:
+        page.locator("#sceneReveal").click()
+        expect(page.locator(".scene-reading")).to_contain_text("いっぴき")
+        page.wait_for_timeout(700)
+        page.locator('.scene-choice[data-scene-index="2"]').click()
+        page.locator("#sceneReveal").click()
+        expect(page.locator(".scene-reading")).to_contain_text("ひときれ")
+        page.locator("#sceneAnswer").scroll_into_view_if_needed()
+    else:
+        page.locator(".choice").first.click()
+        expect(page.locator("#next")).to_be_visible()
+        page.locator("#next").scroll_into_view_if_needed()
+        page.wait_for_timeout(900)
+        page.locator("#next").click()
+        expect(page.locator(".progressrow")).to_contain_text("2 / 10")
+
+def kotoba_dictionary(page):
+    page.locator('header nav a[href="#/dictionary"]').click()
+    expect(page.locator('main h1')).to_contain_text("ことば図鑑")
+    page.locator(".entry-link").first.wait_for(state="visible")
+
+def kotoba_setup(page, shot):
+    expect(page.locator("footer")).to_contain_text("0.9.23",timeout=25000)
+    expect(page.locator("#startup")).to_have_count(0)
+    if shot==2:
+        kotoba_dictionary(page)
+    elif shot==3:
+        page.locator('header nav a[href="#/quiz"]').click()
+        page.get_by_role("button",name="すべてのことば",exact=False).click()
+        page.get_by_role("button",name="すべてのレベル",exact=False).click()
+        page.get_by_role("button",name="意味から言葉を選ぶ",exact=False).click()
+        page.get_by_role("button",name="5問",exact=False).click()
+        expect(page.locator(".quiz-option").first).to_be_visible()
+
+def kotoba_act(page, shot):
+    if shot==1:
+        kotoba_dictionary(page)
+        expect(page.locator(".illustrated-list")).to_be_visible()
+        page.locator(".entry-link").first.scroll_into_view_if_needed()
+    elif shot==2:
+        page.locator(".entry-link").first.click()
+        expect(page.locator(".dictionary-heading")).to_be_visible()
+        expect(page.locator(".meaning")).not_to_be_empty()
+        expect(page.locator(".example")).not_to_be_empty()
+        page.locator(".meaning").scroll_into_view_if_needed()
+        page.wait_for_timeout(700)
+        page.locator(".easy-button").click()
+        expect(page.locator(".easy-button")).to_have_attribute("aria-pressed","true")
+        page.locator(".example").scroll_into_view_if_needed()
+    else:
+        page.locator(".quiz-option").first.click()
+        expect(page.locator(".quiz-feedback")).to_be_visible()
+        page.locator(".quiz-feedback").scroll_into_view_if_needed()
+
 HANDLERS = {
     "denki-no-hoshi": (denki_setup, denki_act),
     "uchu-scale": (uchu_setup, uchu_act),
@@ -240,6 +359,9 @@ HANDLERS = {
     "keisan-flash": (flash_setup, flash_act),
     "kazu-no-tane": (tane_setup, tane_act),
     "junbi-no-tane": (junbi_setup, junbi_act),
+    "moji-no-tane": (moji_setup, moji_act),
+    "kazoekata": (kazoekata_setup, kazoekata_act),
+    "kotoba-no-tatsujin": (kotoba_setup, kotoba_act),
 }
 
 def verify_version(context, app, url):
@@ -248,7 +370,9 @@ def verify_version(context, app, url):
     for path in paths:
         src = f"https://raw.githubusercontent.com/Kou-no1/{app}/{sha}/{path}"
         expected = context.request.get(src, timeout=25000)
-        live = context.request.get(url+path, timeout=25000)
+        # Vite deploys public files without the public/ prefix; compiled bundle is separately checked by UI version.
+        live_path = path.removeprefix("public/")
+        live = context.request.get(url+live_path, timeout=25000)
         if not expected.ok or not live.ok:
             raise RuntimeError(f"Version check failed: {path} source={expected.status} live={live.status}")
         if not live.url.startswith(url):
@@ -258,7 +382,7 @@ def verify_version(context, app, url):
         if a != b:
             raise RuntimeError(f"Published file differs from reviewed commit: {path}")
         hashes[path] = a
-    return {"commit":sha, "files":hashes}
+    return {"commit":sha, "files":hashes, "scope":"public static release markers plus visible version and UI" if app=="kotoba-no-tatsujin" else "selected runtime files"}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
