@@ -1,0 +1,54 @@
+name: Stage guide videos batch 2 (no production deploy)
+on:
+  push:
+    branches: [guide/video-release-batch2]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  stage:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48679901076
+          pattern: guide-video-*
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/reviewed-video-artifacts
+      - name: Install validation tools
+        run: |
+          python -m pip install playwright==1.51.0
+          google-chrome --version
+          python -m playwright install-deps chromium
+          sudo apt-get install -y ffmpeg
+      - name: Validate and stage exact reviewed bytes
+        run: python guide/tools/stage-reviewed-demos.py "$RUNNER_TEMP/reviewed-video-artifacts"
+      - name: Generate entire portal and guide directory
+        run: |
+          python3 portal/build.py
+          node guide/build.mjs
+          node guide/build.mjs --check
+          git diff --stat
+      - name: Verify actual video playback
+        run: python guide/tools/test-staged-demos.py
+      - name: Commit to review branch only
+        run: |
+          test "$GITHUB_REF" = refs/heads/guide/video-release-batch2
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html learn/index.html guide/index.html guide/keisan-flash/index.html guide/kazu-no-tane/index.html guide/_video-plan.json guide/_video-review-batch2.json portal/_catalog.json portal/demo-media.json portal/assets/demos/credits.txt
+          for id in keisan-flash kazu-no-tane junbi-no-tane; do
+            git add "portal/assets/demos/$id.mp4" "portal/assets/demos/$id.webp" "portal/assets/demos/$id.vtt"
+          done
+          git rm .github/workflows/stage-guide-videos.yml guide/tools/stage-reviewed-demos.py guide/tools/test-staged-demos.py
+          git diff --cached --check
+          git commit -m "Stage three reviewed real-screen demos with catalog and playback QA"
+          git push origin HEAD:refs/heads/guide/video-release-batch2
