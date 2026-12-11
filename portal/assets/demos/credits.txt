@@ -111,3 +111,8 @@ denki-no-hoshi: https://github.com/Kou-no1/denki-no-hoshi/tree/4601f973d82dda354
 english-station: https://github.com/Kou-no1/english-station/tree/03dffc8499ef79e85ddcf95cb0fa1c9c7b19c77d
 keisan-flash: https://github.com/Kou-no1/keisan-flash/tree/4b2833c6d5fff8225132a176873c56029d30900f
 uchu-scale: https://github.com/Kou-no1/uchu-scale/tree/71c6b4bfd71a011d995a102a4313c6fa77902f84
+
+こども経済シティ（2026-12-11・RC27の実画面を撮影、RC34で実再生確認）
+まなびたね制作。架空コイン・架空の操作データのみ。34秒のおつかい、29秒の図鑑、34秒の授業デモ。日本語テロップ付き・無音・実画面切替式。イラストは教材同梱のGPT Images生成素材。児童の記録・撮影・音声は不使用。
+https://github.com/Kou-no1/kodomo-keizai-city/tree/04b3456dc7601edcfa3c1b141ad4634dcc9a86bd
+https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/48687257353

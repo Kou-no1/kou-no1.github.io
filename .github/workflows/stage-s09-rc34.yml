@@ -1,0 +1,50 @@
+name: Stage exact S09 RC34 and official guide
+on:
+  push:
+    branches: [publish/s09-rc34]
+    paths: ['.github/workflows/stage-s09-rc34.yml']
+permissions:
+  contents: write
+jobs:
+  stage:
+    if: github.ref == 'refs/heads/publish/s09-rc34'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch public immutable source and compare reviewed runtime
+        run: |
+          git clone --no-checkout https://github.com/Kou-no1/kodomo-keizai-city.git "$RUNNER_TEMP/s09-src"
+          git -C "$RUNNER_TEMP/s09-src" checkout --detach 04b3456dc7601edcfa3c1b141ad4634dcc9a86bd
+          node "$RUNNER_TEMP/s09-src/scripts/build-release.mjs" --output "$RUNNER_TEMP/s09-pack"
+          mkdir "$RUNNER_TEMP/s09-src/verified-runtime"
+          git -C "$RUNNER_TEMP/s09-src" archive b0821d2678fbe73b5b5d7ab93580d652ae86891c | tar -x -C "$RUNNER_TEMP/s09-src/verified-runtime"
+      - name: Install media and browser tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-cjk
+          python -m pip install playwright==1.57.0
+          python -m playwright install --with-deps chrome
+      - name: Stage actual app and official guide
+        run: |
+          python guide/tools/stage-s09-rc34.py "$RUNNER_TEMP/s09-pack" "$RUNNER_TEMP/s09-src"
+          node guide/build.mjs
+          python portal/build.py
+          node guide/build.mjs --check
+          git diff --check
+      - name: Test real pages, media and learning storage
+        run: python guide/tools/test-s09-publication.py
+      - name: Commit only staged files to this branch
+        run: |
+          test "$GITHUB_REF" = refs/heads/publish/s09-rc34
+          git add kodomo-keizai-city guide portal/_catalog.json portal/demo-media.json portal/assets/demos/kodomo-keizai-city-* index.html learn/index.html sitemap.xml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Stage verified S09 runtime, illustrated guide and three videos"
+          git push origin HEAD:refs/heads/publish/s09-rc34

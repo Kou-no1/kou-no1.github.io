@@ -4,6 +4,157 @@
   "timeZone": "Asia/Tokyo",
   "items": [
     {
+      "id": "kodomo-keizai-city",
+      "name": "こども経済シティ",
+      "description": "架空の街で買い物・お店・銀行・税・物流・貿易を体験。数字を比べ、選んだ理由を自分の言葉で説明できるように練習します。",
+      "subjects": [
+        "社会",
+        "算数",
+        "家庭科"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小1〜6・中学・高校（発展）",
+      "subjectGrades": {
+        "社会": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "算数": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "家庭科": [
+          5,
+          6
+        ]
+      },
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/kodomo-keizai-city/",
+      "guideUrl": "https://manabitane.jp/guide/kodomo-keizai-city/",
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/kodomo-keizai-city/icon-192.png",
+          "alt": "こども経済シティのアイコン",
+          "sourceUrl": "https://manabitane.jp/kodomo-keizai-city/icon-192.png"
+        },
+        {
+          "kind": "screenshot",
+          "path": "/guide/assets/steps/kodomo-keizai-city/02.webp",
+          "alt": "20コインのおつかいで水とパンを選んだ実画面",
+          "sourceUrl": "https://github.com/Kou-no1/kodomo-keizai-city/tree/04b3456dc7601edcfa3c1b141ad4634dcc9a86bd/assets/tutorial/first-shopping.mp4"
+        }
+      ],
+      "aliases": [
+        "経済",
+        "お金",
+        "金融教育",
+        "買い物",
+        "おつり",
+        "家計",
+        "税金",
+        "物流",
+        "仕事",
+        "銀行",
+        "為替",
+        "貿易",
+        "こども経済",
+        "経済シティ",
+        "金銭教育"
+      ],
+      "publishedOn": "2026-12-11",
+      "updatedOn": null,
+      "changeSummary": "買い物から街全体の経済まで9つの体験、経済大図鑑30語、家庭・授業の活用ガイド9案とテロップ付き実画面動画3本を公開。",
+      "seasonalFeature": null,
+      "recommended": true,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "検証済みRC34のソースと無料教材",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/04b3456dc7601edcfa3c1b141ad4634dcc9a86bd"
+        },
+        {
+          "label": "学習内容・モデルの限界・参考資料",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/04b3456dc7601edcfa3c1b141ad4634dcc9a86bd/docs/CONTENT.md"
+        },
+        {
+          "label": "技術検証の結果（全5 CIジョブ）",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/48706491750"
+        },
+        {
+          "label": "家庭での10〜15分の活動案",
+          "url": "https://manabitane.jp/kodomo-keizai-city/guide.html?audience=family"
+        },
+        {
+          "label": "先生向け45分の授業案と動画",
+          "url": "https://manabitane.jp/kodomo-keizai-city/guide.html?audience=teacher"
+        },
+        {
+          "label": "大型モニター用の授業デモ",
+          "url": "https://manabitane.jp/kodomo-keizai-city/teacher.html"
+        },
+        {
+          "label": "無料見本PDF（A4・3ページ）",
+          "url": "https://manabitane.jp/kodomo-keizai-city/docs/samples/keizai-free-sample.pdf"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "demo": {
+        "src": "/portal/assets/demos/kodomo-keizai-city-first-shopping.mp4",
+        "poster": "/portal/assets/demos/kodomo-keizai-city-first-shopping.png",
+        "label": "20コインで水とパンを選び、おつりを計算して記録する実画面操作例"
+      },
+      "additionalDemos": [
+        {
+          "src": "/portal/assets/demos/kodomo-keizai-city-glossary.mp4",
+          "poster": "/portal/assets/demos/kodomo-keizai-city-glossary.png",
+          "label": "経済大図鑑：利益と売上をグラフで比較（29秒）"
+        },
+        {
+          "src": "/portal/assets/demos/kodomo-keizai-city-teacher-demo.mp4",
+          "poster": "/portal/assets/demos/kodomo-keizai-city-teacher-demo.png",
+          "label": "授業デモ：物流の予想と結果を比較（34秒）"
+        }
+      ],
+      "student": {
+        "stages": [
+          "lower",
+          "middle",
+          "upper",
+          "junior",
+          "senior"
+        ],
+        "description": "20コインのおつかいから、お店や銀行、街のお金の流れまで。数字をくらべて、どうしてその答えにしたのか考えよう。",
+        "uses": {
+          "lower": "水とパンをえらび、おつりと残るお金を数えよう。",
+          "middle": "お店の売上と利益、商品が届くまでをくらべよう。",
+          "upper": "税と公共サービス、物流や家計の予算を考えよう。",
+          "junior": "銀行・税・経済循環を架空の条件で比べ、理由を説明しよう。",
+          "senior": "単利と複利、返済、為替の変化を複数の立場から検討しよう。"
+        }
+      }
+    },
+    {
       "id": "nawatobi-card",
       "name": "デジたるなわとびカード",
       "description": "とんだ回数と練習日を記録。カレンダーとグラフで親子で振り返れます。",
