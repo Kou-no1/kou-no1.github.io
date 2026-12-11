@@ -12,66 +12,66 @@
       "name": "もじのたね",
       "appUrl": "https://manabitane.jp/moji-no-tane/",
       "guideUrl": "https://manabitane.jp/guide/moji-no-tane/",
-      "status": "unrecorded",
+      "status": "catalog_registered",
       "shots": [
         {
           "sequence": 1,
-          "caption": "線なぞりの課題を選ぶ"
+          "caption": "「せんを なぞろう」を選ぶ"
         },
         {
           "sequence": 2,
-          "caption": "見本に沿って指でなぞる"
+          "caption": "お手本の線をなぞって確かめる"
         },
         {
           "sequence": 3,
-          "caption": "文字の練習につなげよう"
+          "caption": "ひらがな「あ」の練習に進む"
         }
       ],
-      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+      "recordingNotes": "公開版の実画面・操作状態・映像字幕を確認。ことばの達人は公開静的資産と画面の版表示を照合（ビルド済みJSの全バイトは未照合）。"
     },
     {
       "id": "kazoekata",
       "name": "かぞえかた名人",
       "appUrl": "https://manabitane.jp/kazoekata/",
       "guideUrl": "https://manabitane.jp/kazoekata/#about",
-      "status": "unrecorded",
+      "status": "catalog_registered",
       "shots": [
         {
           "sequence": 1,
-          "caption": "ものの数え方を選ぶ"
+          "caption": "数を変えて読み方を確かめる"
         },
         {
           "sequence": 2,
-          "caption": "絵で数え方の違いを比べる"
+          "caption": "魚の場面による数え方の違いを発見"
         },
         {
           "sequence": 3,
-          "caption": "クイズで使い分けを確認"
+          "caption": "クイズで数え方を確かめる"
         }
       ],
-      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+      "recordingNotes": "公開版の実画面・操作状態・映像字幕を確認。ことばの達人は公開静的資産と画面の版表示を照合（ビルド済みJSの全バイトは未照合）。"
     },
     {
       "id": "kotoba-no-tatsujin",
       "name": "ことばの達人",
       "appUrl": "https://manabitane.jp/kotoba-no-tatsujin/",
       "guideUrl": "https://manabitane.jp/guide/kotoba-no-tatsujin/",
-      "status": "unrecorded",
+      "status": "catalog_registered",
       "shots": [
         {
           "sequence": 1,
-          "caption": "絵本または図鑑を選ぶ"
+          "caption": "ことば図鑑から言葉を探す"
         },
         {
           "sequence": 2,
-          "caption": "言葉の意味と例を読む"
+          "caption": "意味・例文とやさしい説明を読む"
         },
         {
           "sequence": 3,
-          "caption": "クイズで使い方を確かめる"
+          "caption": "意味から言葉を選ぶクイズ"
         }
       ],
-      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+      "recordingNotes": "公開版の実画面・操作状態・映像字幕を確認。ことばの達人は公開静的資産と画面の版表示を照合（ビルド済みJSの全バイトは未照合）。"
     },
     {
       "id": "uchu-scale",

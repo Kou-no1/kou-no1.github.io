@@ -2518,6 +2518,11 @@
           "early": "「せんを なぞろう」で、まる・なみなみ・ぎざぎざを指でなぞろう。",
           "lower": "ひらがなやカタカナを選んで、お手本の筆順に沿って書こう。"
         }
+      },
+      "demo": {
+        "src": "/portal/assets/demos/moji-no-tane.mp4",
+        "poster": "/portal/assets/demos/moji-no-tane.webp",
+        "label": "横線をなぞって確認し、ひらがな「あ」の筆順と形を練習する操作例"
       }
     },
     {
@@ -2613,6 +2618,11 @@
           "lower": "https://manabitane.jp/kazoekata/#compare",
           "middle": "https://manabitane.jp/kazoekata/#compare"
         }
+      },
+      "demo": {
+        "src": "/portal/assets/demos/kazoekata.mp4",
+        "poster": "/portal/assets/demos/kazoekata.webp",
+        "label": "鉛筆の数え方や魚の場面による助数詞の違いを見比べ、クイズで確かめる操作例"
       }
     },
     {
@@ -2716,6 +2726,11 @@
           "upper": "https://manabitane.jp/kotoba-no-tatsujin/#/dictionary",
           "junior": "https://manabitane.jp/kotoba-no-tatsujin/#/dictionary"
         }
+      },
+      "demo": {
+        "src": "/portal/assets/demos/kotoba-no-tatsujin.mp4",
+        "poster": "/portal/assets/demos/kotoba-no-tatsujin.webp",
+        "label": "ことば図鑑で意味・例文・やさしい説明を読み、意味から言葉を選ぶクイズに取り組む操作例"
       }
     },
     {

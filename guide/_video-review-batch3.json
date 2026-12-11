@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "status": "catalog_registered",
+  "items": [
+    {
+      "id": "moji-no-tane",
+      "version": "48f73cb80a457256d26f1113839ef2d255e3f737",
+      "sourceRun": 48681078678,
+      "versionEvidence": {
+        "commit": "48f73cb80a457256d26f1113839ef2d255e3f737",
+        "files": {
+          "index.html": "d141d20894909dedce7753cb4e1212df272716d5ca8beecddcb9503dce3ea8f3",
+          "app.js": "56efe2fbd243398ea2d89a0849224d1ab481eb7a72ba7ff5fff46044f4d01740",
+          "core.js": "2272a26c88391975951aefd0cff202c020d36f263316c74aad9fdd603a3f879c",
+          "data.js": "4bcee768cb7c761be4ff5b7b2b7babdd03a7203fc4acd23ad02c9dcaf6241de8",
+          "plus.js": "40fd674d1e43ee1e78f78aea34bbb223b92a05cdff1e39898c307f715d5f4d74",
+          "style.css": "caea45472672d2d450121e7c0675aa5d8cd4f0c783a8b2d5d1ce7dc2c425be86"
+        },
+        "scope": "selected runtime files"
+      },
+      "sha256": {
+        "mp4": "0833926a48d9b4fa6eafcea271d3acc91c9aa70f76fe11bfadba6e121a798767",
+        "webp": "14a953e0312edbe95f8479759530400f95a22c550d7ca5682d852ade735b00ab",
+        "vtt": "8c3e5858b17dc8c7e49cf523010c3de07707bf3b137d91ae52bcda0b8cfa35cc"
+      },
+      "duration": 33.933333,
+      "review": "公開版照合、抽出フレームと字幕、3画面幅Chrome再生確認済み。物理端末未確認。"
+    },
+    {
+      "id": "kazoekata",
+      "version": "037f088a1dd87ebf16726edb408ec089eeb807e2",
+      "sourceRun": 48681078678,
+      "versionEvidence": {
+        "commit": "037f088a1dd87ebf16726edb408ec089eeb807e2",
+        "files": {
+          "index.html": "cb0fb5755526e5146a6a0efb227635c5a607662ede37eb12ffcae2f1e2eed6b1",
+          "app.js": "eb96053cded82cf812af41ccf71998340facaaf73b3537c8a57bb35ca4192af1",
+          "data.js": "7f7b1bc8ab16015a2e728d911d876f52a54cdd330bb742d68e5f5ee598cfbdf8",
+          "questions.js": "92853ce8783ebafa4e9f89a8bc6b068b8120c7ccd4ac01e52958f71464714990",
+          "illustrations.js": "d7f39c3a250d1ecfff9c765f8f58bfffebb65ca1ebeeb24ec88f11aa1c1abe66",
+          "style.css": "5bffcc37f2f119f0b04bbcbf7ab8aa983c22d06082bb2e7c2b7f4152dc00626f"
+        },
+        "scope": "selected runtime files"
+      },
+      "sha256": {
+        "mp4": "0ccb0784c04cfa46107aec7135ad54bc2278b17a988f727a7a58c5e57736e156",
+        "webp": "a076449af29db3a4434bfefe2594dd3797ea79b5478ceffdbd5dd379d9903a16",
+        "vtt": "a4cd7c632e0823befc09afb78af5d8f612be722cf604f148c2f348d6a4412fe8"
+      },
+      "duration": 33.266667,
+      "review": "公開版照合、抽出フレームと字幕、3画面幅Chrome再生確認済み。物理端末未確認。"
+    },
+    {
+      "id": "kotoba-no-tatsujin",
+      "version": "c31b66c94cc3ee1b952bdd00c2a4ca5a5e6d742c",
+      "sourceRun": 48681078678,
+      "versionEvidence": {
+        "commit": "c31b66c94cc3ee1b952bdd00c2a4ca5a5e6d742c",
+        "files": {
+          "public/sw.js": "5c6964561b1ba0d156aa209e4fae41ea07cb244510f3962d8e1233ab2df9b558",
+          "public/manifest.webmanifest": "e496d197f2442e860c3f9a9478dc506c897c98375316c5954814215cc7484962",
+          "public/illustrations/catalog.json": "65c2b25125db8de49bfafc35c35e2e317ccf52b73c88f5aab0a09980967f1f3e"
+        },
+        "scope": "public static release markers plus visible version and UI"
+      },
+      "sha256": {
+        "mp4": "ba80314e3cba345952a5776a1b094fdfee88bd194ca0f25fe1414f1305a28159",
+        "webp": "ce2596a8ec3d0f64ca391597b7df8a085594204b668876d28e51c7c14e900a14",
+        "vtt": "77a1b95d229449524b93df2f27b062473b787255390a7d712f239d47007db67a"
+      },
+      "duration": 33.033333,
+      "review": "公開静的資産・版表示照合、抽出フレームと字幕、3画面幅Chrome再生確認済み。ビルド済みJS全バイト・物理端末未確認。"
+    }
+  ],
+  "playbackRun": 48681894271,
+  "playbackChecks": {
+    "browser": "Google Chrome",
+    "viewports": [
+      "390x844",
+      "768x1024",
+      "1280x900"
+    ],
+    "passed": 9,
+    "physicalDevices": "not tested"
+  }
+}
