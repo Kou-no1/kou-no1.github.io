@@ -24,3 +24,6 @@
 .benefit-demo{margin:0;min-width:0}.benefit-demo video{display:block;width:100%;max-height:420px;border-radius:8px;background:#17231e}.benefit-demo figcaption{font-size:.85rem;line-height:1.6;color:#314b42;margin-top:.6rem}.benefit-demo a{color:#185d49;text-decoration:underline}
 .benefit-directory-headline{color:#174e3d!important;font-weight:800;font-size:1.05rem;line-height:1.55}
 @media(max-width:700px){.benefit-grid{grid-template-columns:1fr}.benefit-scene{grid-template-columns:1fr;gap:.2rem}.benefit-section .benefit-cta{width:100%;text-align:center}.benefit-section{gap:.9rem}.benefit-value{padding:.85rem}.benefit-special{margin:1rem auto}.guide-benefit-headline{font-size:1.2rem}}
+
+/* Japanese fallback for Linux environments without system Japanese UI fonts. */
+.benefit-section,.guide-benefit-headline,.benefit-directory-headline{font-family:system-ui,-apple-system,"Hiragino Sans","Yu Gothic","Meiryo","Noto Sans CJK JP",sans-serif}

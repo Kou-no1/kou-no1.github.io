@@ -1,0 +1,52 @@
+name: Build and review benefit-led guide redesign
+on:
+  push:
+    branches: [guide/benefit-redesign]
+permissions:
+  contents: write
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build all guide and portal pages
+        run: |
+          node guide/build.mjs
+          python3 portal/build.py
+          node guide/build.mjs --check
+          git diff --check
+          git diff --stat
+      - name: Install browser QA
+        run: |
+          python -m pip install playwright==1.51.0
+          sudo apt-get update -qq
+          sudo apt-get install -y fonts-noto-cjk
+          fc-match :lang=ja
+          google-chrome --version
+      - name: Check every guide at four viewport widths
+        run: python guide/tools/test-benefit-guides.py --out "$RUNNER_TEMP/benefit-review"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: benefit-guide-review
+          path: ${{ runner.temp }}/benefit-review/
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Commit generated output to review branch only
+        run: |
+          test "$GITHUB_REF" = refs/heads/guide/benefit-redesign
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add guide index.html learn/index.html portal/demo-media.json sitemap.xml
+          git diff --cached --stat
+          git rm .github/workflows/benefit-guide-review.yml
+          git diff --cached --check
+          git commit -m "Generate and validate benefit-first guide pages for all catalog works"
+          git push origin HEAD:refs/heads/guide/benefit-redesign
