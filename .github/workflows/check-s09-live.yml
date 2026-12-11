@@ -1,0 +1,21 @@
+name: Verify public S09 app and official guide
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'kodomo-keizai-city/**'
+      - 'guide/kodomo-keizai-city/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify official HTTPS routes and published file hashes
+        run: python guide/tools/check-s09-live.py
