@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "status": "catalog_registered",
+  "items": [
+    {
+      "id": "english-station",
+      "version": "03dffc8499ef79e85ddcf95cb0fa1c9c7b19c77d",
+      "sourceRun": 48686859062,
+      "versionEvidence": {
+        "commit": "03dffc8499ef79e85ddcf95cb0fa1c9c7b19c77d",
+        "files": {
+          "index.html": "2ae640083e1783884ab0dc59f8f8ca5864ed56c265d73a58863eeee14affc4e5",
+          "station.css": "4e2924f3e8727c3ad058532901c8c0503e3731911963fb587bbb546b6676e4cb",
+          "sw.js": "3f61b062f01e6182ebccfbb315f6f5719e21c54d925f23d03f4c7d936b754dca"
+        },
+        "scope": "selected runtime files"
+      },
+      "sha256": {
+        "mp4": "590072d5413764e0eeccfa14e1c635d18569014b80c83d2b4592218ce495639c",
+        "webp": "696e163659a4c0594cc53a5e37c69fd360cd8d2b0f34f4e2a6012cf9b0e729b4",
+        "vtt": "592d835d05bf4c751368e65e45add55267a234b5bd9546b71a8c6a19d25bd227"
+      },
+      "duration": 32.266667,
+      "review": "公開版照合、抽出フレームと字幕、3画面幅Chrome再生確認済み。個人データなし。物理端末未確認。"
+    },
+    {
+      "id": "kansatsu-garden",
+      "version": "951364230632c435d30747ebee2b29da14f1238d",
+      "sourceRun": 48686859062,
+      "versionEvidence": {
+        "commit": "951364230632c435d30747ebee2b29da14f1238d",
+        "files": {
+          "index.html": "5e3b8cfef9327cf36ed77da760031aa67e8482fd7a119e1ea8ac56a1f668582d",
+          "garden.js": "6552e7f0ee40f065add36c07129e6aa19372b294dea9f398bb786fa0e38a2ea2",
+          "virtual.js": "7924cbc2311dadf72db0ab736a48ee3cde4c55d0db3724deb799403418210d61",
+          "field-study.js": "f2715d18eb77c31cbfea9d815986c154c24694dd30094672c1d839d53bf315bd",
+          "observations.js": "08339806ddbbb26fd2a6395a70ab663ecd8f0570535615dfa588663180ec45e8",
+          "species.js": "4d09448064b169dd6fc17f1cd157ac74d14e3eca3c81957e79911668db8758aa",
+          "garden.css": "7f0cb29877d690e209560d23aee0a607479fded5e43960c70bf7ced77ae873c1"
+        },
+        "scope": "selected runtime files"
+      },
+      "sha256": {
+        "mp4": "c51a061c4ec708a8e10c40f91a890e3d1af272376c223df4897aa9c7c4afee34",
+        "webp": "ad0d0dbec59c9fa2d5a08922b3693d67c925fa96861cf6c878c4560c1551228b",
+        "vtt": "7e79197288c18bcde4a40dab17299408056c159a150ffe240c79c6075b9028d2"
+      },
+      "duration": 32.333333,
+      "review": "公開版照合、抽出フレームと字幕、3画面幅Chrome再生確認済み。個人データなし。物理端末未確認。"
+    },
+    {
+      "id": "dokusho-no-tane",
+      "version": "7f10560c4aaed60836f678314bd1ece6903cc369",
+      "sourceRun": 48686859062,
+      "versionEvidence": {
+        "commit": "7f10560c4aaed60836f678314bd1ece6903cc369",
+        "files": {
+          "index.html": "dee5a932b6046c88c3e85d14e9077e1f445723d1980c29bb27e11a73cad7c826",
+          "reading-tools.js": "a01bcae412c93ff06b2780edb3746f13579d61cdb5598b8779e3c0641d6fc79f",
+          "reading-guide.js": "e570295a9372e018de2befe0d9a044afe706a4a78964803157b3909136566ea0"
+        },
+        "scope": "selected runtime files"
+      },
+      "sha256": {
+        "mp4": "0ecde20d59c771e8e96fb30d28d41a78a21cb307114864d40385e0ddedec7e98",
+        "webp": "a18bb1a0d985f0b2e594e863f583e578ab0eb52131be38a54f3bad075e7e7947",
+        "vtt": "c2432164297d3972644ce647252067610471a7efe2a9fc322e895e5208bba838"
+      },
+      "duration": 32.233333,
+      "review": "公開版照合、抽出フレームと字幕、3画面幅Chrome再生確認済み。個人データなし。物理端末未確認。"
+    }
+  ],
+  "playbackRun": 48687567013,
+  "playbackChecks": {
+    "browser": "Google Chrome",
+    "viewports": [
+      "390x844",
+      "768x1024",
+      "1280x900"
+    ],
+    "passed": 9,
+    "physicalDevices": "not tested"
+  }
+}
