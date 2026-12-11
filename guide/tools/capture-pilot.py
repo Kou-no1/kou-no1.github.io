@@ -16,6 +16,9 @@ VERSIONS = {
     "denki-no-hoshi": ("4601f973d82dda3547ef63e4fce43778a6749ea0", ["index.html", "app.js", "style.css", "lessons.js", "comparison-lab.js"]),
     "uchu-scale": ("71c6b4bfd71a011d995a102a4313c6fa77902f84", ["index.html"]),
     "kazu-no-scale": ("b1bfff35eefc13268aded41a45a68a3ffc34f8fc", ["index.html"]),
+    "keisan-flash": ("4b2833c6d5fff8225132a176873c56029d30900f", ["index.html"]),
+    "kazu-no-tane": ("753f1a9956f07e428e67df9809c6839ee39872da", ["index.html", "app.js", "engine.js", "style.css", "storage.js"]),
+    "junbi-no-tane": ("289bc20eca9154e4065f8f518534e4c054200c22", ["index.html", "phases.css"]),
 }
 # Only public, fixed URLs from the reviewed catalog; no login, private profiles or uploads.
 def run(*args):
@@ -123,10 +126,120 @@ def kazu_act(page, shot):
         expect(page.locator("#ratio")).not_to_be_empty()
         page.locator("#ratio").scroll_into_view_if_needed()
 
+def flash_ready(page):
+    page.locator('[data-action="op"][data-value="add"]').click()
+    page.locator('.level-button[data-action="level"]').first.click()
+    expect(page.locator("body")).to_have_attribute("data-screen","ready")
+    page.locator("details.settings summary").click()
+    page.locator('input[name="mode"][value="manual"]').check()
+    page.locator('input[name="count"][value="5"]').check()
+    page.locator("details.settings summary").click()
+
+def flash_setup(page, shot):
+    expect(page.locator('[data-action="op"][data-value="add"]')).to_be_visible(timeout=25000)
+    if shot >= 2:
+        flash_ready(page)
+        page.locator('[data-action="start"]').click()
+        expect(page.locator(".equation")).to_be_visible()
+    if shot == 3:
+        for _ in range(8):
+            page.locator('[data-action="advance"]').click()
+        expect(page.locator("body")).to_have_attribute("data-screen","play")
+
+def flash_act(page, shot):
+    if shot == 1:
+        flash_ready(page)
+        expect(page.locator(".ready-preview")).to_be_visible()
+    elif shot == 2:
+        page.locator('[data-action="advance"]').click()
+        expect(page.locator(".solution")).not_to_be_empty()
+        page.wait_for_timeout(800)
+        page.locator('[data-action="advance"]').click()
+        expect(page.locator(".play-meta")).to_contain_text("2 / 5")
+    else:
+        page.locator('[data-action="advance"]').click()
+        page.wait_for_timeout(700)
+        page.locator('[data-action="advance"]').click()
+        expect(page.locator(".result")).to_be_visible()
+        expect(page.locator(".result-number")).to_contain_text("5")
+
+def count_open(page):
+    page.locator('.tile[data-act="open"][data-val="count"]').click()
+    expect(page.locator('.objbutton[data-act="mark"]').first).to_be_visible()
+
+def count_mark(page, slow=False):
+    count=page.locator('.objbutton[data-act="mark"]').count()
+    assert 1 <= count <= 30, "unexpected counting exercise"
+    for _ in range(count):
+        page.locator('.objbutton[data-act="mark"]:not([disabled])').first.click()
+        if slow:
+            page.wait_for_timeout(230)
+    expect(page.locator('.count-tools')).to_contain_text(str(count)+"こ")
+    expect(page.locator('[data-act="answer"][data-val="'+str(count)+'"]')).to_be_visible()
+    return count
+
+def tane_setup(page, shot):
+    expect(page.locator('.tile[data-act="open"][data-val="count"]')).to_be_visible(timeout=25000)
+    if shot >= 2:
+        count_open(page)
+    if shot == 3:
+        count_mark(page)
+
+def tane_act(page, shot):
+    if shot == 1:
+        count_open(page)
+        expect(page.locator(".objects")).to_be_visible()
+    elif shot == 2:
+        count_mark(page, True)
+    else:
+        count=page.locator('.objbutton[data-act="mark"]').count()
+        page.locator('[data-act="answer"][data-val="'+str(count)+'"]').click()
+        expect(page.locator(".feedback")).to_contain_text("できたね")
+        page.wait_for_timeout(1000)
+        page.locator('[data-act="next"]').first.click()
+        expect(page.locator('.objbutton[data-act="mark"]').first).to_be_visible()
+
+def junbi_setup(page, shot):
+    expect(page.locator('.tile [data-act="start"]').first).to_be_visible(timeout=25000)
+    if shot >= 2:
+        page.locator('.tile [data-act="start"]').first.click()
+        expect(page.locator(".setup-list")).to_be_visible()
+    if shot == 3:
+        page.locator('[data-act="setup-start"]').click()
+        expect(page.locator(".runmain")).to_be_visible()
+
+def junbi_act(page, shot):
+    if shot == 1:
+        page.locator('.tile [data-act="start"]').first.click()
+        expect(page.locator(".setup-list")).to_be_visible()
+    elif shot == 2:
+        expect(page.locator(".setup-row").first).to_be_visible()
+        before=page.locator(".setup-row .setup-task strong").all_text_contents()
+        assert len(before)>1, "sample list needs two steps"
+        page.locator('[data-act="setup-down"]:not([disabled])').first.click()
+        after=page.locator(".setup-row .setup-task strong").all_text_contents()
+        assert before[0]==after[1] and before[1]==after[0], "order did not change"
+        page.wait_for_timeout(1000)
+        page.locator('[data-act="setup-start"]').click()
+        expect(page.locator(".runmain")).to_be_visible()
+    else:
+        old=page.locator(".progress").inner_text()
+        if page.locator(".task-start.primary").count():
+            page.locator(".task-start.primary").click()
+        for step in page.locator('[data-act="step-check"][aria-pressed="false"]').all():
+            if step.is_visible() and step.is_enabled():
+                step.click()
+        page.locator('[data-act="done"]:not([disabled])').click()
+        expect(page.locator(".progress")).not_to_have_text(old)
+        expect(page.locator(".progress")).to_contain_text("1 /")
+
 HANDLERS = {
     "denki-no-hoshi": (denki_setup, denki_act),
     "uchu-scale": (uchu_setup, uchu_act),
     "kazu-no-scale": (kazu_setup, kazu_act),
+    "keisan-flash": (flash_setup, flash_act),
+    "kazu-no-tane": (tane_setup, tane_act),
+    "junbi-no-tane": (junbi_setup, junbi_act),
 }
 
 def verify_version(context, app, url):
