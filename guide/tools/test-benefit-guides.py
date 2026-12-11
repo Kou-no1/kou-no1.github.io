@@ -96,7 +96,7 @@ def main():
                                         picture.scroll_into_view_if_needed()
                                         expect(picture).to_have_attribute("alt",ILLUSTRATED[id]["steps"][index]["alt"])
                                         expect(picture).to_have_attribute("src",ILLUSTRATED[id]["steps"][index]["path"])
-                                        page.wait_for_function("(img)=>img.complete && img.naturalWidth===1064 && img.naturalHeight===600",arg=picture.element_handle())
+                                        page.wait_for_function("(img)=>img.complete && img.naturalWidth===Number(img.getAttribute(\"width\")) && img.naturalHeight===Number(img.getAttribute(\"height\"))",arg=picture.element_handle())
                                         assert picture.evaluate("el=>{const r=el.getBoundingClientRect(); return r.left>=0 && r.right<=innerWidth+1 && r.width>0}")
                                     if width in (390,1280):
                                         page.locator("#how-to").screenshot(path=str(out/f"{id}-{width}-illustrated.png"),animations="disabled")

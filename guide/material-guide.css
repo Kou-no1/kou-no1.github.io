@@ -18,3 +18,5 @@
 
 /* Real-screen illustrated steps: readable text, full-width image on small displays. */
 .guide-steps-illustrated li{grid-template-columns:44px minmax(0,1fr) minmax(0,1.45fr);align-items:start;gap:1rem;padding:1rem}.guide-step-picture{margin:0;min-width:0}.guide-step-picture a{display:block;overflow:hidden;border:1px solid #cbd5d0;border-radius:8px;background:#fff}.guide-step-picture img{display:block;width:100%;height:auto;aspect-ratio:1064/600;object-fit:contain}.guide-step-picture figcaption{font-size:.8rem;color:#40544d;margin-top:.35rem}.guide-step-picture a:focus-visible{outline:3px solid #146f5b;outline-offset:3px}@media(max-width:700px){.guide-steps-illustrated li{grid-template-columns:38px minmax(0,1fr);gap:.6rem;padding:.8rem}.guide-step-picture{grid-column:1/-1}.guide-step-picture figcaption{font-size:.8rem}}
+
+.guide-step-picture img{aspect-ratio:auto}
