@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "status": "catalog_registered",
+  "items": [
+    {
+      "id": "keisan-flash",
+      "version": "4b2833c6d5fff8225132a176873c56029d30900f",
+      "sourceRun": 48679901076,
+      "sha256": {
+        "mp4": "18e0961beca934f16a681e822252814cd55ad8de38eeaf554c914cc0de5be8bd",
+        "webp": "737e37ec50a50784c780e1419a2f5930e7b2d41a1e7e4a2afa53157b5ba419dd",
+        "vtt": "918b351e34a45bd38e895a47b09a118d524695f3adf12f19756dc654615b5b41"
+      },
+      "duration": 33.466667,
+      "review": "公開版照合・抽出フレームと字幕・3画面幅Chrome再生確認済み。物理端末未確認。"
+    },
+    {
+      "id": "kazu-no-tane",
+      "version": "753f1a9956f07e428e67df9809c6839ee39872da",
+      "sourceRun": 48679901076,
+      "sha256": {
+        "mp4": "93803b4b496f8a6735baf0e3e57994be35115fa27bb3a5c4471f9a4d635d1624",
+        "webp": "dc5335d30653d0def8de8b5fa7bd19a2c7c4d35e9030af1e57f345bdbe137782",
+        "vtt": "85eb1f1fc7d09d8e7b3c6b91cfd739094790980141f3b358f9f7e2f7399a5c8f"
+      },
+      "duration": 32.6,
+      "review": "公開版照合・抽出フレームと字幕・3画面幅Chrome再生確認済み。物理端末未確認。"
+    },
+    {
+      "id": "junbi-no-tane",
+      "version": "289bc20eca9154e4065f8f518534e4c054200c22",
+      "sourceRun": 48679901076,
+      "sha256": {
+        "mp4": "ce7784a49ed83eaeaf24b6cbeb26d81ee9203f2c1596585969e49b425dfb5992",
+        "webp": "0694f2920416b923e7b4b19776db566aba10217e7fb63489bdf4c7bfae55c856",
+        "vtt": "082772e71cb4b04f8142df31fb4a415b1d495138a22174f9dc3bd389a7a8cf8f"
+      },
+      "duration": 33.633333,
+      "review": "公開版照合・抽出フレームと字幕・3画面幅Chrome再生確認済み。物理端末未確認。"
+    }
+  ],
+  "playbackRun": 48681363770,
+  "playbackChecks": {
+    "browser": "Google Chrome",
+    "viewports": [
+      "390x844",
+      "768x1024",
+      "1280x900"
+    ],
+    "passed": 9,
+    "physicalDevices": "not tested"
+  }
+}

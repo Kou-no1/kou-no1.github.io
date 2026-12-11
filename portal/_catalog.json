@@ -3210,6 +3210,11 @@
           "upper"
         ],
         "description": "練習したい計算をえらんで、次々に出る問題にこたえよう。"
+      },
+      "demo": {
+        "src": "/portal/assets/demos/keisan-flash.mp4",
+        "poster": "/portal/assets/demos/keisan-flash.webp",
+        "label": "たし算の種類を選び、自分のペースで答えを確かめ、5問の練習結果を見る操作例"
       }
     },
     {
@@ -3434,7 +3439,12 @@
         ],
         "description": "あさの じゅんびや もちものを、ひとつずつ たしかめよう。"
       },
-      "changeSummary": "大人向けの記録に手順の詳細を残し、プロフィールと時間制限なしの操作を改善。"
+      "changeSummary": "大人向けの記録に手順の詳細を残し、プロフィールと時間制限なしの操作を改善。",
+      "demo": {
+        "src": "/portal/assets/demos/junbi-no-tane.mp4",
+        "poster": "/portal/assets/demos/junbi-no-tane.webp",
+        "label": "準備する場面を選び、順番を変更して開始し、一つずつ完了にする操作例"
+      }
     },
     {
       "id": "kamakura-shugaku",
@@ -3553,7 +3563,12 @@
         ],
         "description": "えを かぞえて、おなじ かずや おおい ほうを みつけよう。"
       },
-      "changeSummary": "表紙のサイコロの目を修正し、イラストを更新。"
+      "changeSummary": "表紙のサイコロの目を修正し、イラストを更新。",
+      "demo": {
+        "src": "/portal/assets/demos/kazu-no-tane.mp4",
+        "poster": "/portal/assets/demos/kazu-no-tane.webp",
+        "label": "「いくつある？」で絵を一つずつタップして数え、答えを選ぶ操作例"
+      }
     }
   ],
   "teacherDemos": [
