@@ -421,7 +421,7 @@ def garden_act(page, shot):
         form.locator('[name="leaves"]').fill("4")
         form.locator('[name="note"]').fill("見本：葉が4枚になったよ。")
         page.wait_for_timeout(700)
-        form.locator('[type="submit"]').click()
+        guided_click(form.locator('[type="submit"]'))
         expect(page.locator(".ob-entry-text")).to_contain_text("見本：葉が4枚になったよ。")
         expect(page.locator(".ob-readout")).to_contain_text("12")
         page.locator(".ob-entry-text").scroll_into_view_if_needed()
@@ -788,7 +788,7 @@ def check_quiz_answer(page):
     page.wait_for_timeout(2300)
 
 
-CONTINUOUS={"junbi-no-tane","kazu-no-tane","english-station","uchu-scale","keisan-flash"}
+CONTINUOUS={"junbi-no-tane","kazu-no-tane","english-station","uchu-scale","keisan-flash","kazu-no-scale","dokusho-no-tane","form-no-tane","ijin-episode","manabi-no-mebae"}
 
 
 def continuous_act(page, app, shot):
@@ -865,8 +865,10 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--id", required=True, choices=sorted(HANDLERS))
     p.add_argument("--out", type=Path, required=True)
+    p.add_argument("--plan", type=Path, default=PLAN)
+    p.add_argument("--editor", type=Path, default=ROOT/"guide/tools/prepare-first-use-demo.py")
     a=p.parse_args()
-    entry=next(x for x in json.loads(PLAN.read_text(encoding="utf-8"))["items"] if x["id"]==a.id)
+    entry=next(x for x in json.loads(a.plan.read_text(encoding="utf-8"))["items"] if x["id"]==a.id)
     url=entry["appUrl"]
     if url != f"https://manabitane.jp/{a.id}/":
         p.error("Unexpected app URL")
@@ -932,7 +934,7 @@ def main():
                     clips.append(clip)
         finally:
             browser.close()
-        cmd=["python3",str(ROOT/"guide/tools/prepare-first-use-demo.py"),"--plan",str(PLAN),"--id",a.id]
+        cmd=["python3",str(a.editor),"--plan",str(a.plan),"--id",a.id]
         for clip in clips:
             cmd.extend(["--clip",str(clip)])
         cmd.extend(["--out",str(out/"candidate")])

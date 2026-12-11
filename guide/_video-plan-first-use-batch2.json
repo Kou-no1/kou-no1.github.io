@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "policy": {
+    "format": "v2.1: クリック位置、2行テロップ、右下に半透明のまなびたねクレジット。映像・テロップとクレジットは別領域に配置。連続する操作は同一セッション。",
+    "captions": "画面下の独立した字幕帯。重要な操作部を隠さない。1枚2行以内。既存の芽イラストは許諾済み原本を使用可能。",
+    "recording": "公開HTTPS版を新規ブラウザープロファイルで起動。個人情報・実際の児童記録・顔・音声を使わない。アプリ内の架空のデータのみ。フォームのたねは人物なしの自作練習動画。",
+    "qa": "収録版・URL・操作成功、映像内の字幕・文字・アスペクト比、画面の識別情報なし、素材出典、MP4/H.264再生、ポスター、実画面との一致を確認後にcatalog.demoへ登録。未収録は公開しない。"
+  },
+  "items": [
+    {
+      "id": "kotoba-no-tatsujin",
+      "name": "ことばの達人",
+      "appUrl": "https://manabitane.jp/kotoba-no-tatsujin/",
+      "guideUrl": "https://manabitane.jp/guide/kotoba-no-tatsujin/",
+      "status": "candidate_planned",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "ことば図鑑を開く\n気になる言葉を一つ探す"
+        },
+        {
+          "sequence": 2,
+          "caption": "意味と例文を読む\nやさしい説明も見てみよう"
+        },
+        {
+          "sequence": 3,
+          "caption": "意味に合う言葉を選ぶ\n答えの解説を読む"
+        }
+      ],
+      "recordingNotes": "実画面と公開版のハッシュ・操作を確認後、未公開の動画候補と3ステップ用実画面を生成する。架空の見本のみ。"
+    },
+    {
+      "id": "manabi-no-mebae",
+      "name": "まなびのめばえ",
+      "appUrl": "https://manabitane.jp/manabi-no-mebae/",
+      "guideUrl": "https://manabitane.jp/guide/manabi-no-mebae/",
+      "status": "candidate_planned",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "学びの入口から数を選ぶ\n数える遊びを始めよう"
+        },
+        {
+          "sequence": 2,
+          "caption": "絵を一つずつ数えて答える\nできたね！を確かめよう"
+        },
+        {
+          "sequence": 3,
+          "caption": "森に戻って親子で遊ぶ\n「おうちのひとと」を開く"
+        }
+      ],
+      "recordingNotes": "実画面と公開版のハッシュ・操作を確認後、未公開の動画候補と3ステップ用実画面を生成する。架空の見本のみ。"
+    },
+    {
+      "id": "kazu-no-scale",
+      "name": "かずのものさし",
+      "appUrl": "https://manabitane.jp/kazu-no-scale/",
+      "guideUrl": "https://manabitane.jp/guide/kazu-no-scale/",
+      "status": "candidate_planned",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "比べたい量を選ぶ\n水やりんごの量を見てみよう"
+        },
+        {
+          "sequence": 2,
+          "caption": "りんごを1個から10個、100個へ\n何倍になったかを確かめる"
+        },
+        {
+          "sequence": 3,
+          "caption": "表示を切り替える\n数字と量を比べてみよう"
+        }
+      ],
+      "recordingNotes": "実画面と公開版のハッシュ・操作を確認後、未公開の動画候補と3ステップ用実画面を生成する。架空の見本のみ。"
+    },
+    {
+      "id": "kansatsu-garden",
+      "name": "かんさつガーデン",
+      "appUrl": "https://manabitane.jp/kansatsu-garden/",
+      "guideUrl": "https://manabitane.jp/guide/kansatsu-garden/",
+      "status": "candidate_planned",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "植物ずかんを開く\n気になる植物を探す"
+        },
+        {
+          "sequence": 2,
+          "caption": "葉や花の見どころを読む\n観察するところを決めよう"
+        },
+        {
+          "sequence": 3,
+          "caption": "観察ノートに記録する\n草たけ・葉・気づきの見本"
+        }
+      ],
+      "recordingNotes": "実画面と公開版のハッシュ・操作を確認後、未公開の動画候補と3ステップ用実画面を生成する。架空の見本のみ。"
+    },
+    {
+      "id": "dokusho-no-tane",
+      "name": "どくしょのたね",
+      "appUrl": "https://manabitane.jp/dokusho-no-tane/",
+      "guideUrl": "https://manabitane.jp/guide/dokusho-no-tane/",
+      "status": "candidate_planned",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "本を登録する\n題名とページ数を入力（見本）"
+        },
+        {
+          "sequence": 2,
+          "caption": "感想を残して保存する\n本だなに並ぶことを確かめる"
+        },
+        {
+          "sequence": 3,
+          "caption": "読書カレンダーを見る\n記録した日を振り返る"
+        }
+      ],
+      "recordingNotes": "実画面と公開版のハッシュ・操作を確認後、未公開の動画候補と3ステップ用実画面を生成する。架空の見本のみ。"
+    },
+    {
+      "id": "form-no-tane",
+      "name": "フォームのたね",
+      "appUrl": "https://manabitane.jp/form-no-tane/",
+      "guideUrl": "https://manabitane.jp/guide/form-no-tane/",
+      "status": "candidate_planned",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "動画比較を開く\nカメラを使わずに始める"
+        },
+        {
+          "sequence": 2,
+          "caption": "2本の見本動画を選ぶ\n左右に動画が並ぶ"
+        },
+        {
+          "sequence": 3,
+          "caption": "同時再生・停止・コマ送り\n動きの違いを見比べる"
+        }
+      ],
+      "recordingNotes": "実画面と公開版のハッシュ・操作を確認後、未公開の動画候補と3ステップ用実画面を生成する。架空の見本のみ。"
+    },
+    {
+      "id": "ijin-episode",
+      "name": "偉人エピソード図鑑",
+      "appUrl": "https://manabitane.jp/ijin-episode/",
+      "guideUrl": "https://manabitane.jp/guide/ijin-episode/",
+      "status": "candidate_planned",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "人物の名前で検索する\n紫式部を探してみよう"
+        },
+        {
+          "sequence": 2,
+          "caption": "人物を開いて読む\nエピソードと想像図を確認"
+        },
+        {
+          "sequence": 3,
+          "caption": "文字の大きさを変える\n自分の読みやすい表示へ"
+        }
+      ],
+      "recordingNotes": "実画面と公開版のハッシュ・操作を確認後、未公開の動画候補と3ステップ用実画面を生成する。架空の見本のみ。"
+    }
+  ]
+}
