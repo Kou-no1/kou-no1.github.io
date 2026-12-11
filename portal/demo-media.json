@@ -233,6 +233,30 @@
       }
     },
     {
+      "appUrl": "https://manabitane.jp/uchu-scale/",
+      "demo": {
+        "src": "/portal/assets/demos/uchu-scale.mp4",
+        "label": "地球と月、地球と木星を同じ縮尺で並べ、直径の比を確認する操作例",
+        "poster": "/portal/assets/demos/uchu-scale.webp"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/denki-no-hoshi/",
+      "demo": {
+        "src": "/portal/assets/demos/denki-no-hoshi.mp4",
+        "label": "小3の回路で電池と豆電球をつなぎ、比較実験室で電池のつなぎ方による違いを調べる操作例",
+        "poster": "/portal/assets/demos/denki-no-hoshi.webp"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/kazu-no-scale/",
+      "demo": {
+        "src": "/portal/assets/demos/kazu-no-scale.mp4",
+        "label": "りんごを1個から10個、100個へ増やし、集める場合と一列に並べる場合を比較する操作例",
+        "poster": "/portal/assets/demos/kazu-no-scale.webp"
+      }
+    },
+    {
       "appUrl": "https://manabitane.jp/blockseed/",
       "demo": {
         "src": "/portal/assets/demos/t-blockseed.mp4",

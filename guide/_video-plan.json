@@ -78,7 +78,7 @@
       "name": "宇宙のものさし",
       "appUrl": "https://manabitane.jp/uchu-scale/",
       "guideUrl": "https://manabitane.jp/guide/uchu-scale/",
-      "status": "unrecorded",
+      "status": "staged_for_review",
       "shots": [
         {
           "sequence": 1,
@@ -144,7 +144,7 @@
       "name": "でんきのほし",
       "appUrl": "https://manabitane.jp/denki-no-hoshi/",
       "guideUrl": "https://manabitane.jp/guide/denki-no-hoshi/",
-      "status": "unrecorded",
+      "status": "staged_for_review",
       "shots": [
         {
           "sequence": 1,
@@ -166,7 +166,7 @@
       "name": "かずのものさし",
       "appUrl": "https://manabitane.jp/kazu-no-scale/",
       "guideUrl": "https://manabitane.jp/guide/kazu-no-scale/",
-      "status": "unrecorded",
+      "status": "staged_for_review",
       "shots": [
         {
           "sequence": 1,

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "status": "review_candidate",
+  "items": [
+    {
+      "id": "denki-no-hoshi",
+      "version": "4601f973d82dda3547ef63e4fce43778a6749ea0",
+      "sourceRun": 48678217111,
+      "sha256": {
+        "mp4": "1813176247549fa8c25b1f28178c0649502ddea17ee48b60d1bcc24c3e63dddb",
+        "webp": "9f2e691738cf58098665b491f6b93801422b5fa5fbe089b554ca9b885cd9df82",
+        "vtt": "67200889747fa1962e378bc1c399cec8b7a7703246df3403ecfb39f4d7039639"
+      },
+      "duration": 34.6,
+      "review": "sampled frames and caption checked; browser playback tested by staging workflow; physical device check pending"
+    },
+    {
+      "id": "uchu-scale",
+      "version": "71c6b4bfd71a011d995a102a4313c6fa77902f84",
+      "sourceRun": 48678217111,
+      "sha256": {
+        "mp4": "be0b8d7972351fdb1fe5141b945d559ab652d94c040608dc11f9ddc1a2acb913",
+        "webp": "30969b0ad31cc2a8a67772f6922b834a4fc459343e203ff124fcbd01f3cb23d2",
+        "vtt": "80706181f2af8f4892d130afd83bfcf041bd3c6ff4adeee010dfdbaf67aa3bcd"
+      },
+      "duration": 33.366667,
+      "review": "sampled frames and caption checked; browser playback tested by staging workflow; physical device check pending"
+    },
+    {
+      "id": "kazu-no-scale",
+      "version": "b1bfff35eefc13268aded41a45a68a3ffc34f8fc",
+      "sourceRun": 48678217111,
+      "sha256": {
+        "mp4": "132d8c7ef28084b3aafbbf81cd10c96b67722e7c2a005ee97554da964387c282",
+        "webp": "0d7a9a47853e532b31c7f28c6392a709f4274e436da9b69884d2ec5fd4392682",
+        "vtt": "9f50c3f31f20a3ab8d8d27f4002b6023bab0b8bd0869ef8a292e558ddfa1e3f9"
+      },
+      "duration": 32.933333,
+      "review": "sampled frames and caption checked; browser playback tested by staging workflow; physical device check pending"
+    }
+  ]
+}
