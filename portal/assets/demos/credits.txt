@@ -116,3 +116,16 @@ uchu-scale: https://github.com/Kou-no1/uchu-scale/tree/71c6b4bfd71a011d995a102a4
 まなびたね制作。架空コイン・架空の操作データのみ。34秒のおつかい、29秒の図鑑、34秒の授業デモ。日本語テロップ付き・無音・実画面切替式。イラストは教材同梱のGPT Images生成素材。児童の記録・撮影・音声は不使用。
 https://github.com/Kou-no1/kodomo-keizai-city/tree/04b3456dc7601edcfa3c1b141ad4634dcc9a86bd
 https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/48687257353
+
+2026-12-11 初回操作の改訂動画・実画面ガイド（first-use-batch2a）
+既存の作品別出典・ライセンスを引き継いで実画面を抜粋。読書・観察の記録は架空の見本。肖像は想像図。動画右下にまなびたねのクレジットを追加。
+dokusho-no-tane: https://github.com/Kou-no1/dokusho-no-tane/tree/7f10560c4aaed60836f678314bd1ece6903cc369
+ijin-episode: https://github.com/Kou-no1/ijin-episode/tree/c102a3eeef31b5619a5ea39b81e3fcb5a565a368
+kansatsu-garden: https://github.com/Kou-no1/kansatsu-garden/tree/951364230632c435d30747ebee2b29da14f1238d
+kazu-no-scale: https://github.com/Kou-no1/kazu-no-scale/tree/b1bfff35eefc13268aded41a45a68a3ffc34f8fc
+kotoba-no-tatsujin: https://github.com/Kou-no1/kotoba-no-tatsujin/tree/c31b66c94cc3ee1b952bdd00c2a4ca5a5e6d742c
+
+2026-12-11 初回操作の改訂動画・実画面ガイド（first-use-batch2b）
+既存の作品別出典・ライセンスを引き継いで実画面を抜粋。読書・観察の記録は架空の見本。肖像は想像図。動画右下にまなびたねのクレジットを追加。
+form-no-tane: https://github.com/Kou-no1/form-no-tane/tree/a0903e865d2c7c2e2413b2b66938a7080b5a3f79
+manabi-no-mebae: https://github.com/Kou-no1/manabi-no-mebae/tree/a539bf0c4258e44f33e7a9f49d16bfdd6fae98e7

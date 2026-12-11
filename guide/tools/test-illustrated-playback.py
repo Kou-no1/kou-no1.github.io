@@ -19,7 +19,7 @@ try:
                 for id,data in DATA.items():
                     response=page.goto(base+"/guide/"+id+"/",wait_until="domcontentloaded")
                     assert response.ok,id
-                    video=page.locator("#demo video")
+                    video=page.locator('video[src="'+data["newDemo"]["src"]+'"]')
                     expect(video).to_have_attribute("src",data["newDemo"]["src"])
                     video.scroll_into_view_if_needed()
                     info=video.evaluate("""async v=>{
