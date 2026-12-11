@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "status": "review_candidate",
+  "items": [
+    {
+      "id": "form-no-tane",
+      "version": "a0903e865d2c7c2e2413b2b66938a7080b5a3f79",
+      "sourceRun": 48687748220,
+      "versionEvidence": {
+        "commit": "a0903e865d2c7c2e2413b2b66938a7080b5a3f79",
+        "files": {
+          "index.html": "2aa6917579ee7757026521bea3565f5f7a9c9173a526ea6bcd192c1d8491b66f",
+          "app.js": "b1ed8caa52989cf9b1f26ebccb18e4d5302414a21ce1ec789ae85adf84d1ae1f",
+          "video-compare.js": "8a03c51e392d2264afa775ee0c06817a28a417be9f30b3746bada5e49c50265e",
+          "style.css": "3155349413df49c8a09f9384df5237ab8ac8d56ee33b3b0f581124e3c8562af3"
+        },
+        "scope": "selected runtime files"
+      },
+      "sha256": {
+        "mp4": "32dde0295227839c18734a4e531b156b7667bba9d7c1db4f43b0b0a39e664526",
+        "webp": "d0b991c1db1092b5be7f7636fe6817170f8e2dbf4aa91c9cf2ee141728d4334b",
+        "vtt": "476f4ab2d991fa3f722ae470413cbcbd8e1ac58dc8fb3cef84bcc8d319b74515"
+      },
+      "duration": 35.566667,
+      "review": "sampled frames and caption checked; browser playback tested by staging workflow; physical device check pending"
+    },
+    {
+      "id": "ijin-episode",
+      "version": "c102a3eeef31b5619a5ea39b81e3fcb5a565a368",
+      "sourceRun": 48687748220,
+      "versionEvidence": {
+        "commit": "c102a3eeef31b5619a5ea39b81e3fcb5a565a368",
+        "files": {
+          "index.html": "90f7db7ba5c5d7154589324ca0d5052adf55346c0133bf4aaeb6b11758b9c38a"
+        },
+        "scope": "selected runtime files"
+      },
+      "sha256": {
+        "mp4": "bab993bb2c4d38b2b5aaa6c6a6e7ff8c2cffa089d8540d89a13ab2b2641a519a",
+        "webp": "5c8cb0b339e9aad94b99d9e11b91d9e16fdea430966130658a2f340146bdc43e",
+        "vtt": "a6b65c9785f4591f5cea9e3d6a69b2f71f85836fb18f161f5189cc43ce658779"
+      },
+      "duration": 33.766667,
+      "review": "sampled frames and caption checked; browser playback tested by staging workflow; physical device check pending"
+    }
+  ]
+}

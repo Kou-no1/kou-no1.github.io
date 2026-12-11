@@ -87,3 +87,12 @@ https://github.com/Kou-no1/kansatsu-garden/tree/951364230632c435d30747ebee2b29da
 どくしょのたね（公開版実画面・2026年12月11日収録）
 まなびたね制作の読書記録アプリ、オリジナルの図書館イラスト。本の題名・ページ数・感想はすべて架空の見本。実在する利用者の記録や書籍の表紙画像は使用していません。
 https://github.com/Kou-no1/dokusho-no-tane/blob/7f10560c4aaed60836f678314bd1ece6903cc369/README.md
+
+フォームのたね（公開版実画面・2026年12月11日収録）
+まなびたね制作。動画比較には収録用に生成した動く図形のみを使用。実在する人物の映像、カメラ、音声は使用していません。AI姿勢推定の精度を示す動画ではありません。
+https://github.com/Kou-no1/form-no-tane/blob/a0903e865d2c7c2e2413b2b66938a7080b5a3f79/README.md
+
+偉人エピソード図鑑（公開版実画面・2026年12月11日収録）
+まなびたねの教材画面。肖像イラストは写真ではなく、紫式部はアプリ内で想像図と明記。参考資料は教材内のリンクを参照してください。
+https://github.com/Kou-no1/ijin-episode/blob/c102a3eeef31b5619a5ea39b81e3fcb5a565a368/index.html
+参考資料：https://www.kyohaku.go.jp/jp/exhibitions/special/2026_genji/

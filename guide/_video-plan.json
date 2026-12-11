@@ -254,44 +254,44 @@
       "name": "フォームのたね",
       "appUrl": "https://manabitane.jp/form-no-tane/",
       "guideUrl": "https://manabitane.jp/guide/form-no-tane/",
-      "status": "unrecorded",
+      "status": "staged_for_review",
       "shots": [
         {
           "sequence": 1,
-          "caption": "カメラを使わない動画分析を選ぶ"
+          "caption": "カメラを使わず動画比較を選ぶ"
         },
         {
           "sequence": 2,
-          "caption": "人物のいない自作の練習動画で操作"
+          "caption": "人物のいない見本動画を2本読み込む"
         },
         {
           "sequence": 3,
-          "caption": "コマ送り・比較を確認"
+          "caption": "同時再生・停止・コマ送りで比較"
         }
       ],
-      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+      "recordingNotes": "公開版の実画面・操作状態・映像字幕を確認。フォームのたねは人物・音声・カメラを使わない自作図形の比較。"
     },
     {
       "id": "ijin-episode",
       "name": "偉人エピソード図鑑",
       "appUrl": "https://manabitane.jp/ijin-episode/",
       "guideUrl": "https://manabitane.jp/guide/ijin-episode/",
-      "status": "unrecorded",
+      "status": "staged_for_review",
       "shots": [
         {
           "sequence": 1,
-          "caption": "名前やテーマから人物を探す"
+          "caption": "名前で人物を検索する"
         },
         {
           "sequence": 2,
-          "caption": "エピソードを読む"
+          "caption": "エピソードと想像図を確認する"
         },
         {
           "sequence": 3,
-          "caption": "工夫や挑戦を振り返る"
+          "caption": "文字の大きさを変えて読みやすく"
         }
       ],
-      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+      "recordingNotes": "公開版の実画面・操作状態・映像字幕を確認。フォームのたねは人物・音声・カメラを使わない自作図形の比較。"
     },
     {
       "id": "junbi-no-tane",
