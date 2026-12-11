@@ -86,6 +86,15 @@ def main():
                                 expect(page.locator(".guide-benefit-headline")).to_have_text(b["headline"])
                                 expect(page.locator(".guide-hero .action")).to_have_text(b["cta"])
                                 expect(page.locator(".guide-steps li")).to_have_count(3)
+                                expect(page.locator("#how-to .guide-step-copy strong")).to_have_count(3)
+                                expect(page.locator("#how-to a[href='#demo']")).to_be_visible()
+                                expect(page.locator("#how-to .action")).to_have_attribute("href",i["appUrl"])
+                                assert page.locator("#how-to").evaluate("el=>Boolean(el.compareDocumentPosition(document.querySelector('#demo')) & Node.DOCUMENT_POSITION_FOLLOWING)")
+                                assert page.locator("#demo").evaluate("el=>Boolean(el.compareDocumentPosition(document.querySelector('#benefits')) & Node.DOCUMENT_POSITION_FOLLOWING)")
+                                assert page.locator("#how-to").evaluate("el=>el.scrollWidth <= el.clientWidth + 2")
+                                if id in SAMPLE and width in (390,1280):
+                                    page.locator("#how-to").screenshot(path=str(out/f"{id}-{width}-first-use.png"),animations="disabled")
+
                             page.evaluate("document.fonts.ready")
                             bounds=page.locator("#benefits").evaluate("""el=>{
                               const root=el.getBoundingClientRect(), bad=[];

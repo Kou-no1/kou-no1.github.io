@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "policy": {
+    "format": "初回操作の改善候補。実画面・クリック位置の輪・短い2行テロップ。無音、16:9、30〜45秒目安。",
+    "captions": "画面下の独立した字幕帯。重要な操作部を隠さない。1枚2行以内。既存の芽イラストは許諾済み原本を使用可能。",
+    "recording": "公開HTTPS版を新規ブラウザープロファイルで起動。個人情報・実際の児童記録・顔・音声を使わない。アプリ内の架空のデータのみ。フォームのたねは人物なしの自作練習動画。",
+    "qa": "最新公開ファイルとソースコミットの一致を確認。実操作を検証してから未公開候補を作成。映像・字幕・出典・端末再生の確認まで登録しない。"
+  },
+  "items": [
+    {
+      "id": "moji-no-tane",
+      "name": "もじのたね",
+      "appUrl": "https://manabitane.jp/moji-no-tane/",
+      "guideUrl": "https://manabitane.jp/guide/moji-no-tane/",
+      "status": "candidate_planned",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "「せんを なぞろう」を開く\nまずは横の線から"
+        },
+        {
+          "sequence": 2,
+          "caption": "見本の線をなぞる\nできたかチェックする"
+        },
+        {
+          "sequence": 3,
+          "caption": "ひらがな「あ」をなぞる\n同じように練習できる"
+        }
+      ],
+      "recordingNotes": "公開版のファイル照合・操作確認。既存動画は維持し、再収録候補は未公開。"
+    },
+    {
+      "id": "kazoekata",
+      "name": "かぞえかた名人",
+      "appUrl": "https://manabitane.jp/kazoekata/",
+      "guideUrl": "https://manabitane.jp/kazoekata/#about",
+      "status": "candidate_planned",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "数字を3に変える\n「さんぼん」と読む"
+        },
+        {
+          "sequence": 2,
+          "caption": "魚の絵と切り身を比べる\n「いっぴき」「ひときれ」"
+        },
+        {
+          "sequence": 3,
+          "caption": "答えを一つ選ぶ\n次の問題で練習する"
+        }
+      ],
+      "recordingNotes": "公開版のファイル照合・操作確認。既存動画は維持し、再収録候補は未公開。"
+    },
+    {
+      "id": "uchu-scale",
+      "name": "宇宙のものさし",
+      "appUrl": "https://manabitane.jp/uchu-scale/",
+      "guideUrl": "https://manabitane.jp/guide/uchu-scale/",
+      "status": "candidate_planned",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "「地球と月」を選ぶ\n同じ縮尺で並べて見る"
+        },
+        {
+          "sequence": 2,
+          "caption": "左右を入れ替える\n直径の違いを確かめる"
+        },
+        {
+          "sequence": 3,
+          "caption": "「地球と木星」を選ぶ\n地球との大きさの差を見る"
+        }
+      ],
+      "recordingNotes": "公開版のファイル照合・操作確認。既存動画は維持し、再収録候補は未公開。"
+    },
+    {
+      "id": "english-station",
+      "name": "星間通信局",
+      "appUrl": "https://manabitane.jp/english-station/",
+      "guideUrl": "https://manabitane.jp/guide/english-station/",
+      "status": "candidate_planned",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "学年と単語の練習を選ぶ\n絵を見て英語を考える"
+        },
+        {
+          "sequence": 2,
+          "caption": "答えを表示する\nつづりを確かめる"
+        },
+        {
+          "sequence": 3,
+          "caption": "できたかを記録する\n次の単語へ進む"
+        }
+      ],
+      "recordingNotes": "公開版のファイル照合・操作確認。既存動画は維持し、再収録候補は未公開。"
+    },
+    {
+      "id": "denki-no-hoshi",
+      "name": "でんきのほし",
+      "appUrl": "https://manabitane.jp/denki-no-hoshi/",
+      "guideUrl": "https://manabitane.jp/guide/denki-no-hoshi/",
+      "status": "candidate_planned",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "小学3年の課題を開く\n豆電球の回路を調べる"
+        },
+        {
+          "sequence": 2,
+          "caption": "電池と豆電球の端をつなぐ\n導線を2本つないでみる"
+        },
+        {
+          "sequence": 3,
+          "caption": "比較実験室で予想して測定\n条件による違いを確かめる"
+        }
+      ],
+      "recordingNotes": "公開版のファイル照合・操作確認。既存動画は維持し、再収録候補は未公開。"
+    },
+    {
+      "id": "keisan-flash",
+      "name": "けいさんフラッシュ",
+      "appUrl": "https://manabitane.jp/keisan-flash/",
+      "guideUrl": "https://manabitane.jp/guide/keisan-flash/",
+      "status": "candidate_planned",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "たし算と難しさを選ぶ\n手動・5問で試してみる"
+        },
+        {
+          "sequence": 2,
+          "caption": "式を見て答えを考える\n自分のペースで答え合わせ"
+        },
+        {
+          "sequence": 3,
+          "caption": "5問を終えて結果を見る\n次の練習につなげよう"
+        }
+      ],
+      "recordingNotes": "公開版のファイル照合・操作確認。既存動画は維持し、再収録候補は未公開。"
+    },
+    {
+      "id": "junbi-no-tane",
+      "name": "じゅんびのたね",
+      "appUrl": "https://manabitane.jp/junbi-no-tane/",
+      "guideUrl": "https://manabitane.jp/junbi-no-tane/guide/",
+      "status": "candidate_planned",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "朝のじゅんびを選ぶ\nやることの一覧が開く"
+        },
+        {
+          "sequence": 2,
+          "caption": "順番を入れ替えてスタート\n次にやることが見える"
+        },
+        {
+          "sequence": 3,
+          "caption": "終わった項目を完了にする\n進み具合が変わる"
+        }
+      ],
+      "recordingNotes": "公開版のファイル照合・操作確認。既存動画は維持し、再収録候補は未公開。"
+    },
+    {
+      "id": "kazu-no-tane",
+      "name": "かずのたね",
+      "appUrl": "https://manabitane.jp/kazu-no-tane/",
+      "guideUrl": "https://manabitane.jp/guide/kazu-no-tane/",
+      "status": "candidate_planned",
+      "shots": [
+        {
+          "sequence": 1,
+          "caption": "数える遊びを開く\n絵が並んでいるよ"
+        },
+        {
+          "sequence": 2,
+          "caption": "絵を一つずつタップ\n何個あるか確かめよう"
+        },
+        {
+          "sequence": 3,
+          "caption": "数に合う答えを選ぶ\n「できたね」で次へ"
+        }
+      ],
+      "recordingNotes": "公開版のファイル照合・操作確認。既存動画は維持し、再収録候補は未公開。"
+    }
+  ]
+}
