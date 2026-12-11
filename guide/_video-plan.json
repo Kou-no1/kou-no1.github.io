@@ -104,18 +104,18 @@
       "shots": [
         {
           "sequence": 1,
-          "caption": "学びの領域を選ぶ"
+          "caption": "8つの学びから数あそびを選ぶ"
         },
         {
           "sequence": 2,
-          "caption": "数・形などの遊びを試す"
+          "caption": "絵を一つずつ数えて答える"
         },
         {
           "sequence": 3,
-          "caption": "保護者と次の遊びを考える"
+          "caption": "森に戻って親子で遊ぶ方法を見る"
         }
       ],
-      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+      "recordingNotes": "公開版ソース照合の後、69活動の起動・8領域×2のオフライン起動・Service Worker制御を確認できた場合のみ録画。実機未確認。"
     },
     {
       "id": "english-station",
@@ -258,18 +258,18 @@
       "shots": [
         {
           "sequence": 1,
-          "caption": "カメラを使わない動画分析を選ぶ"
+          "caption": "カメラを使わず動画比較を選ぶ"
         },
         {
           "sequence": 2,
-          "caption": "人物のいない自作の練習動画で操作"
+          "caption": "人物のいない見本動画を2本読み込む"
         },
         {
           "sequence": 3,
-          "caption": "コマ送り・比較を確認"
+          "caption": "同時再生・停止・コマ送りで比較"
         }
       ],
-      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+      "recordingNotes": "人物・カメラを使わず、ローカルで生成した動く図形の見本WebMを比較する。"
     },
     {
       "id": "ijin-episode",
@@ -280,18 +280,18 @@
       "shots": [
         {
           "sequence": 1,
-          "caption": "名前やテーマから人物を探す"
+          "caption": "名前で人物を検索する"
         },
         {
           "sequence": 2,
-          "caption": "エピソードを読む"
+          "caption": "エピソードと想像図を確認する"
         },
         {
           "sequence": 3,
-          "caption": "工夫や挑戦を振り返る"
+          "caption": "文字の大きさを変えて読みやすく"
         }
       ],
-      "recordingNotes": "公開版で操作名・順番を照合してから収録。尺・字幕の時刻は実映像に合わせて確定。"
+      "recordingNotes": "公開版のUIに沿って検索・想像図表示・エピソード・文字拡大を確認。"
     },
     {
       "id": "junbi-no-tane",

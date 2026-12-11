@@ -1,4 +1,4 @@
-name: Guide video capture batch 4 (candidate only)
+name: Guide video capture final batch (candidate only)
 on:
   push:
     branches:
@@ -9,11 +9,11 @@ permissions:
 jobs:
   capture:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 25
     strategy:
       fail-fast: false
       matrix:
-        app: [english-station, kansatsu-garden, dokusho-no-tane]
+        app: [form-no-tane, ijin-episode, manabi-no-mebae]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

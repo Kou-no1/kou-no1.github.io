@@ -6,7 +6,7 @@ import os
 import subprocess
 import tempfile
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urljoin, quote
 
 from playwright.sync_api import sync_playwright, expect
 
@@ -25,6 +25,9 @@ VERSIONS = {
     "english-station": ("03dffc8499ef79e85ddcf95cb0fa1c9c7b19c77d", ["index.html", "station.css", "sw.js"]),
     "kansatsu-garden": ("951364230632c435d30747ebee2b29da14f1238d", ["index.html", "garden.js", "virtual.js", "field-study.js", "observations.js", "species.js", "garden.css"]),
     "dokusho-no-tane": ("7f10560c4aaed60836f678314bd1ece6903cc369", ["index.html", "reading-tools.js", "reading-guide.js"]),
+    "form-no-tane": ("a0903e865d2c7c2e2413b2b66938a7080b5a3f79", ["index.html", "app.js", "video-compare.js", "style.css"]),
+    "ijin-episode": ("c102a3eeef31b5619a5ea39b81e3fcb5a565a368", ["index.html"]),
+    "manabi-no-mebae": ("a539bf0c4258e44f33e7a9f49d16bfdd6fae98e7", ["index.html", "app.js", "core.js", "catalog.js", "docs/catalog.json", "sw.js", "apps/kazu-no-tane/index.html", "apps/kazu-no-tane/app.js", "apps/kazu-no-tane/portal-bridge.js"]),
 }
 # Only public, fixed URLs from the reviewed catalog; no login, private profiles or uploads.
 def run(*args):
@@ -456,6 +459,157 @@ def reading_act(page, shot):
         expect(page.locator(".calendar .day.marked")).to_have_count(1)
         page.locator(".calendar").scroll_into_view_if_needed()
 
+def make_motion_sample(path, speed):
+    # Local synthetic illustration of a moving block; no persons or original footage.
+    run("ffmpeg","-v","error","-nostdin","-f","lavfi","-i","color=c=0xF2F5E8:s=480x270:r=24:d=6",
+        "-f","lavfi","-i","color=c=0x2D8078:s=56x56:r=24:d=6",
+        "-filter_complex",f"[0:v][1:v]overlay=x='20+{speed}*t':y='95+35*sin(2*t)':shortest=1",
+        "-an","-c:v","libvpx","-b:v","220k","-pix_fmt","yuv420p","-threads","2",str(path))
+
+def form_open(page):
+    page.locator("#videoCompareLaunch").click()
+    expect(page.locator("#videoCompare")).to_be_visible()
+
+def form_load(page):
+    with tempfile.TemporaryDirectory(prefix="synthetic-motion-") as tmp:
+        for suffix,speed in [("A",55),("B",38)]:
+            path=Path(tmp)/f"見本-{suffix}.webm"
+            make_motion_sample(path,speed)
+            page.locator("#vcFile"+suffix).set_input_files(str(path))
+            expect(page.locator("#vcName"+suffix)).to_have_text(path.name,timeout=20000)
+        expect(page.locator("#vcPlay")).to_be_enabled()
+        assert page.locator("#vcVideoA").evaluate("v=>v.duration")>=5
+        assert page.locator("#vcVideoB").evaluate("v=>v.duration")>=5
+
+def form_setup(page,shot):
+    expect(page.locator("#videoCompareLaunch")).to_be_visible(timeout=25000)
+    if shot>=2:
+        form_open(page)
+    if shot==3:
+        form_load(page)
+
+def form_act(page,shot):
+    if shot==1:
+        form_open(page)
+    elif shot==2:
+        form_load(page)
+        page.locator("#videoCompare").scroll_into_view_if_needed()
+    else:
+        page.locator("#vcGrid").click()
+        expect(page.locator("#vcGrid")).to_have_attribute("aria-pressed","true")
+        page.locator("#vcPlay").click()
+        page.wait_for_function("document.querySelector('#vcVideoA').currentTime>0.8 && document.querySelector('#vcVideoB').currentTime>0.8",timeout=12000)
+        page.locator("#vcPause").click()
+        expect(page.locator("#vcState")).to_contain_text("とめた")
+        before=page.locator("#vcSeek").input_value()
+        page.locator("#vcNext").click()
+        assert float(page.locator("#vcSeek").input_value())>float(before)
+
+def ijin_find(page):
+    page.locator("#search-input").fill("紫式部")
+    expect(page.locator('.person-card[data-id="053"]')).to_be_visible()
+    expect(page.locator(".person-card")).to_have_count(1)
+
+def ijin_detail(page):
+    page.locator('.person-card[data-id="053"]').click()
+    expect(page.locator("#detail")).to_be_visible()
+    expect(page.locator("#detail .portrait-label")).to_contain_text("想像図")
+    expect(page.locator("#detail .episode-body").first).not_to_be_empty()
+
+def ijin_setup(page,shot):
+    expect(page.locator("#search-input")).to_be_visible(timeout=25000)
+    if shot>=2:
+        ijin_find(page)
+    if shot==3:
+        ijin_detail(page)
+
+def ijin_act(page,shot):
+    if shot==1:
+        ijin_find(page)
+        page.locator('.person-card[data-id="053"]').scroll_into_view_if_needed()
+    elif shot==2:
+        ijin_detail(page)
+        page.locator("#detail .episode-title").first.scroll_into_view_if_needed()
+    else:
+        page.locator('#detail [data-size="large"]').click()
+        expect(page.locator('#detail [data-size="large"]')).to_have_class("is-active")
+        assert page.evaluate("document.documentElement.style.getPropertyValue('--fs-body')")=="22px"
+        page.locator("#detail .episode-body").first.scroll_into_view_if_needed()
+
+def mebae_open_count(page):
+    page.locator('.module-card[data-val="kazu"]').click()
+    expect(page.locator(".module-head h1")).to_have_text("かずのたね")
+    page.locator('[data-act="launch"][data-val="kazu.count"]').click()
+    expect(page.locator(".portal-return")).to_be_visible()
+    expect(page.locator('.objbutton[data-act="mark"]').first).to_be_visible()
+
+def mebae_setup(page,shot):
+    expect(page.locator(".module-card").first).to_be_visible(timeout=25000)
+    expect(page.locator(".module-card")).to_have_count(8)
+    if shot>=2:
+        mebae_open_count(page)
+
+def mebae_act(page,shot):
+    if shot==1:
+        mebae_open_count(page)
+    elif shot==2:
+        count=count_mark(page,True)
+        page.locator('[data-act="answer"][data-val="'+str(count)+'"]').click()
+        expect(page.locator(".feedback")).to_contain_text("できたね")
+    else:
+        page.locator(".portal-return").click()
+        expect(page.locator(".module-card")).to_have_count(8)
+        page.locator('[data-act="nav"][data-val="family"]').click()
+        expect(page.locator(".real-card").first).to_be_visible()
+        page.locator(".real-card").first.scroll_into_view_if_needed()
+
+def mebae_acceptance(browser,url,out):
+    # Earlier custom deployment verification stopped at service worker control.
+    # Recheck equivalent full route and offline coverage on the public HTTPS site,
+    # without changing that repository or using any existing records.
+    with browser.new_context(viewport={"width":390,"height":844},has_touch=True,service_workers="allow",locale="ja-JP") as ctx:
+        cat=ctx.request.get(url+"docs/catalog.json",timeout=30000)
+        assert cat.ok
+        modules=cat.json()["modules"]
+        assert len(modules)==8 and sum(len(m["activities"]) for m in modules)==69
+        page=ctx.new_page()
+        errors=[]
+        page.on("pageerror",lambda e: errors.append(str(e)))
+        page.goto(url,wait_until="load",timeout=40000)
+        expect(page.locator(".module-card")).to_have_count(8)
+        page.wait_for_function("navigator.serviceWorker.getRegistration().then(r=>r?.active?.state==='activated')",timeout=90000)
+        page.reload(wait_until="load",timeout=40000)
+        page.wait_for_function("!!navigator.serviceWorker.controller",timeout=30000)
+        def check(m,a):
+            response=page.goto(urljoin(url,m["launchPath"])+"?activity="+quote(a["route"]),wait_until="domcontentloaded",timeout=25000)
+            assert response and response.ok,(m["id"],a["route"])
+            expect(page.locator(".portal-return")).to_be_visible(timeout=15000)
+            assert m["name"] in page.title(),m["id"]
+            expr={"kazu":"mode","measure":"mode","shape":"cfg.kind"}.get(m["id"],"window.MebaeApp.getState().meta?.id")
+            assert page.evaluate(expr)==a["route"],(m["id"],a["route"],page.evaluate(expr))
+            page.locator(".portal-return").click()
+            expect(page.locator(".module-card")).to_have_count(8)
+        try:
+            ctx.set_offline(True)
+            for m in modules:
+                check(m,m["activities"][0])
+            ctx.set_offline(False)
+            for m in modules:
+                for a in m["activities"]:
+                    check(m,a)
+            for m in modules:
+                scope=urljoin(url,m["launchPath"].rsplit("/",1)[0]+"/")
+                page.wait_for_function("(scope)=>navigator.serviceWorker.getRegistrations().then(rs=>rs.some(r=>r.scope===scope&&r.active?.state==='activated'))",arg=scope,timeout=90000)
+            ctx.set_offline(True)
+            for m in modules:
+                check(m,m["activities"][0])
+            assert not errors,errors
+        finally:
+            ctx.set_offline(False)
+        result={"status":"pass","url":url,"online_activity_routes":69,"portal_cache_offline_launches":8,"child_cache_offline_launches":8,"js_errors":0,"physical_devices":"not tested"}
+        (out/"mebae-public-acceptance.json").write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        print(json.dumps(result,ensure_ascii=False),flush=True)
+
 HANDLERS = {
     "denki-no-hoshi": (denki_setup, denki_act),
     "uchu-scale": (uchu_setup, uchu_act),
@@ -469,6 +623,9 @@ HANDLERS = {
     "english-station": (english_setup, english_act),
     "kansatsu-garden": (garden_setup, garden_act),
     "dokusho-no-tane": (reading_setup, reading_act),
+    "form-no-tane": (form_setup, form_act),
+    "ijin-episode": (ijin_setup, ijin_act),
+    "manabi-no-mebae": (mebae_setup, mebae_act),
 }
 
 def verify_version(context, app, url):
@@ -514,6 +671,8 @@ def main():
         try:
             with browser.new_context() as verify:
                 version=verify_version(verify,a.id,url)
+            if a.id=="manabi-no-mebae":
+                mebae_acceptance(browser,url,out)
             for shot in range(1,4):
                 raw=temp/f"raw-{shot}"
                 with browser.new_context(viewport={"width":1280,"height":900},device_scale_factor=1,
