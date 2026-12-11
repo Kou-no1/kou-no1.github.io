@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRun": 48710153796,
-  "status": "release_candidate_browser_review",
+  "status": "browser_review_passed",
   "items": {
     "junbi-no-tane": {
       "steps": [
@@ -371,5 +371,39 @@
       },
       "captionCorrection": null
     }
+  },
+  "acceptance": {
+    "run": 48712230331,
+    "runUrl": "https://github.com/Kou-no1/kou-no1.github.io/actions/runs/48712230331",
+    "guideChecks": {
+      "passed": 184,
+      "total": 184,
+      "widths": [
+        320,
+        390,
+        768,
+        1280
+      ]
+    },
+    "videoPlayback": {
+      "passed": 24,
+      "total": 24,
+      "widths": [
+        390,
+        768,
+        1280
+      ]
+    },
+    "visualReview": {
+      "guideScreenshots": 16,
+      "widths": [
+        390,
+        1280
+      ],
+      "videoFrames": 72,
+      "scope": "sampled frames and screenshots; not a continuous human playback study"
+    },
+    "physicalDevices": "not tested",
+    "catalogCheck": "Only eight demo references changed; all other catalog data, app URLs, and old media preserved."
   }
 }
