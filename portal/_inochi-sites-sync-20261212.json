@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "base": "8a74d7b1fd04171abf6a9916fad4a0d5a222e458",
+  "newItems": [
+    {
+      "id": "inochi-no-chizu",
+      "name": "いのちの地図",
+      "repo": "inochi-no-chizu",
+      "version": "7e2847176adb118c29d33bf824e5bcb715b0aa35",
+      "run": null,
+      "appUrl": "https://manabitane-inochi-no-chizu.shv1yyyyyyyyyyyyy.chatgpt.site/",
+      "icon": "icon.svg",
+      "publishedOn": "2026-12-12",
+      "updatedOn": null,
+      "changeSummary": "v0.21.0：図鑑200項目・出典付き写真77項目と写真の比較研究室を公開。",
+      "description": "日本固有の絶滅危惧種などを、図鑑・地域・すみかから調べる自然史教材。出典付き写真の観察や比較、探究手帳で学べます。",
+      "subjects": [
+        "理科",
+        "社会"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeLabel": "幼児・小1〜6・中学・高校（発展）",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "aliases": [
+        "いのち",
+        "生き物",
+        "絶滅危惧種",
+        "固有種",
+        "図鑑",
+        "自然",
+        "環境",
+        "危険生物"
+      ],
+      "student": {
+        "stages": [
+          "early",
+          "lower",
+          "middle",
+          "upper",
+          "junior",
+          "senior"
+        ],
+        "description": "生き物の写真を観察し、すみかや体の特徴を調べよう。",
+        "uses": {
+          "early": "おうちの人と写真を見て生き物を探そう。",
+          "lower": "すみかや地域から気になる生き物を選ぼう。",
+          "middle": "写真から体の特徴を見つけよう。",
+          "upper": "2枚の写真を見比べて気づきを記録しよう。",
+          "junior": "測定方法や資料の条件をそろえて比較しよう。",
+          "senior": "出典を確かめ、根拠と予想を分けて保全を考えよう。"
+        }
+      },
+      "steps": [
+        "生き物を探す｜ホームの探検・図鑑から、地域やすみかを選んで生き物を見つけます。",
+        "写真を観察する｜写真のある項目を選び、体の特徴や撮影状況、出典を確かめます。",
+        "比べて記録する｜写真の比較研究室で2項目を選び、違いや共通点をメモします。"
+      ],
+      "tip": "実際の動物や植物を採集せず、写真や公開資料を使って観察しましょう。",
+      "caution": "地図は収録状況の概略で、詳細な生息位置や個体数ではありません。写真の表示倍率は実物の大きさを表しません。危険生物に触れず、出典・評価年を確認してください。科学的な独立監修・実機確認は未完了です。",
+      "benefit": {
+        "headline": "写真から生き物の特徴と環境のつながりを考える。",
+        "pain": "名前を覚えるだけでは、生き物の体やすみかの違いが分からない。",
+        "values": [
+          [
+            "地域から探す",
+            "図鑑と地図で生き物やすみかを調べる。"
+          ],
+          [
+            "写真で比べる",
+            "出典付き写真を2枚並べて特徴を観察する。"
+          ],
+          [
+            "気づきを記録",
+            "分かったこと・疑問を探究手帳や比較メモに残す。"
+          ]
+        ],
+        "scenes": [
+          [
+            "家庭",
+            "気になる生き物を一つ選んで写真を観察する。"
+          ],
+          [
+            "授業",
+            "2種類を比べて共通点と違いを話し合う。"
+          ]
+        ],
+        "outcome": "写真で確認できた特徴と、自分の予想を区別して説明する。",
+        "cta": "生き物を探してみる"
+      },
+      "guideUrl": "https://manabitane.jp/guide/inochi-no-chizu/",
+      "titleMatch": "いのちの地図",
+      "iconSource": "https://raw.githubusercontent.com/Kou-no1/inochi-no-chizu/7e2847176adb118c29d33bf824e5bcb715b0aa35/icon.svg",
+      "publicSource": "https://github.com/Kou-no1/inochi-no-chizu/blob/7e2847176adb118c29d33bf824e5bcb715b0aa35/index.html",
+      "build": "sites",
+      "runtimeFiles": [
+        "app.mjs",
+        "home-guide.mjs",
+        "photo-comparison.mjs",
+        "data.mjs",
+        "style.css",
+        "sw.js",
+        "manifest.webmanifest"
+      ],
+      "versionText": "公開版 v0.21.0"
+    }
+  ],
+  "updates": [],
+  "hold": [
+    {
+      "id": "tsukumogami-tankentai",
+      "reason": "公開検査のHTTPから正規HTTPSへの転送で失敗。公開検査の解消確認まで保留。",
+      "run": 48915939691
+    },
+    {
+      "id": "karada-daibouken",
+      "reason": "公開先の確定・配信成功証跡未確認"
+    },
+    {
+      "id": "shikumi-museum",
+      "reason": "mainの公開配信成功証跡未確認"
+    },
+    {
+      "id": "kyoryu-time-traveller",
+      "reason": "mainの公開配信成功証跡未確認"
+    },
+    {
+      "id": "bosai-mission",
+      "reason": "監督付き試行・候補検証と一般公開は区別"
+    },
+    {
+      "id": "moshimo-lab",
+      "reason": "回帰検査のみ確認"
+    },
+    {
+      "id": "mirai-no-tane",
+      "reason": "回帰検査のみ確認"
+    },
+    {
+      "id": "manabitane-creators",
+      "reason": "公開配信成功証跡未確認"
+    },
+    {
+      "id": "teacher-only",
+      "reason": "校内専用・児童個人情報を扱うツール、汎用ユーティリティは既存先生ポータルと区別して個別掲載条件を審査する。"
+    }
+  ]
+}

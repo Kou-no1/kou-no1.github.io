@@ -1,0 +1,63 @@
+name: Verify and stage Sites release listing
+on:
+  push:
+    branches: [catalog/inochi-sites-sync-20261212]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  stage:
+    if: github.ref == 'refs/heads/catalog/inochi-sites-sync-20261212'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install review tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk
+          python -m pip install playwright==1.51.0
+          google-chrome --version
+          python -m py_compile portal/tools/stage-inochi-sites-sync.py guide/tools/test-benefit-guides.py
+      - name: Verify published versions and stage catalog entries
+        run: |
+          if [ ! -f portal/_inochi-sites-sync-result-20261212.json ]; then
+            python portal/tools/stage-inochi-sites-sync.py
+          fi
+      - name: Regenerate official homepage, learning pages and guide pages
+        run: |
+          python portal/build.py
+          node guide/build.mjs
+          node guide/build.mjs --check
+          git diff --check
+      - name: Verify all published guides and hero
+        run: |
+          python guide/tools/test-benefit-guides.py --out catalog-sync-qa/guides
+          python portal/tools/check-hero-video.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: inochi-sites-sync-qa
+          path: |
+            catalog-sync-qa
+            hero-qa-output
+            portal/_inochi-sites-sync-result-20261212.json
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Commit verified candidate on review branch only
+        run: |
+          test "$GITHUB_REF" = refs/heads/catalog/inochi-sites-sync-20261212
+          find guide/tools portal/tools -type d -name __pycache__ -prune -exec rm -rf {} +
+          git add portal/_catalog.json portal/_inochi-sites-sync-result-20261212.json portal/demo-media.json guide index.html learn/index.html sitemap.xml
+          if [ -d portal/assets/catalog-sync ]; then git add portal/assets/catalog-sync; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Register verified Sites release of Inochi no Chizu"
+          git push origin HEAD:refs/heads/catalog/inochi-sites-sync-20261212
