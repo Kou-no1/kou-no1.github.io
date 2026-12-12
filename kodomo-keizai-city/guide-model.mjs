@@ -8,7 +8,7 @@ const mission=(id)=>link('作戦を比べる','mission.html','case',id);
 const map=(id)=>link('経済のつながりを調べる','economy-map.html','case',id);
 const plans=[
  {id:'home-first',audience:'family',band:'小1・2を目安',title:'20コインで はじめてのおつかい',minutes:10,art:'glossary/budget.webp',goal:'必要な品と、残すお金を考える。',prep:'紙・鉛筆・必要なら20個の紙コイン。実際のおこづかいは使わない。',
- steps:[step(2,'予想','水4Cとパン6Cを選ぶ。20Cからいくら残る？'),step(5,'体験','W01の買い物を開き、必要な品をかごに入れて残額を見る。追加の品も比べる。'),step(3,'説明','何を選んだ？ 次のために何C残せた？ 数や式で話す。')],prompt:'ほしいものと必要なものは、いつも同じかな？',evidence:'必要な品・支払額・残額の三つを説明できるか。',links:[worksheet('01'),word('budget'),link('無料見本PDF','docs/samples/keizai-free-sample.pdf',null,null)]},
+ steps:[step(2,'予想','水4Cとパン6Cを選ぶ。20Cからいくら残る？'),step(5,'体験','W01の買い物を開き、必要な品をかごに入れて残額を見る。追加の品も比べる。'),step(3,'説明','何を選んだ？ 次のために何C残せた？ 数や式で話す。')],prompt:'ほしいものと必要なものは、いつも同じかな？',evidence:'必要な品・支払額・残額の三つを説明できるか。',links:[worksheet('01'),word('budget'),link('無料見本を印刷・PDF保存','learning-pack-sample.html',null,null)]},
  {id:'home-shop',audience:'family',band:'小3・4を目安',title:'お店の売上と利益をくらべる',minutes:15,art:'glossary/profit.webp',goal:'売上と利益を区別する。',prep:'端末とメモ用紙。',
  steps:[step(3,'予想','同じノートでも売値を変えると売れる数はどうなる？'),step(8,'体験','店長の総合ミッションで二つの仕入れ・売値の案を比較する。'),step(4,'説明','売上、原価、費用、残る在庫を根拠に自分の案を説明する。')],prompt:'売上が多い案は、いつも利益も多いかな？',evidence:'利益だけでなく購入希望と在庫にも言及できるか。',links:[mission('store'),word('profit'),worksheet('03')]},
  {id:'home-rice',audience:'family',band:'小5・6を目安',title:'お米が届くまでを調べる',minutes:15,art:'glossary/logistics.webp',goal:'配送量と品不足のつながりを説明する。',prep:'端末・紙。身近な商品の産地表示を見てもよい。',

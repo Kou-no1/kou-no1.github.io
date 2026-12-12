@@ -81,23 +81,23 @@
       ],
       "publishedOn": "2026-12-11",
       "updatedOn": "2026-12-12",
-      "changeSummary": "RC82：職業・イベント研究所、5日間の自由経営、24種類のまなびパスポート、学年別8章、授業案と印刷ワーク、保存・読み上げを追加。",
+      "changeSummary": "RC83：RC82の職業・自由経営・学年別ストーリー・授業案に加え、家庭・先生向け印刷教材の紹介と無料見本を追加。教材セットの販売は準備中。",
       "seasonalFeature": null,
       "recommended": true,
       "status": "published",
       "review": "eligible",
       "evidence": [
         {
-          "label": "検証済みRC82のソースと無料教材",
-          "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/b2793b5d6075dda40efcc812fd1f6dc852c91f26"
+          "label": "検証済みRC83のソースと無料教材",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/b4407bf0c788a11812bbc645659a32cb2f5074d6"
         },
         {
           "label": "学習内容・モデルの限界・参考資料",
           "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/04b3456dc7601edcfa3c1b141ad4634dcc9a86bd/docs/CONTENT.md"
         },
         {
-          "label": "RC82技術検証（全9ジョブ合格）",
-          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/48968545984"
+          "label": "RC83技術検証（全9ジョブ合格）",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/48976844066"
         },
         {
           "label": "家庭での10〜15分の活動案",
@@ -112,16 +112,20 @@
           "url": "https://manabitane.jp/kodomo-keizai-city/teacher.html"
         },
         {
-          "label": "無料見本PDF（A4・3ページ）",
-          "url": "https://manabitane.jp/kodomo-keizai-city/docs/samples/keizai-free-sample.pdf"
+          "label": "無料見本（A4・3ページ、印刷・PDF保存）",
+          "url": "https://manabitane.jp/kodomo-keizai-city/learning-pack-sample.html"
         },
         {
-          "label": "RC82配布検証（179ファイル）",
-          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/48968545984/artifacts/16614647257"
+          "label": "RC83配布検証（185ファイル）",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/48976844066/artifacts/16617218770"
         },
         {
           "label": "学年別ストーリーと授業準備",
           "url": "https://manabitane.jp/kodomo-keizai-city/learning-stories.html?mode=teacher"
+        },
+        {
+          "label": "家庭・先生向け教材セットの紹介（販売準備中）",
+          "url": "https://manabitane.jp/kodomo-keizai-city/learning-pack.html"
         }
       ],
       "quickLabel": null,
