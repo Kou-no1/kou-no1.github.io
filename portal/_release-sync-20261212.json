@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 1,
+  "base": "6fce398f5a12790a2eb3253e153c2c7daf61a21c",
+  "newItems": [
+    {
+      "id": "dokkai-tanteidan",
+      "name": "読解探偵団",
+      "repo": "dokkai-tanteidan",
+      "version": "14fd949e74ddfb192860bc0b34d9fece10757880",
+      "run": 48920162519,
+      "appUrl": "https://manabitane.jp/dokkai-tanteidan/",
+      "icon": "icon-192.png",
+      "publishedOn": "2026-12-10",
+      "updatedOn": "2026-12-12",
+      "changeSummary": "rc.54：学年別・受験向けの学習ルートと取り組みの進み具合を改善。",
+      "description": "文章や資料から手がかりを見つけ、答えと根拠を別々に確かめる読解トレーニング。物語・説明文・資料読解に取り組めます。",
+      "subjects": [
+        "国語"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeLabel": "小1〜6・受験学習",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "aliases": [
+        "読解",
+        "国語",
+        "文章",
+        "根拠",
+        "説明文",
+        "物語",
+        "適性検査",
+        "読解力"
+      ],
+      "student": {
+        "stages": [
+          "lower",
+          "middle",
+          "upper"
+        ],
+        "description": "文章を読んで、答えの手がかりを見つけよう。",
+        "uses": {
+          "lower": "短い文章から答えの手がかりを選ぼう。",
+          "middle": "大事な文を見つけ、理由を説明しよう。",
+          "upper": "長い文章や複数資料を読んで、根拠を比べよう。"
+        }
+      },
+      "steps": [
+        "学年を選ぶ｜ホームの学年カード、または自由選択から文章を一つ開きます。",
+        "手がかりを探す｜本文を読んで、問いの答えにつながる文や資料を選びます。",
+        "答えと理由を確かめる｜答えを選び、根拠と解説を見て考え方を振り返ります。"
+      ],
+      "tip": "正解したかだけでなく、「どの文を見てそう考えた？」と問いかけましょう。",
+      "caution": "独自の練習問題です。入試の再現や学力・合格の判定ではありません。自由記述は自動採点しません。端末内の学習記録はデータ消去前に保存方法を確認してください。",
+      "benefit": {
+        "headline": "答えだけでなく、答えの根拠を探す力を育てる。",
+        "pain": "文章を読んでも、答えを選んだ理由がうまく説明できない。",
+        "values": [
+          [
+            "本文の根拠を探す",
+            "手がかりとなる文を選んで答えにつなげる。"
+          ],
+          [
+            "考え方を確かめる",
+            "答えと根拠の判定を分け、解説を読む。"
+          ],
+          [
+            "資料読解へ広げる",
+            "学年や目的に合う文章・資料を選んで練習する。"
+          ]
+        ],
+        "scenes": [
+          [
+            "家庭",
+            "短い文章を一つ読み、理由を口頭で説明する。"
+          ],
+          [
+            "授業",
+            "同じ文章の根拠を見比べて話し合う。"
+          ]
+        ],
+        "outcome": "答えの理由を本文の言葉で説明する。",
+        "cta": "手がかりを探してみる"
+      },
+      "guideUrl": "https://manabitane.jp/guide/dokkai-tanteidan/",
+      "titleMatch": "読解探偵団",
+      "iconSource": "https://raw.githubusercontent.com/Kou-no1/dokkai-tanteidan/14fd949e74ddfb192860bc0b34d9fece10757880/icon-192.png",
+      "publicSource": "https://github.com/Kou-no1/dokkai-tanteidan/blob/14fd949e74ddfb192860bc0b34d9fece10757880/index.html"
+    },
+    {
+      "id": "taiiku-navi",
+      "name": "体育ナビ",
+      "repo": "taiiku-navi",
+      "version": "685ac85eafcbc66d10cf9a13ed2e0ed317ebc125",
+      "run": 48924648889,
+      "appUrl": "https://manabitane.jp/taiiku-navi/",
+      "icon": "icons/mark-192.png",
+      "publishedOn": null,
+      "updatedOn": "2026-12-12",
+      "changeSummary": "v55a：学年別ナビと目的別の運動学習・授業支援を整備し、配信資材の版混在を修正。",
+      "description": "小1から中3までの運動教材。学年・種目から技や動画を探し、練習の課題や振り返り、授業づくりに活用できます。",
+      "subjects": [
+        "体育"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeLabel": "小1〜6・中1〜3",
+      "audiences": [
+        "家庭",
+        "授業",
+        "先生"
+      ],
+      "aliases": [
+        "体育",
+        "運動",
+        "マット",
+        "跳び箱",
+        "鉄棒",
+        "長縄",
+        "リレー",
+        "体育授業"
+      ],
+      "student": {
+        "stages": [
+          "lower",
+          "middle",
+          "upper",
+          "junior"
+        ],
+        "description": "運動のお手本や練習のヒントを見つけよう。",
+        "uses": {
+          "lower": "できそうな運動を先生と選ぼう。",
+          "middle": "技のポイントを見て次の練習を考えよう。",
+          "upper": "動きの違いを見つけて課題を振り返ろう。",
+          "junior": "種目に合わせて課題を選び、練習や作戦を考えよう。"
+        }
+      },
+      "steps": [
+        "学年を選ぶ｜「学年から」で自分の学年を選び、運動を探します。",
+        "技や練習を選ぶ｜教材・動画や「練習する」から、次に試したい課題を一つ選びます。",
+        "振り返る｜先生の安全確認のもとで練習し、分かったことや次の課題を振り返ります。"
+      ],
+      "tip": "先生は学年別ナビや授業プランを活用し、子どもが選べる練習課題を用意しましょう。",
+      "caution": "実技は先生が安全を確認した授業等で行い、痛みや体調不良時は中止してください。撮影は本人・関係者の同意を得て、個人を特定する情報の扱いに注意してください。教材は監修前の学習例です。",
+      "benefit": {
+        "headline": "運動のポイントを見つけ、次の練習につなげる。",
+        "pain": "どんな技に挑戦し、どこを直したらよいか分からない。",
+        "values": [
+          [
+            "種目を探す",
+            "学年や運動から学習教材を選ぶ。"
+          ],
+          [
+            "練習を考える",
+            "困りごとに合わせて課題やお手本を確認する。"
+          ],
+          [
+            "振り返る",
+            "先生と次の課題を決める。"
+          ]
+        ],
+        "scenes": [
+          [
+            "授業",
+            "技のポイントを見て安全な練習課題を選ぶ。"
+          ],
+          [
+            "先生",
+            "授業の教材と時間を組み合わせる。"
+          ]
+        ],
+        "outcome": "練習前に次に試すポイントを一つ言える。",
+        "cta": "運動の課題を見つける"
+      },
+      "guideUrl": "https://manabitane.jp/guide/taiiku-navi/",
+      "titleMatch": "体育ナビ",
+      "iconSource": "https://raw.githubusercontent.com/Kou-no1/taiiku-navi/685ac85eafcbc66d10cf9a13ed2e0ed317ebc125/icons/mark-192.png",
+      "publicSource": "https://github.com/Kou-no1/taiiku-navi/blob/685ac85eafcbc66d10cf9a13ed2e0ed317ebc125/index.html"
+    },
+    {
+      "id": "math-portal",
+      "name": "算数アタック！",
+      "repo": "math-portal",
+      "version": "16e0924c16a876f2713132d639ce6ff381ccd7e3",
+      "run": 48923163275,
+      "appUrl": "https://manabitane.jp/math-portal/",
+      "icon": "icon.svg",
+      "publishedOn": null,
+      "updatedOn": "2026-12-12",
+      "changeSummary": "6学年の統合入口、目的別の学習ナビと補助教材・使い方ガイドを更新。",
+      "description": "小1〜6の算数を学年・単元・目的から選べる学習ポータル。基礎への学び直し、図形や数量の操作教材、文章題や復習に進めます。",
+      "subjects": [
+        "算数"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeLabel": "小1〜6・受験学習",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "aliases": [
+        "算数",
+        "算数ポータル",
+        "算数アタック",
+        "計算",
+        "分数",
+        "面積",
+        "図形",
+        "文章題"
+      ],
+      "student": {
+        "stages": [
+          "lower",
+          "middle",
+          "upper"
+        ],
+        "description": "学年や学びたい内容を選んで、算数を練習しよう。",
+        "uses": {
+          "lower": "数や形を選んで、分かるところから練習しよう。",
+          "middle": "わり算や分数、図形の操作を試そう。",
+          "upper": "割合・面積・体積や文章題を考えよう。"
+        }
+      },
+      "steps": [
+        "学年を選ぶ｜ホームから学年カードを選び、今学びたい単元を探します。",
+        "考え方を確かめる｜必要なら「基礎からじっくり学ぶ」「さわって算数を理解する」で図や操作を試します。",
+        "練習して振り返る｜単元の練習へ進み、難しいときは前の学年や関連する教材に戻ります。"
+      ],
+      "tip": "分からない問題は無理に続けず、具体物や前の単元で考え直しましょう。",
+      "caution": "既存85単元は外部教材へのリンクです。元教材の出典と利用条件は各配信元で確認してください。新しい補助教材と区別し、外部教材の転載・再配布・商用利用を認めるものではありません。記録や正答は学力診断ではありません。",
+      "benefit": {
+        "headline": "今の学年から、つまずいたところへ戻って考える。",
+        "pain": "苦手な単元をどう復習したらよいか、入口が見つからない。",
+        "values": [
+          [
+            "学年と目的から選ぶ",
+            "六つの学年カードと内容別の入口で単元を探す。"
+          ],
+          [
+            "図や操作で考える",
+            "必要な補助教材で数や形の関係を確かめる。"
+          ],
+          [
+            "自分のペースで復習",
+            "前の単元に戻ったり、分野別の練習を選んだりする。"
+          ]
+        ],
+        "scenes": [
+          [
+            "家庭",
+            "授業で難しかった単元を一つ選び、短時間復習する。"
+          ],
+          [
+            "授業",
+            "操作教材で考え方を説明する。"
+          ]
+        ],
+        "outcome": "分からない問題に対して、次に見る図や練習を選ぶ。",
+        "cta": "学びたい算数を選ぶ"
+      },
+      "guideUrl": "https://manabitane.jp/guide/math-portal/",
+      "titleMatch": "算数アタック",
+      "iconSource": "https://raw.githubusercontent.com/Kou-no1/math-portal/16e0924c16a876f2713132d639ce6ff381ccd7e3/icon.svg",
+      "publicSource": "https://github.com/Kou-no1/math-portal/blob/16e0924c16a876f2713132d639ce6ff381ccd7e3/index.html"
+    },
+    {
+      "id": "genso-no-hoshi",
+      "name": "元素のほし",
+      "repo": "genso-no-hoshi",
+      "version": "8c0427c06b38cf5f4430b2e9b27320f9e8018b31",
+      "run": 47968509331,
+      "appUrl": "https://manabitane.jp/genso-no-hoshi/",
+      "icon": "assets/icon-192.png",
+      "publishedOn": "2026-12-08",
+      "updatedOn": null,
+      "changeSummary": "118元素図鑑・バーチャル研究所・調べ学習教材を含む公開試用版。",
+      "description": "118の元素を周期表から探し、身近な用途や特徴を調べる科学図鑑。出典付きの写真、比較、探検、画面上の研究所で学べます。",
+      "subjects": [
+        "理科"
+      ],
+      "grades": [
+        5,
+        6
+      ],
+      "gradeLabel": "小5・6（入門）・中学・高校",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "aliases": [
+        "元素",
+        "元素大図鑑",
+        "周期表",
+        "原子",
+        "分子",
+        "化学",
+        "科学"
+      ],
+      "student": {
+        "stages": [
+          "upper",
+          "junior",
+          "senior"
+        ],
+        "description": "身近な物をつくる元素を調べ、科学のひみつを見つけよう。",
+        "uses": {
+          "upper": "身近な元素の名前と用途を調べよう。",
+          "junior": "原子・分子と元素の特徴を比べよう。",
+          "senior": "物性や周期表の規則性を資料で確かめよう。"
+        }
+      },
+      "steps": [
+        "周期表・元素図鑑を開く｜気になる元素を選び、名前や記号、使われ方を確認します。",
+        "元素を比べる｜2〜3元素を選び、写真や物性の参考値を見比べます。",
+        "研究所や探検へ｜バーチャル研究所や探検の問題を選び、資料を根拠に考えます。"
+      ],
+      "tip": "身近な製品に関係する元素を一つ調べ、何に使われるか説明しましょう。",
+      "caution": "公開試用版です。写真のない元素は記号、研究所は説明用モデルです。未確定値・条件差・出典に注意してください。実物の採集・混合・加熱は行いません。専門家による全件監修と実機確認は未完了です。",
+      "benefit": {
+        "headline": "身のまわりの物と118の元素を結びつける。",
+        "pain": "元素記号や周期表が、生活の何と関係するのか分かりにくい。",
+        "values": [
+          [
+            "元素を探す",
+            "周期表で名前・記号・用途を調べる。"
+          ],
+          [
+            "違いを比べる",
+            "写真や物性を見比べ、条件の違いも確かめる。"
+          ],
+          [
+            "モデルで考える",
+            "探検・仮想研究所で資料と結論をつなげる。"
+          ]
+        ],
+        "scenes": [
+          [
+            "家庭",
+            "身近な金属や製品と元素の関係を調べる。"
+          ],
+          [
+            "授業",
+            "周期表や物性の比較を導入・復習に使う。"
+          ]
+        ],
+        "outcome": "気になる元素の名前・記号・用途を一つずつ説明する。",
+        "cta": "元素図鑑を開く"
+      },
+      "guideUrl": "https://manabitane.jp/guide/genso-no-hoshi/",
+      "titleMatch": "元素のほし",
+      "iconSource": "https://raw.githubusercontent.com/Kou-no1/genso-no-hoshi/8c0427c06b38cf5f4430b2e9b27320f9e8018b31/assets/icon-192.png",
+      "publicSource": "https://github.com/Kou-no1/genso-no-hoshi/blob/8c0427c06b38cf5f4430b2e9b27320f9e8018b31/index.html"
+    },
+    {
+      "id": "inochi-no-chizu",
+      "name": "いのちの地図",
+      "repo": "inochi-no-chizu",
+      "version": "7e2847176adb118c29d33bf824e5bcb715b0aa35",
+      "run": null,
+      "appUrl": "https://manabitane-inochi-no-chizu.shv1yyyyyyyyyyyyy.chatgpt.site/",
+      "icon": "icon.svg",
+      "publishedOn": "2026-12-12",
+      "updatedOn": null,
+      "changeSummary": "v0.21.0：図鑑200項目・出典付き写真77項目と写真の比較研究室を公開。",
+      "description": "日本固有の絶滅危惧種などを、図鑑・地域・すみかから調べる自然史教材。出典付き写真の観察や比較、探究手帳で学べます。",
+      "subjects": [
+        "理科",
+        "社会"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeLabel": "幼児・小1〜6・中学・高校（発展）",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "aliases": [
+        "いのち",
+        "生き物",
+        "絶滅危惧種",
+        "固有種",
+        "図鑑",
+        "自然",
+        "環境",
+        "危険生物"
+      ],
+      "student": {
+        "stages": [
+          "early",
+          "lower",
+          "middle",
+          "upper",
+          "junior",
+          "senior"
+        ],
+        "description": "生き物の写真を観察し、すみかや体の特徴を調べよう。",
+        "uses": {
+          "early": "おうちの人と写真を見て生き物を探そう。",
+          "lower": "すみかや地域から気になる生き物を選ぼう。",
+          "middle": "写真から体の特徴を見つけよう。",
+          "upper": "2枚の写真を見比べて気づきを記録しよう。",
+          "junior": "測定方法や資料の条件をそろえて比較しよう。",
+          "senior": "出典を確かめ、根拠と予想を分けて保全を考えよう。"
+        }
+      },
+      "steps": [
+        "生き物を探す｜ホームの探検・図鑑から、地域やすみかを選んで生き物を見つけます。",
+        "写真を観察する｜写真のある項目を選び、体の特徴や撮影状況、出典を確かめます。",
+        "比べて記録する｜写真の比較研究室で2項目を選び、違いや共通点をメモします。"
+      ],
+      "tip": "実際の動物や植物を採集せず、写真や公開資料を使って観察しましょう。",
+      "caution": "地図は収録状況の概略で、詳細な生息位置や個体数ではありません。写真の表示倍率は実物の大きさを表しません。危険生物に触れず、出典・評価年を確認してください。科学的な独立監修・実機確認は未完了です。",
+      "benefit": {
+        "headline": "写真から生き物の特徴と環境のつながりを考える。",
+        "pain": "名前を覚えるだけでは、生き物の体やすみかの違いが分からない。",
+        "values": [
+          [
+            "地域から探す",
+            "図鑑と地図で生き物やすみかを調べる。"
+          ],
+          [
+            "写真で比べる",
+            "出典付き写真を2枚並べて特徴を観察する。"
+          ],
+          [
+            "気づきを記録",
+            "分かったこと・疑問を探究手帳や比較メモに残す。"
+          ]
+        ],
+        "scenes": [
+          [
+            "家庭",
+            "気になる生き物を一つ選んで写真を観察する。"
+          ],
+          [
+            "授業",
+            "2種類を比べて共通点と違いを話し合う。"
+          ]
+        ],
+        "outcome": "写真で確認できた特徴と、自分の予想を区別して説明する。",
+        "cta": "生き物を探してみる"
+      },
+      "guideUrl": "https://manabitane.jp/guide/inochi-no-chizu/",
+      "titleMatch": "いのちの地図",
+      "iconSource": "https://raw.githubusercontent.com/Kou-no1/inochi-no-chizu/7e2847176adb118c29d33bf824e5bcb715b0aa35/icon.svg",
+      "publicSource": "https://github.com/Kou-no1/inochi-no-chizu/blob/7e2847176adb118c29d33bf824e5bcb715b0aa35/index.html"
+    }
+  ],
+  "updates": [
+    {
+      "id": "english-station",
+      "repo": "english-station",
+      "version": "7d7b26411bf507481758ff45d7efadc14d0ec36c",
+      "run": 48928055084,
+      "date": "2026-12-12",
+      "change": "A37：4技能の練習、授業計画、家庭5分学習、イラスト付き活動と印刷用教材を追加。",
+      "description": "英語の音・単語・会話・表現をミッションで学べます。小学3・4年と5・6年の学習に加え、家庭学習や授業用の活動・4技能練習にも進めます。",
+      "tip": "活動ページから5分程度の家庭学習を選び、無理なく意味と音をつなげましょう。先生は授業用ページから活動を探せます。",
+      "extra": [
+        [
+          "家庭の活動案",
+          "https://manabitane.jp/english-station/family.html"
+        ],
+        [
+          "授業・活動案",
+          "https://manabitane.jp/english-station/teach.html"
+        ],
+        [
+          "活動一覧",
+          "https://manabitane.jp/english-station/activities.html"
+        ]
+      ]
+    },
+    {
+      "id": "kazoekata",
+      "repo": "kazoekata",
+      "version": "82e85d34f9d66bad1e39b9cf6b88a15bdec8c359",
+      "run": 48926126545,
+      "date": "2026-12-12",
+      "change": "v2.7：475の物の名前を維持し、確認済み写真207点・図解100点・文章45点と復習記録を公開。",
+      "description": "靴を「一足」、ぶどうを「一房」と数えるように、物や場面に合う数え方を写真・図解・文章で調べます。図鑑・比較・クイズで練習できます。",
+      "tip": "家にある物を数えてから図鑑の写真や図解を確認し、形や状態に応じた数え方の違いを話しましょう。"
+    },
+    {
+      "id": "kanken",
+      "repo": "kanken",
+      "version": "b5f07259c8a126e3d5852d73b063f45d94c0fbe4",
+      "run": 48926810106,
+      "date": "2026-12-12",
+      "change": "学習ナビと復習導線を更新。準1級・1級の上級学習ページも公開。",
+      "description": "10級〜2級（準2級を含む）の漢字学習に加え、準1級・1級の上級学習ページを利用できます。読み・書き取り・復習を自分のペースで練習する独自教材です。",
+      "tip": "点数だけでなく、書けなかった字を使う短い文も考えましょう。準1級・1級は上級学習ページから学べます。",
+      "extra": [
+        [
+          "準1級の上級学習",
+          "https://manabitane.jp/kanken/upper/learn.html?grade=pre1"
+        ],
+        [
+          "1級の上級学習",
+          "https://manabitane.jp/kanken/upper/learn.html?grade=one"
+        ]
+      ]
+    },
+    {
+      "id": "katachi-no-hoshi",
+      "repo": "katachi-no-hoshi",
+      "version": "4f915ba3ca834d4085cf6c74f8984ac2f4f8df9b",
+      "run": 48928113793,
+      "date": "2026-12-12",
+      "change": "v0.28：新しいヒーロー動画とホームのデザインを統合し、既存の学習入口・記録を維持。",
+      "description": null,
+      "tip": null,
+      "build": "vite"
+    },
+    {
+      "id": "detective-science",
+      "repo": "detective-science",
+      "version": "4dac00fda0ef069eeb314bc57d4f14845ac3b110",
+      "run": 48922880811,
+      "date": "2026-12-12",
+      "change": "v0.28：捜査本部をリビルドし、16種類の体験型科学鑑定と新しいヒーロー動画を公開。",
+      "description": "科学の手がかりを集め、証拠マップや16種類の体験型科学鑑定で謎を解き、レポートにまとめられます。",
+      "tip": "「何を見たから、そう考えたの？」と聞き、仮想実験の予想・観察結果・根拠・結論を分けて話しましょう。"
+    },
+    {
+      "id": "ijin-episode",
+      "repo": "ijin-episode",
+      "version": "2635baa6f0dac3c521528ac531706a66fea608f9",
+      "run": 48918984952,
+      "date": "2026-12-12",
+      "change": "検査済みの図鑑リビルドと授業用資料を本番公開。人物IDと既存学習記録を維持。",
+      "description": "日本や世界の人物を名前やキーワードで探し、挑戦や工夫のエピソードを読めます。図鑑と授業用資料を使って学びを深められます。",
+      "tip": "人物の生きた時代や環境を確かめ、どんな工夫をしたか、自分の言葉で説明しましょう。"
+    }
+  ],
+  "hold": [
+    {
+      "id": "tsukumogami-tankentai",
+      "reason": "公開検査のHTTPから正規HTTPSへの転送で失敗。公開検査の解消確認まで保留。",
+      "run": 48915939691
+    },
+    {
+      "id": "karada-daibouken",
+      "reason": "公開先の確定・配信成功証跡未確認"
+    },
+    {
+      "id": "shikumi-museum",
+      "reason": "mainの公開配信成功証跡未確認"
+    },
+    {
+      "id": "kyoryu-time-traveller",
+      "reason": "mainの公開配信成功証跡未確認"
+    },
+    {
+      "id": "bosai-mission",
+      "reason": "監督付き試行・候補検証と一般公開は区別"
+    },
+    {
+      "id": "moshimo-lab",
+      "reason": "回帰検査のみ確認"
+    },
+    {
+      "id": "mirai-no-tane",
+      "reason": "回帰検査のみ確認"
+    },
+    {
+      "id": "manabitane-creators",
+      "reason": "公開配信成功証跡未確認"
+    },
+    {
+      "id": "teacher-only",
+      "reason": "校内専用・児童個人情報を扱うツール、汎用ユーティリティは既存先生ポータルと区別して個別掲載条件を審査する。"
+    }
+  ]
+}

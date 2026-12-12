@@ -13,7 +13,7 @@ CAT=json.loads((ROOT/"portal/_catalog.json").read_text(encoding="utf-8"))
 BEN=json.loads((ROOT/"guide/_benefits.json").read_text(encoding="utf-8"))["items"]
 WORKS=[i for i in CAT["items"] if i["status"]=="published" and i["review"]=="eligible"]
 ILLUSTRATED=json.loads((ROOT/"guide/_illustrated-steps.json").read_text(encoding="utf-8"))["items"]
-SAMPLE={"keisan-no-hoshi","nawatobi-card","todofuken","katachi-no-hoshi","junbi-no-tane","teacherchi","denki-no-hoshi","manabi-no-mebae","ruby-transparent-generator"}
+SAMPLE={"dokkai-tanteidan","taiiku-navi","math-portal","genso-no-hoshi","inochi-no-chizu","keisan-no-hoshi","nawatobi-card","todofuken","katachi-no-hoshi","junbi-no-tane","teacherchi","denki-no-hoshi","manabi-no-mebae","ruby-transparent-generator"}
 WIDTHS=[(320,720),(390,844),(768,1024),(1280,900)]
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
@@ -48,7 +48,10 @@ def main():
                         card=page.locator(".guide-directory-card").filter(has=page.locator(f'a[href="{item["guideUrl"]}"]'))
                         expect(card).to_have_count(1)
                         expect(card.locator(".benefit-directory-headline")).to_have_text(BEN[item["id"]]["headline"])
-                        expect(card.locator(f'a[href="{item["demo"]["src"]}"]')).to_have_count(1)
+                        if item.get("demo"):
+                            expect(card.locator(f'a[href="{item["demo"]["src"]}"]')).to_have_count(1)
+                        else:
+                            expect(card.locator(".guide-preparing")).to_have_text("動画準備中")
                     if width in (390,1280):
                         page.locator(".guide-directory-card").first.scroll_into_view_if_needed()
                         page.screenshot(path=str(out/f"directory-{width}.png"))
@@ -78,10 +81,14 @@ def main():
                             box=cta.bounding_box()
                             assert box and box["height"]>=47 and box["width"]>=47,box
                             # App/guide URLs are unchanged except for the five reviewed local guide wrappers.
-                            video=page.locator('video[src="'+i["demo"]["src"]+'"]')
-                            expect(video).to_have_count(1)
-                            expect(video).to_have_attribute("poster",i["demo"]["poster"])
-                            expect(video).to_be_visible()
+                            if i.get("demo"):
+                                video=page.locator('video[src="'+i["demo"]["src"]+'"]')
+                                expect(video).to_have_count(1)
+                                expect(video).to_have_attribute("poster",i["demo"]["poster"])
+                                expect(video).to_be_visible()
+                            else:
+                                expect(page.locator("#demo video")).to_have_count(0)
+                                expect(page.locator("#demo")).to_contain_text("操作動画は準備中")
                             # Preserve existing custom hero; new generated hero communicates outcome and action.
                             if id not in {"nawatobi-card","keisan-no-hoshi","todofuken"}:
                                 expect(page.locator(".guide-benefit-headline")).to_have_text(b["headline"])
