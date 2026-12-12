@@ -4204,6 +4204,96 @@
           "url": "https://github.com/Kou-no1/genso-no-hoshi/actions/runs/47968509331"
         }
       ]
+    },
+    {
+      "id": "shikumi-museum",
+      "name": "しくみ解剖ミュージアム",
+      "description": "身近な30の道具と102の部品を、学習用の模型で観察。予想、部品探検、組み立て、クイズを通して、しくみを自分の言葉で説明します。家庭・授業用の観察ワークも印刷できます。",
+      "subjects": [
+        "理科"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "幼児〜高校・大人（学年は目安）",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/shikumi-museum/",
+      "guideUrl": "https://manabitane.jp/guide/shikumi-museum/",
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/shikumi-museum/assets/icon-192.png",
+          "alt": "しくみ解剖ミュージアムのアプリアイコン",
+          "sourceUrl": "https://manabitane.jp/shikumi-museum/assets/icon-192.png"
+        }
+      ],
+      "aliases": [
+        "しくみ",
+        "仕組み",
+        "分解",
+        "部品",
+        "機械",
+        "道具",
+        "歯車",
+        "てこ",
+        "電気",
+        "レンズ",
+        "自由研究",
+        "観察"
+      ],
+      "publishedOn": "2026-12-12",
+      "updatedOn": null,
+      "changeSummary": "V1.0.0を公開。30展示・102部品、5入門活動、6つの活用コース、児童用と解答付き観察ワーク60面。",
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "家庭・授業向け観察ガイドと印刷",
+          "url": "https://manabitane.jp/shikumi-museum/guide.html"
+        },
+        {
+          "label": "ボールペンの観察模型",
+          "url": "https://manabitane.jp/shikumi-museum/#/gallery/ballpoint"
+        },
+        {
+          "label": "正式版の仕様・安全・素材の扱い",
+          "url": "https://github.com/Kou-no1/shikumi-museum/tree/a4ce930ff66c5645afa0806b7c9cf6c0b7060a48"
+        },
+        {
+          "label": "最終自動QA（PWA更新・印刷60面を含む）",
+          "url": "https://github.com/Kou-no1/shikumi-museum/actions/runs/48960964952"
+        },
+        {
+          "label": "公式サイトの本番配信成功",
+          "url": "https://github.com/Kou-no1/kou-no1.github.io/actions/runs/48963233017"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "student": {
+        "stages": [
+          "early",
+          "lower",
+          "middle",
+          "upper",
+          "junior",
+          "senior"
+        ],
+        "description": "いつもの道具の中には、どんな部品があるかな？ 模型を動かして、見つけた部品の働きを考えよう。",
+        "uses": {
+          "early": "おうちの人と身近な道具を選び、絵や動きを見て話そう。",
+          "lower": "部品を選び、どこで何が動くのかを見つけよう。",
+          "middle": "予想と観察を比べ、部品の働きを説明しよう。",
+          "upper": "歯車やポンプなどの条件を比べ、結果を観察ワークにまとめよう。",
+          "junior": "力・電気・光の学習に関連する一般化した模型を比べ、しくみと条件の関係を考えよう。",
+          "senior": "身近な機械の仕組みを探究する入口として、モデルの前提と実物の違いを資料と比較しよう。"
+        }
+      }
     }
   ],
   "teacherDemos": [
