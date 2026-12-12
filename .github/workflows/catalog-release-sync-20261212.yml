@@ -53,6 +53,7 @@ jobs:
       - name: Commit verified candidate on review branch only
         run: |
           test "$GITHUB_REF" = refs/heads/catalog/release-sync-20261212
+          find guide/tools portal/tools -type d -name __pycache__ -prune -exec rm -rf {} +
           git add portal/_catalog.json portal/_release-sync-result-20261212.json portal/demo-media.json guide index.html learn/index.html sitemap.xml
           if [ -d portal/assets/catalog-sync ]; then git add portal/assets/catalog-sync; fi
           if git diff --cached --quiet; then exit 0; fi
