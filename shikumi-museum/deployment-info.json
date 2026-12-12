@@ -1,0 +1,12 @@
+{
+  "appId": "S58",
+  "version": "1.0.0",
+  "build": 2,
+  "sourceRepository": "Kou-no1/shikumi-museum",
+  "sourceCommit": "a4ce930ff66c5645afa0806b7c9cf6c0b7060a48",
+  "qaRun": 48960964952,
+  "files": 92,
+  "route": "/shikumi-museum/",
+  "instructionalVideoCount": 0,
+  "internalArtworkCount": 0
+}
