@@ -1,0 +1,21 @@
+name: Kanken parent guide integration QA
+on:
+  push:
+    branches: ['feature/kanken-family-guide-phase45-20261213']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate generated pages and parent-only section
+        run: |
+          node --check guide/build.mjs
+          node guide/build.mjs --check
+          node guide/tools/test-kanken-family-guide.mjs
