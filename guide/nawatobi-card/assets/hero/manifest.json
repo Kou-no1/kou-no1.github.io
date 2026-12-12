@@ -1,0 +1,42 @@
+{
+  "sourceArchive": "digital-nawatobi-hero.zip",
+  "sourceArchiveSha256": "c947efba6d140e88d0ca53117695a90c072d56850d7834f9296a9dd3e7f406bb",
+  "assets": {
+    "hero-desktop.mp4": {
+      "sourceSha256": "1ff35a71e30b4a46e8797adb78b0a20ec8650b0d7b1e991739e0461ad7b005b1",
+      "sha256": "1ff35a71e30b4a46e8797adb78b0a20ec8650b0d7b1e991739e0461ad7b005b1",
+      "bytes": 3793693,
+      "width": 1680,
+      "height": 720,
+      "codec": "h264",
+      "duration": 12.0
+    },
+    "hero-mobile.mp4": {
+      "sourceSha256": "5c51924cc854f026c585f326838b6ccd398f0c653eebc062948fc51264a2635d",
+      "sha256": "a99b391521daba5716565c908f86ff8c74c330603a0cb4041c0552acb80caa46",
+      "bytes": 2290042,
+      "width": 720,
+      "height": 900,
+      "codec": "h264",
+      "duration": 12.0
+    },
+    "poster-desktop.webp": {
+      "sourceSha256": "ef4423ae4f49e5153d4fe17870fba46b19635eba0719c9d6683be3850b5bef59",
+      "sha256": "80b55ac7d7cb7a4c9d45a0055a4e12aa5cb36305e7686356444e1a79032df9c0",
+      "bytes": 62158,
+      "width": 1680,
+      "height": 720,
+      "codec": "webp",
+      "duration": null
+    },
+    "poster-mobile.webp": {
+      "sourceSha256": "d5fa53ff5e68062730ba7ee60b337a9409b775ab188b4ebaa5580187d05bf6c0",
+      "sha256": "a19605de049e9c5b9a4377b9bdcd39df18bf14bb370f10940276640be0775b99",
+      "bytes": 32082,
+      "width": 720,
+      "height": 900,
+      "codec": "webp",
+      "duration": null
+    }
+  }
+}
