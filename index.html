@@ -23,7 +23,7 @@
   <link rel="stylesheet" href="/portal/styles.css">
   <script defer src="/portal/recent-launch.js"></script>
   <script defer src="/portal/home.js"></script>
-  <script defer src="/portal/dewdrop-turn.js"></script>
+  <script defer src="/portal/hero-video.js"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">本文へ進む</a>
@@ -37,13 +37,15 @@
   <div class="hero">
     <section class="finder hero-main" aria-labelledby="lead">
       <div class="lead-composition">
-        <div class="dewdrop-frame" aria-hidden="true"><picture class="dewdrop-photo" data-turn-src="/portal/assets/dewdrop-earth-turn.webp">
-          <img src="/portal/assets/dewdrop-earth.webp" width="680" height="398" alt="">
-        </picture></div>
+        <div class="dewdrop-frame" aria-hidden="true"><div class="dewdrop-photo">
+          <img src="/portal/assets/manabitane-cinematic-hero-poster.jpg" width="1280" height="720" alt="" fetchpriority="high">
+          <video data-hero-video data-desktop-src="/portal/assets/manabitane-cinematic-hero.mp4" data-mobile-src="/portal/assets/manabitane-cinematic-hero-mobile.mp4" poster="/portal/assets/manabitane-cinematic-hero-poster.jpg" width="1280" height="720" muted playsinline preload="none" tabindex="-1" hidden></video>
+        </div></div>
         <div class="lead-copy">
           <p class="label">まなびたねの教材カタログ</p>
           <h1 id="lead">子どもの<br><span>『できた！』</span><span>を育てる。</span></h1>
         </div>
+        <button class="hero-motion-stop" type="button" data-hero-stop hidden>動きを止める</button>
       </div>
       <form class="search-form" id="material-search" role="search" action="#catalog" data-enhance>
         <label class="sr-only" for="query">教材名・キーワード</label><i class="magnify" aria-hidden="true"></i>

@@ -1,0 +1,37 @@
+name: Check cinematic hero playback and layout
+
+on:
+  push:
+    branches:
+      - 'feat/cinematic-hero-*'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  hero-video:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install test API and verify runner Chrome
+        run: |
+          python -m pip install playwright==1.51.0
+          google-chrome --version
+      - name: Check generated homepage matches its sources
+        run: |
+          python portal/build.py
+          git diff --exit-code -- index.html learn/index.html portal/demo-media.json
+      - name: Test playback, preferences, fallbacks and responsive layout
+        run: python portal/tools/check-hero-video.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cinematic-hero-qa
+          path: hero-qa-output/
+          if-no-files-found: warn
+          retention-days: 14
