@@ -1,0 +1,80 @@
+{
+  "base": "ee409a73bf9ddbe7498e78f08e9c68dac2e23a93",
+  "new": [
+    {
+      "id": "inochi-no-chizu",
+      "url": "https://manabitane-inochi-no-chizu.shv1yyyyyyyyyyyyy.chatgpt.site/",
+      "commit": "7e2847176adb118c29d33bf824e5bcb715b0aa35",
+      "run": null,
+      "htmlSha256": "04d0bf75068cfa1328c25e885cc96174f8ad84cfc51b599ca6c38fce30d10935",
+      "iconSha256": "2dfecd05a90fdecfbf5712921331e149ea15baadb832ebad31787fa62679678b",
+      "demo": "not recorded"
+    },
+    {
+      "id": "karada-daibouken",
+      "url": "https://manabitane.jp/karada-daibouken/",
+      "commit": "543d24b56ce9ed888c29cb069e3bbce830dde462",
+      "run": 48970427982,
+      "htmlSha256": "57edd68d4a053fd8aa1f5f04dd7bea1a69597fea5a36bccfeb45dc573998c81a",
+      "iconSha256": "5568acc0de2b999e46bb96488b2ef40b7d96fe737f24595eea2570231f0da6e1",
+      "demo": "not recorded"
+    },
+    {
+      "id": "tsukumogami-tankentai",
+      "url": "https://manabitane.jp/tsukumogami-tankentai/",
+      "commit": "dc212aebf101aac0e96dfddf1b644628a3ca8036",
+      "run": 48972108651,
+      "htmlSha256": "39d02afa5a7990ad97cc59d5e92a8497c7eb7a2ebb7d681a8088664028547370",
+      "iconSha256": "63a88e8fa70bd5c2f7675a8744ba944c0e8135461be6c597e9e53a81b97e798b",
+      "demo": "not recorded"
+    }
+  ],
+  "updates": [
+    {
+      "id": "denki-no-hoshi",
+      "url": "https://manabitane.jp/denki-no-hoshi/",
+      "run": 48970289848,
+      "commit": "be2251e053160a766c726a8f936f67aae392dd07",
+      "htmlSha256": "280ea5a6cf03549d886c7c223b5bd0a5a4461d4265ca46c884d5c85cfb9f6e5f"
+    },
+    {
+      "id": "detective-science",
+      "url": "https://manabitane.jp/detective-science/",
+      "run": 48969709728,
+      "commit": "728f03d0a17a09b4e34b9d8f4cb725e30aca77fd",
+      "htmlSha256": "2e2132b14aec02958d67f6d7a1c0a7574c1d8a240a45cee1999c44359f419841"
+    }
+  ],
+  "skipped": [],
+  "held": [
+    {
+      "id": "kyoryu-time-traveller",
+      "reason": "mainの公開配信成功証跡未確認"
+    },
+    {
+      "id": "bosai-mission",
+      "reason": "監督付き試行・候補検証と一般公開は区別"
+    },
+    {
+      "id": "moshimo-lab",
+      "reason": "回帰検査のみ確認"
+    },
+    {
+      "id": "mirai-no-tane",
+      "reason": "回帰検査のみ確認"
+    },
+    {
+      "id": "manabitane-creators",
+      "reason": "公開配信成功証跡未確認"
+    },
+    {
+      "id": "teacher-only",
+      "reason": "校内専用・児童個人情報を扱うツール、汎用ユーティリティは既存先生ポータルと区別して個別掲載条件を審査する。"
+    }
+  ],
+  "physicalDevices": "not tested",
+  "sourceReview": "Sites live version / pinned executable modules and icon / HTTPS browser check",
+  "catalogCount": 55,
+  "newCount": 3,
+  "updateCount": 2
+}
