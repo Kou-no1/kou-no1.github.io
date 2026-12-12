@@ -52,7 +52,7 @@
       "appUrl": "https://manabitane.jp/kanken/",
       "demo": {
         "src": "/portal/assets/demos/kanken.mp4",
-        "label": "漢検10級の漢字を手書きし、お手本と重ねて確かめる操作例",
+        "label": "漢検10級の漢字を手書きし、お手本と重ねて確かめる操作例（収録時点の画面）",
         "poster": "/portal/assets/demos/kanken.webp"
       }
     },
@@ -68,7 +68,7 @@
       "appUrl": "https://manabitane.jp/katachi-no-hoshi/",
       "demo": {
         "src": "/portal/assets/demos/katachi-no-hoshi.mp4",
-        "label": "三角形を右に一回まわし、点線のお手本と重ねる操作例",
+        "label": "三角形を右に一回まわし、点線のお手本と重ねる操作例（収録時点の画面）",
         "poster": "/portal/assets/demos/katachi-no-hoshi.webp"
       }
     },
@@ -124,7 +124,7 @@
       "appUrl": "https://manabitane.jp/detective-science/",
       "demo": {
         "src": "/portal/assets/demos/detective-science.mp4",
-        "label": "空の様子の証拠から雲と天気の関係を推理して事件を解決する",
+        "label": "空の様子の証拠から雲と天気の関係を推理して事件を解決する（収録時点の画面）",
         "poster": "/portal/assets/demos/detective-science.webp"
       }
     },
@@ -252,7 +252,7 @@
       "appUrl": "https://manabitane.jp/kazoekata/",
       "demo": {
         "src": "/portal/assets/demos/kazoekata-first-use-v2.mp4",
-        "label": "鉛筆の数え方や魚の場面による助数詞の違いを見比べ、クイズで確かめる操作例",
+        "label": "鉛筆の数え方や魚の場面による助数詞の違いを見比べ、クイズで確かめる操作例（収録時点の画面）",
         "poster": "/portal/assets/demos/kazoekata-first-use-v2.webp"
       }
     },
@@ -284,7 +284,7 @@
       "appUrl": "https://manabitane.jp/english-station/",
       "demo": {
         "src": "/portal/assets/demos/english-station-first-use-v2.mp4",
-        "label": "学年を選び、単語の絵と英語を見比べ、自分で確認して次の単語に進む操作例",
+        "label": "学年を選び、単語の絵と英語を見比べ、自分で確認して次の単語に進む操作例（収録時点の画面）",
         "poster": "/portal/assets/demos/english-station-first-use-v2.webp"
       }
     },
@@ -348,7 +348,7 @@
       "appUrl": "https://manabitane.jp/ijin-episode/",
       "demo": {
         "src": "/portal/assets/demos/ijin-episode-first-use-v21.mp4",
-        "label": "紫式部を検索し、想像図とエピソードを確認して本文の文字を大きくする操作例",
+        "label": "紫式部を検索し、想像図とエピソードを確認して本文の文字を大きくする操作例（収録時点の画面）",
         "poster": "/portal/assets/demos/ijin-episode-first-use-v21.webp"
       }
     },
@@ -374,6 +374,14 @@
         "src": "/portal/assets/demos/kazu-no-tane-first-use-v2.mp4",
         "label": "「いくつある？」で絵を一つずつタップして数え、答えを選ぶ操作例",
         "poster": "/portal/assets/demos/kazu-no-tane-first-use-v2.webp"
+      }
+    },
+    {
+      "appUrl": "https://manabitane.jp/taiiku-navi/",
+      "demo": {
+        "src": "/portal/assets/demos/t-taiiku-navi.mp4",
+        "label": "マットの前転を選び、できたステップを記録する",
+        "poster": "/portal/assets/demos/t-taiiku-navi.webp"
       }
     },
     {
@@ -486,14 +494,6 @@
         "src": "/portal/assets/demos/t-shukusho.mp4",
         "label": "800×480の図形画像を25％に縮小し、200×120の画像として保存する",
         "poster": "/portal/assets/demos/t-shukusho.webp"
-      }
-    },
-    {
-      "appUrl": "https://manabitane.jp/taiiku-navi/",
-      "demo": {
-        "src": "/portal/assets/demos/t-taiiku-navi.mp4",
-        "label": "マットの前転を選び、できたステップを記録する",
-        "poster": "/portal/assets/demos/t-taiiku-navi.webp"
       }
     },
     {

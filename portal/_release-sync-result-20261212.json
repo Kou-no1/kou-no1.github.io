@@ -1,0 +1,135 @@
+{
+  "base": "6fce398f5a12790a2eb3253e153c2c7daf61a21c",
+  "new": [
+    {
+      "id": "dokkai-tanteidan",
+      "url": "https://manabitane.jp/dokkai-tanteidan/",
+      "commit": "14fd949e74ddfb192860bc0b34d9fece10757880",
+      "run": 48920162519,
+      "htmlSha256": "60da5b715c77416a037c23d2451ed3610f23bde36f7086f783f41892d00eb731",
+      "iconSha256": "dbe840db3988ad0f93f91d8eedc8c43625bea32ce9778ddf3c30a44b8d09fc02",
+      "demo": "not recorded"
+    },
+    {
+      "id": "taiiku-navi",
+      "url": "https://manabitane.jp/taiiku-navi/",
+      "commit": "685ac85eafcbc66d10cf9a13ed2e0ed317ebc125",
+      "run": 48924648889,
+      "htmlSha256": "8c31cacf382217dbc76e82d6aeae954c579402703786d203f406904e38925746",
+      "iconSha256": "369769947f319be4ade28c0d65e98a80d2a9babdbbdb6b1cd83e6f70360f08cf",
+      "demo": "existing"
+    },
+    {
+      "id": "math-portal",
+      "url": "https://manabitane.jp/math-portal/",
+      "commit": "16e0924c16a876f2713132d639ce6ff381ccd7e3",
+      "run": 48923163275,
+      "htmlSha256": "3ff80c23a76f4675aa39cf1dbca9cd110d4a0030269c57560e255159a8e66833",
+      "iconSha256": "237f3228f294f3ed634bb214d44cf8ae16dd0e680a7851a48b04e9a23645ab4a",
+      "demo": "not recorded"
+    },
+    {
+      "id": "genso-no-hoshi",
+      "url": "https://manabitane.jp/genso-no-hoshi/",
+      "commit": "8c0427c06b38cf5f4430b2e9b27320f9e8018b31",
+      "run": 47968509331,
+      "htmlSha256": "ba3ed9e7a55ebbd485c625ca5551724907f959686a2ec4b56a3d8108ff251f0e",
+      "iconSha256": "34936925d8a4b4bffb2b3e5a60cbc02d385de31fd41c84273e39781c32b5a84d",
+      "demo": "not recorded"
+    }
+  ],
+  "updates": [
+    {
+      "id": "english-station",
+      "url": "https://manabitane.jp/english-station/",
+      "run": 48928055084,
+      "commit": "7d7b26411bf507481758ff45d7efadc14d0ec36c",
+      "htmlSha256": "3c52deee8920b40ffceb1d84ddf158d04548ee0b3ddc51351e950ae192059d7b"
+    },
+    {
+      "id": "kazoekata",
+      "url": "https://manabitane.jp/kazoekata/",
+      "run": 48926126545,
+      "commit": "82e85d34f9d66bad1e39b9cf6b88a15bdec8c359",
+      "htmlSha256": "1cf8833239d179601068d3fbf06788b0d37c5d9b27684334bd9f89e9bc03a48f"
+    },
+    {
+      "id": "kanken",
+      "url": "https://manabitane.jp/kanken/",
+      "run": 48926810106,
+      "commit": "b5f07259c8a126e3d5852d73b063f45d94c0fbe4",
+      "htmlSha256": "0abf75bf222590de541f6caff0a9a6718412d6678db8852ff5ae185a96aaa304"
+    },
+    {
+      "id": "katachi-no-hoshi",
+      "url": "https://manabitane.jp/katachi-no-hoshi/",
+      "run": 48928113793,
+      "commit": "4f915ba3ca834d4085cf6c74f8984ac2f4f8df9b",
+      "htmlSha256": "e8553818d4ad2c6c2e7d55cb43e2b758daa37c7eb0ec09efb929fda0014a4839"
+    },
+    {
+      "id": "detective-science",
+      "url": "https://manabitane.jp/detective-science/",
+      "run": 48922880811,
+      "commit": "4dac00fda0ef069eeb314bc57d4f14845ac3b110",
+      "htmlSha256": "3bbc5c0cc1b3358a8e04919a600715610dd7e2d28082b4ae7276387aaddd1096"
+    },
+    {
+      "id": "ijin-episode",
+      "url": "https://manabitane.jp/ijin-episode/",
+      "run": 48918984952,
+      "commit": "2635baa6f0dac3c521528ac531706a66fea608f9",
+      "htmlSha256": "761d3e953ff3bc38e238521d642b2df514ca34abb1b6d202aa8b3733ead9920d"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "inochi-no-chizu",
+      "reason": "('published HTML does not match pinned source', 'https://manabitane-inochi-no-chizu.shv1yyyyyyyyyyyyy.chatgpt.site/')"
+    }
+  ],
+  "held": [
+    {
+      "id": "tsukumogami-tankentai",
+      "reason": "公開検査のHTTPから正規HTTPSへの転送で失敗。公開検査の解消確認まで保留。",
+      "run": 48915939691
+    },
+    {
+      "id": "karada-daibouken",
+      "reason": "公開先の確定・配信成功証跡未確認"
+    },
+    {
+      "id": "shikumi-museum",
+      "reason": "mainの公開配信成功証跡未確認"
+    },
+    {
+      "id": "kyoryu-time-traveller",
+      "reason": "mainの公開配信成功証跡未確認"
+    },
+    {
+      "id": "bosai-mission",
+      "reason": "監督付き試行・候補検証と一般公開は区別"
+    },
+    {
+      "id": "moshimo-lab",
+      "reason": "回帰検査のみ確認"
+    },
+    {
+      "id": "mirai-no-tane",
+      "reason": "回帰検査のみ確認"
+    },
+    {
+      "id": "manabitane-creators",
+      "reason": "公開配信成功証跡未確認"
+    },
+    {
+      "id": "teacher-only",
+      "reason": "校内専用・児童個人情報を扱うツール、汎用ユーティリティは既存先生ポータルと区別して個別掲載条件を審査する。"
+    }
+  ],
+  "physicalDevices": "not tested",
+  "sourceReview": "pinned commit / public delivery proof / HTTPS source and asset verification",
+  "catalogCount": 51,
+  "newCount": 4,
+  "updateCount": 6
+}

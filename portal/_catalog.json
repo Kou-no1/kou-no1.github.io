@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedOn": "2026-12-04",
+  "reviewedOn": "2026-12-12",
   "timeZone": "Asia/Tokyo",
   "items": [
     {
@@ -663,7 +663,7 @@
     {
       "id": "kanken",
       "name": "漢検 まなび帖",
-      "description": "10級〜2級（準2級を含む）の漢字学習教材。読み・書き取りなどを練習できます。練習検定は正式な合否判定ではありません。",
+      "description": "10級〜2級（準2級を含む）の漢字学習に加え、準1級・1級の上級学習ページを利用できます。読み・書き取り・復習を自分のペースで練習する独自教材です。",
       "subjects": [
         "国語"
       ],
@@ -708,8 +708,8 @@
         "漢検2級"
       ],
       "publishedOn": null,
-      "updatedOn": "2026-12-09",
-      "changeSummary": "3級・準2級・2級の教材に対応（10級〜2級）。",
+      "updatedOn": "2026-12-12",
+      "changeSummary": "学習ナビと復習導線を更新。準1級・1級の上級学習ページも公開。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -738,6 +738,22 @@
         {
           "label": "GitHub Actionsの公開配信成功",
           "url": "https://github.com/Kou-no1/kanken/actions/runs/48268109191"
+        },
+        {
+          "label": "最新の公開版コミット",
+          "url": "https://github.com/Kou-no1/kanken/commit/b5f07259c8a126e3d5852d73b063f45d94c0fbe4"
+        },
+        {
+          "label": "最新の配信成功",
+          "url": "https://github.com/Kou-no1/kanken/actions/runs/48926810106"
+        },
+        {
+          "label": "準1級の上級学習",
+          "url": "https://manabitane.jp/kanken/upper/learn.html?grade=pre1"
+        },
+        {
+          "label": "1級の上級学習",
+          "url": "https://manabitane.jp/kanken/upper/learn.html?grade=one"
         }
       ],
       "quickLabel": null,
@@ -746,7 +762,7 @@
       "demo": {
         "src": "/portal/assets/demos/kanken.mp4",
         "poster": "/portal/assets/demos/kanken.webp",
-        "label": "漢検10級の漢字を手書きし、お手本と重ねて確かめる操作例"
+        "label": "漢検10級の漢字を手書きし、お手本と重ねて確かめる操作例（収録時点の画面）"
       },
       "student": {
         "stages": [
@@ -762,7 +778,7 @@
           "middle": "8級・7級で、小3・小4の漢字を練習しよう。",
           "upper": "6級・5級で、小5・小6の漢字を復習しよう。",
           "junior": "4級で、中学校在学程度の漢字の読み書きを練習しよう。",
-          "senior": "準2級・2級など、学習したい級を選んで漢字を練習しよう。"
+          "senior": "準2級・2級の練習や、準1級・1級の上級学習ページへ進もう。"
         },
         "stageUrls": {
           "lower": "https://manabitane.jp/kanken/?grade=10#/home",
@@ -892,8 +908,8 @@
         "算数"
       ],
       "publishedOn": "2026-10-05",
-      "updatedOn": "2026-12-06",
-      "changeSummary": "答え合わせ前の入力を、同じ学習課題で再開できるよう改善。",
+      "updatedOn": "2026-12-12",
+      "changeSummary": "v0.28：新しいヒーロー動画とホームのデザインを統合し、既存の学習入口・記録を維持。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -934,6 +950,14 @@
         {
           "label": "GitHub Actionsの公開配信成功",
           "url": "https://github.com/Kou-no1/katachi-no-hoshi/actions/runs/47611067353"
+        },
+        {
+          "label": "最新の公開版コミット",
+          "url": "https://github.com/Kou-no1/katachi-no-hoshi/commit/4f915ba3ca834d4085cf6c74f8984ac2f4f8df9b"
+        },
+        {
+          "label": "最新の配信成功",
+          "url": "https://github.com/Kou-no1/katachi-no-hoshi/actions/runs/48928113793"
         }
       ],
       "quickLabel": null,
@@ -942,7 +966,7 @@
       "demo": {
         "src": "/portal/assets/demos/katachi-no-hoshi.mp4",
         "poster": "/portal/assets/demos/katachi-no-hoshi.webp",
-        "label": "三角形を右に一回まわし、点線のお手本と重ねる操作例"
+        "label": "三角形を右に一回まわし、点線のお手本と重ねる操作例（収録時点の画面）"
       },
       "student": {
         "stages": [
@@ -1517,7 +1541,7 @@
     {
       "id": "detective-science",
       "name": "理科捜査局",
-      "description": "科学の手がかりを集め、証拠マップや7つの実験ラボで謎を解き、レポートにまとめられます。",
+      "description": "科学の手がかりを集め、証拠マップや16種類の体験型科学鑑定で謎を解き、レポートにまとめられます。",
       "subjects": [
         "理科"
       ],
@@ -1552,8 +1576,8 @@
         "手がかり"
       ],
       "publishedOn": null,
-      "updatedOn": "2026-12-08",
-      "changeSummary": "捜査本部・証拠マップ・7つの実験ラボ・印刷用レポートを追加。",
+      "updatedOn": "2026-12-12",
+      "changeSummary": "v0.28：捜査本部をリビルドし、16種類の体験型科学鑑定と新しいヒーロー動画を公開。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -1586,6 +1610,14 @@
         {
           "label": "GitHub Actionsの公開配信成功",
           "url": "https://github.com/Kou-no1/detective-science/actions/runs/48038856613"
+        },
+        {
+          "label": "最新の公開版コミット",
+          "url": "https://github.com/Kou-no1/detective-science/commit/4dac00fda0ef069eeb314bc57d4f14845ac3b110"
+        },
+        {
+          "label": "最新の配信成功",
+          "url": "https://github.com/Kou-no1/detective-science/actions/runs/48922880811"
         }
       ],
       "quickLabel": null,
@@ -1594,7 +1626,7 @@
       "demo": {
         "src": "/portal/assets/demos/detective-science.mp4",
         "poster": "/portal/assets/demos/detective-science.webp",
-        "label": "空の様子の証拠から雲と天気の関係を推理して事件を解決する"
+        "label": "空の様子の証拠から雲と天気の関係を推理して事件を解決する（収録時点の画面）"
       },
       "student": {
         "stages": [
@@ -2705,7 +2737,7 @@
     {
       "id": "kazoekata",
       "name": "かぞえかた名人",
-      "description": "靴を「一足」、ぶどうを「一房」と数えるように、物や場面に合う数え方をイラストで見比べます。図鑑・比較・クイズで練習できます。",
+      "description": "靴を「一足」、ぶどうを「一房」と数えるように、物や場面に合う数え方を写真・図解・文章で調べます。図鑑・比較・クイズで練習できます。",
       "subjects": [
         "国語"
       ],
@@ -2735,8 +2767,8 @@
         "かぞえかた"
       ],
       "publishedOn": "2026-12-03",
-      "updatedOn": "2026-12-08",
-      "changeSummary": "学習ナビ、身近な物を数えるミッション、印刷見本を追加。",
+      "updatedOn": "2026-12-12",
+      "changeSummary": "v2.7：475の物の名前を維持し、確認済み写真207点・図解100点・文章45点と復習記録を公開。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -2773,6 +2805,14 @@
         {
           "label": "GitHub Actionsの公開配信成功",
           "url": "https://github.com/Kou-no1/kazoekata/actions/runs/48060029447"
+        },
+        {
+          "label": "最新の公開版コミット",
+          "url": "https://github.com/Kou-no1/kazoekata/commit/82e85d34f9d66bad1e39b9cf6b88a15bdec8c359"
+        },
+        {
+          "label": "最新の配信成功",
+          "url": "https://github.com/Kou-no1/kazoekata/actions/runs/48926126545"
         }
       ],
       "quickLabel": null,
@@ -2784,7 +2824,7 @@
           "lower",
           "middle"
         ],
-        "description": "ぶどうは一粒、それとも一房？ 絵を見ながら、ものに合った数え方を見つけよう。",
+        "description": "写真や図解を見ながら、ものや場面に合った数え方を見つけよう。",
         "uses": {
           "early": "おうちの人と靴を並べて「いっそく、にそく」と声に出そう。",
           "lower": "バナナの絵で、一本と一房のちがいを見つけよう。",
@@ -2799,7 +2839,7 @@
       "demo": {
         "src": "/portal/assets/demos/kazoekata-first-use-v2.mp4",
         "poster": "/portal/assets/demos/kazoekata-first-use-v2.webp",
-        "label": "鉛筆の数え方や魚の場面による助数詞の違いを見比べ、クイズで確かめる操作例"
+        "label": "鉛筆の数え方や魚の場面による助数詞の違いを見比べ、クイズで確かめる操作例（収録時点の画面）"
       }
     },
     {
@@ -3072,7 +3112,7 @@
     {
       "id": "english-station",
       "name": "星間通信局",
-      "description": "英語の音、単語、会話、表現をミッションで学べます。小学3・4年と5・6年を切り替えられます。",
+      "description": "英語の音・単語・会話・表現をミッションで学べます。小学3・4年と5・6年の学習に加え、家庭学習や授業用の活動・4技能練習にも進めます。",
       "subjects": [
         "外国語"
       ],
@@ -3100,7 +3140,7 @@
       ],
       "aliases": [],
       "publishedOn": null,
-      "updatedOn": null,
+      "updatedOn": "2026-12-12",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -3113,6 +3153,26 @@
         {
           "label": "開発元リポジトリ",
           "url": "https://github.com/Kou-no1/english-station"
+        },
+        {
+          "label": "最新の公開版コミット",
+          "url": "https://github.com/Kou-no1/english-station/commit/7d7b26411bf507481758ff45d7efadc14d0ec36c"
+        },
+        {
+          "label": "最新の配信成功",
+          "url": "https://github.com/Kou-no1/english-station/actions/runs/48928055084"
+        },
+        {
+          "label": "家庭の活動案",
+          "url": "https://manabitane.jp/english-station/family.html"
+        },
+        {
+          "label": "授業・活動案",
+          "url": "https://manabitane.jp/english-station/teach.html"
+        },
+        {
+          "label": "活動一覧",
+          "url": "https://manabitane.jp/english-station/activities.html"
         }
       ],
       "student": {
@@ -3125,8 +3185,9 @@
       "demo": {
         "src": "/portal/assets/demos/english-station-first-use-v2.mp4",
         "poster": "/portal/assets/demos/english-station-first-use-v2.webp",
-        "label": "学年を選び、単語の絵と英語を見比べ、自分で確認して次の単語に進む操作例"
-      }
+        "label": "学年を選び、単語の絵と英語を見比べ、自分で確認して次の単語に進む操作例（収録時点の画面）"
+      },
+      "changeSummary": "A37：4技能の練習、授業計画、家庭5分学習、イラスト付き活動と印刷用教材を追加。"
     },
     {
       "id": "denki-no-hoshi",
@@ -3558,7 +3619,7 @@
     {
       "id": "ijin-episode",
       "name": "偉人エピソード図鑑",
-      "description": "日本や世界の人物を名前やキーワードで探し、挑戦や工夫のエピソードを読めます。",
+      "description": "日本や世界の人物を名前やキーワードで探し、挑戦や工夫のエピソードを読めます。図鑑と授業用資料を使って学びを深められます。",
       "subjects": [
         "社会",
         "総合"
@@ -3582,7 +3643,7 @@
       ],
       "aliases": [],
       "publishedOn": null,
-      "updatedOn": null,
+      "updatedOn": "2026-12-12",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -3595,6 +3656,14 @@
         {
           "label": "開発元リポジトリ",
           "url": "https://github.com/Kou-no1/ijin-episode"
+        },
+        {
+          "label": "最新の公開版コミット",
+          "url": "https://github.com/Kou-no1/ijin-episode/commit/2635baa6f0dac3c521528ac531706a66fea608f9"
+        },
+        {
+          "label": "最新の配信成功",
+          "url": "https://github.com/Kou-no1/ijin-episode/actions/runs/48918984952"
         }
       ],
       "student": {
@@ -3607,8 +3676,9 @@
       "demo": {
         "src": "/portal/assets/demos/ijin-episode-first-use-v21.mp4",
         "poster": "/portal/assets/demos/ijin-episode-first-use-v21.webp",
-        "label": "紫式部を検索し、想像図とエピソードを確認して本文の文字を大きくする操作例"
-      }
+        "label": "紫式部を検索し、想像図とエピソードを確認して本文の文字を大きくする操作例（収録時点の画面）"
+      },
+      "changeSummary": "検査済みの図鑑リビルドと授業用資料を本番公開。人物IDと既存学習記録を維持。"
     },
     {
       "id": "junbi-no-tane",
@@ -3799,6 +3869,341 @@
         "poster": "/portal/assets/demos/kazu-no-tane-first-use-v2.webp",
         "label": "「いくつある？」で絵を一つずつタップして数え、答えを選ぶ操作例"
       }
+    },
+    {
+      "id": "dokkai-tanteidan",
+      "name": "読解探偵団",
+      "description": "文章や資料から手がかりを見つけ、答えと根拠を別々に確かめる読解トレーニング。物語・説明文・資料読解に取り組めます。",
+      "subjects": [
+        "国語"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeLabel": "小1〜6・受験学習",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/dokkai-tanteidan/",
+      "guideUrl": "https://manabitane.jp/guide/dokkai-tanteidan/",
+      "aliases": [
+        "読解",
+        "国語",
+        "文章",
+        "根拠",
+        "説明文",
+        "物語",
+        "適性検査",
+        "読解力"
+      ],
+      "publishedOn": "2026-12-10",
+      "updatedOn": "2026-12-12",
+      "changeSummary": "rc.54：学年別・受験向けの学習ルートと取り組みの進み具合を改善。",
+      "student": {
+        "stages": [
+          "lower",
+          "middle",
+          "upper"
+        ],
+        "description": "文章を読んで、答えの手がかりを見つけよう。",
+        "uses": {
+          "lower": "短い文章から答えの手がかりを選ぼう。",
+          "middle": "大事な文を見つけ、理由を説明しよう。",
+          "upper": "長い文章や複数資料を読んで、根拠を比べよう。"
+        }
+      },
+      "gradeScope": "specified",
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/catalog-sync/dokkai-tanteidan.png",
+          "alt": "読解探偵団のアイコン",
+          "sourceUrl": "https://manabitane.jp/dokkai-tanteidan/icon-192.png"
+        }
+      ],
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "evidence": [
+        {
+          "label": "公開した版のソース",
+          "url": "https://github.com/Kou-no1/dokkai-tanteidan/blob/14fd949e74ddfb192860bc0b34d9fece10757880/index.html"
+        },
+        {
+          "label": "公開ページ（HTTPS・ソース照合）",
+          "url": "https://manabitane.jp/dokkai-tanteidan/"
+        },
+        {
+          "label": "アイコンの出典",
+          "url": "https://manabitane.jp/dokkai-tanteidan/icon-192.png"
+        },
+        {
+          "label": "GitHub Pagesの配信成功",
+          "url": "https://github.com/Kou-no1/dokkai-tanteidan/actions/runs/48920162519"
+        }
+      ]
+    },
+    {
+      "id": "taiiku-navi",
+      "name": "体育ナビ",
+      "description": "小1から中3までの運動教材。学年・種目から技や動画を探し、練習の課題や振り返り、授業づくりに活用できます。",
+      "subjects": [
+        "体育"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeLabel": "小1〜6・中1〜3",
+      "audiences": [
+        "家庭",
+        "授業",
+        "先生"
+      ],
+      "appUrl": "https://manabitane.jp/taiiku-navi/",
+      "guideUrl": "https://manabitane.jp/guide/taiiku-navi/",
+      "aliases": [
+        "体育",
+        "運動",
+        "マット",
+        "跳び箱",
+        "鉄棒",
+        "長縄",
+        "リレー",
+        "体育授業"
+      ],
+      "publishedOn": null,
+      "updatedOn": "2026-12-12",
+      "changeSummary": "v55a：学年別ナビと目的別の運動学習・授業支援を整備し、配信資材の版混在を修正。",
+      "student": {
+        "stages": [
+          "lower",
+          "middle",
+          "upper",
+          "junior"
+        ],
+        "description": "運動のお手本や練習のヒントを見つけよう。",
+        "uses": {
+          "lower": "できそうな運動を先生と選ぼう。",
+          "middle": "技のポイントを見て次の練習を考えよう。",
+          "upper": "動きの違いを見つけて課題を振り返ろう。",
+          "junior": "種目に合わせて課題を選び、練習や作戦を考えよう。"
+        }
+      },
+      "gradeScope": "specified",
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/catalog-sync/taiiku-navi.png",
+          "alt": "体育ナビのアイコン",
+          "sourceUrl": "https://manabitane.jp/taiiku-navi/icons/mark-192.png"
+        }
+      ],
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "evidence": [
+        {
+          "label": "公開した版のソース",
+          "url": "https://github.com/Kou-no1/taiiku-navi/blob/685ac85eafcbc66d10cf9a13ed2e0ed317ebc125/index.html"
+        },
+        {
+          "label": "公開ページ（HTTPS・ソース照合）",
+          "url": "https://manabitane.jp/taiiku-navi/"
+        },
+        {
+          "label": "アイコンの出典",
+          "url": "https://manabitane.jp/taiiku-navi/icons/mark-192.png"
+        },
+        {
+          "label": "GitHub Pagesの配信成功",
+          "url": "https://github.com/Kou-no1/taiiku-navi/actions/runs/48924648889"
+        }
+      ],
+      "demo": {
+        "src": "/portal/assets/demos/t-taiiku-navi.mp4",
+        "poster": "/portal/assets/demos/t-taiiku-navi.webp",
+        "label": "マットの前転を選び、できたステップを記録する"
+      }
+    },
+    {
+      "id": "math-portal",
+      "name": "算数アタック！",
+      "description": "小1〜6の算数を学年・単元・目的から選べる学習ポータル。基礎への学び直し、図形や数量の操作教材、文章題や復習に進めます。",
+      "subjects": [
+        "算数"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeLabel": "小1〜6・受験学習",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/math-portal/",
+      "guideUrl": "https://manabitane.jp/guide/math-portal/",
+      "aliases": [
+        "算数",
+        "算数ポータル",
+        "算数アタック",
+        "計算",
+        "分数",
+        "面積",
+        "図形",
+        "文章題"
+      ],
+      "publishedOn": null,
+      "updatedOn": "2026-12-12",
+      "changeSummary": "6学年の統合入口、目的別の学習ナビと補助教材・使い方ガイドを更新。",
+      "student": {
+        "stages": [
+          "lower",
+          "middle",
+          "upper"
+        ],
+        "description": "学年や学びたい内容を選んで、算数を練習しよう。",
+        "uses": {
+          "lower": "数や形を選んで、分かるところから練習しよう。",
+          "middle": "わり算や分数、図形の操作を試そう。",
+          "upper": "割合・面積・体積や文章題を考えよう。"
+        }
+      },
+      "gradeScope": "specified",
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/catalog-sync/math-portal.svg",
+          "alt": "算数アタック！のアイコン",
+          "sourceUrl": "https://manabitane.jp/math-portal/icon.svg"
+        }
+      ],
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "evidence": [
+        {
+          "label": "公開した版のソース",
+          "url": "https://github.com/Kou-no1/math-portal/blob/16e0924c16a876f2713132d639ce6ff381ccd7e3/index.html"
+        },
+        {
+          "label": "公開ページ（HTTPS・ソース照合）",
+          "url": "https://manabitane.jp/math-portal/"
+        },
+        {
+          "label": "アイコンの出典",
+          "url": "https://manabitane.jp/math-portal/icon.svg"
+        },
+        {
+          "label": "GitHub Pagesの配信成功",
+          "url": "https://github.com/Kou-no1/math-portal/actions/runs/48923163275"
+        }
+      ]
+    },
+    {
+      "id": "genso-no-hoshi",
+      "name": "元素のほし",
+      "description": "118の元素を周期表から探し、身近な用途や特徴を調べる科学図鑑。出典付きの写真、比較、探検、画面上の研究所で学べます。",
+      "subjects": [
+        "理科"
+      ],
+      "grades": [
+        5,
+        6
+      ],
+      "gradeLabel": "小5・6（入門）・中学・高校",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/genso-no-hoshi/",
+      "guideUrl": "https://manabitane.jp/guide/genso-no-hoshi/",
+      "aliases": [
+        "元素",
+        "元素大図鑑",
+        "周期表",
+        "原子",
+        "分子",
+        "化学",
+        "科学"
+      ],
+      "publishedOn": "2026-12-08",
+      "updatedOn": null,
+      "changeSummary": "118元素図鑑・バーチャル研究所・調べ学習教材を含む公開試用版。",
+      "student": {
+        "stages": [
+          "upper",
+          "junior",
+          "senior"
+        ],
+        "description": "身近な物をつくる元素を調べ、科学のひみつを見つけよう。",
+        "uses": {
+          "upper": "身近な元素の名前と用途を調べよう。",
+          "junior": "原子・分子と元素の特徴を比べよう。",
+          "senior": "物性や周期表の規則性を資料で確かめよう。"
+        }
+      },
+      "gradeScope": "specified",
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/catalog-sync/genso-no-hoshi.png",
+          "alt": "元素のほしのアイコン",
+          "sourceUrl": "https://manabitane.jp/genso-no-hoshi/assets/icon-192.png"
+        }
+      ],
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "evidence": [
+        {
+          "label": "公開した版のソース",
+          "url": "https://github.com/Kou-no1/genso-no-hoshi/blob/8c0427c06b38cf5f4430b2e9b27320f9e8018b31/index.html"
+        },
+        {
+          "label": "公開ページ（HTTPS・ソース照合）",
+          "url": "https://manabitane.jp/genso-no-hoshi/"
+        },
+        {
+          "label": "アイコンの出典",
+          "url": "https://manabitane.jp/genso-no-hoshi/assets/icon-192.png"
+        },
+        {
+          "label": "GitHub Pagesの配信成功",
+          "url": "https://github.com/Kou-no1/genso-no-hoshi/actions/runs/47968509331"
+        }
+      ]
     }
   ],
   "teacherDemos": [
@@ -3912,14 +4317,6 @@
         "src": "/portal/assets/demos/t-shukusho.mp4",
         "poster": "/portal/assets/demos/t-shukusho.webp",
         "label": "800×480の図形画像を25％に縮小し、200×120の画像として保存する"
-      }
-    },
-    {
-      "appUrl": "https://manabitane.jp/taiiku-navi/",
-      "demo": {
-        "src": "/portal/assets/demos/t-taiiku-navi.mp4",
-        "poster": "/portal/assets/demos/t-taiiku-navi.webp",
-        "label": "マットの前転を選び、できたステップを記録する"
       }
     },
     {
