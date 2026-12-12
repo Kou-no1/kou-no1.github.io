@@ -1,0 +1,35 @@
+name: Verify live Kanken family guide link
+on:
+  push:
+    branches: ['qa/verify-portal-kanken-family-guide-20261213']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify exact guide HTML and linked live app
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+          import {readFile} from 'node:fs/promises';
+          const root='https://manabitane.jp/';
+          const expected=await readFile('guide/kanken/index.html','utf8');
+          const load=async path=>{const r=await fetch(root+path,{cache:'no-store',signal:AbortSignal.timeout(15000)});assert.equal(r.status,200);return r.text();};
+          let html='';
+          for(let i=0;i<36;i++){try{html=await load('guide/kanken/');if(html===expected)break;}catch{}await new Promise(r=>setTimeout(r,5000));}
+          assert.equal(html,expected,'official guide not yet deployed or changed');
+          assert.match(html,/id="kanken-family-guide"/);
+          assert.match(html,/href="https:\/\/manabitane\.jp\/kanken\/family-guide\.html"/);
+          const guide=await load('kanken/family-guide.html');
+          assert.equal((guide.match(/data-product-status="preparing"/g)||[]).length,2);
+          assert.doesNotMatch(guide,/data-sale|data-sample|500円|980円/);
+          console.log('PORTAL LIVE PASS: exact official guide and linked family page, sale links locked');
+          NODE
