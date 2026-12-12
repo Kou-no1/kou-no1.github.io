@@ -80,7 +80,7 @@ body > header { background: var(--surface); border-bottom: 1px solid var(--line)
 .dewdrop-photo img,.dewdrop-photo video { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; }
 .dewdrop-photo video { position: absolute; inset: 0; }
 .lead-composition::after { content: ""; z-index: -1; background: var(--lead-shade); }
-.hero-motion-stop { position: absolute; right: .5rem; bottom: .5rem; min-height: 32px; padding: .3rem .55rem; border: 1px solid rgb(255 248 233 / 65%); border-radius: 4px; background: rgb(10 24 34 / 88%); color: var(--lead-ivory); font-size: .75rem; cursor: pointer; }
+.hero-motion-stop { position: absolute; right: .5rem; top: .5rem; min-height: 32px; padding: .3rem .55rem; border: 1px solid rgb(255 248 233 / 65%); border-radius: 4px; background: rgb(10 24 34 / 88%); color: var(--lead-ivory); font-size: .75rem; cursor: pointer; }
 .hero-motion-stop:focus-visible { outline-color: var(--lead-ivory); }
 .label { font-size: .88rem; font-weight: 750; letter-spacing: .065em; }
 .hero-main h1 { max-inline-size: 79%; margin-top: .24em; color: inherit; font-size: var(--lead-type); line-height: 1.17; letter-spacing: -.06em; }
