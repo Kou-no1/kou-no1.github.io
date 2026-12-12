@@ -1541,16 +1541,18 @@
     {
       "id": "detective-science",
       "name": "理科捜査局",
-      "description": "科学の手がかりを集め、証拠マップや16種類の体験型科学鑑定で謎を解き、レポートにまとめられます。",
+      "description": "小3〜中3の267事件・30実験を通して、証拠を集め、観察・考察・説明を行う理科学習アプリ。4つの総合捜査と30の自由探究ノートにも取り組めます。",
       "subjects": [
         "理科"
       ],
       "grades": [
+        3,
+        4,
         5,
         6
       ],
       "gradeScope": "specified",
-      "gradeLabel": "小5・6",
+      "gradeLabel": "小3〜6・中学",
       "audiences": [
         "家庭",
         "授業"
@@ -1577,7 +1579,7 @@
       ],
       "publishedOn": null,
       "updatedOn": "2026-12-12",
-      "changeSummary": "v0.28：捜査本部をリビルドし、16種類の体験型科学鑑定と新しいヒーロー動画を公開。",
+      "changeSummary": "v0.50.0を公開。267事件・64単元・77図鑑・30実験、総合捜査4件と自由探究ノート30件。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -1618,6 +1620,18 @@
         {
           "label": "最新の配信成功",
           "url": "https://github.com/Kou-no1/detective-science/actions/runs/48922880811"
+        },
+        {
+          "label": "最新の公開版コミット",
+          "url": "https://github.com/Kou-no1/detective-science/commit/728f03d0a17a09b4e34b9d8f4cb725e30aca77fd"
+        },
+        {
+          "label": "最新の配信成功",
+          "url": "https://github.com/Kou-no1/detective-science/actions/runs/48969709728"
+        },
+        {
+          "label": "自動テスト・ブラウザ検証",
+          "url": "https://github.com/Kou-no1/detective-science/actions/runs/48968316055"
         }
       ],
       "quickLabel": null,
@@ -1630,11 +1644,15 @@
       },
       "student": {
         "stages": [
-          "upper"
+          "middle",
+          "upper",
+          "junior"
         ],
-        "description": "あなたは理科の探偵。実験ラボや証拠マップを使って、事件の謎を解き明かそう。",
+        "description": "学年に合った事件を選び、科学の証拠から謎を解き明かそう。",
         "uses": {
-          "upper": "5年・6年の事件を選び、実験の証拠に合う結論を見つけよう。"
+          "middle": "3・4年の事件から、観察したことを説明しよう。",
+          "upper": "5・6年の事件で、実験結果から結論を考えよう。",
+          "junior": "中学校の事件や自由探究で、根拠と結論を整理しよう。"
         }
       }
     },
@@ -3220,7 +3238,7 @@
       ],
       "aliases": [],
       "publishedOn": null,
-      "updatedOn": "2026-12-09",
+      "updatedOn": "2026-12-12",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -3241,6 +3259,18 @@
         {
           "label": "GitHub Actionsの公開配信成功",
           "url": "https://github.com/Kou-no1/denki-no-hoshi/actions/runs/48239273111"
+        },
+        {
+          "label": "最新の公開版コミット",
+          "url": "https://github.com/Kou-no1/denki-no-hoshi/commit/be2251e053160a766c726a8f936f67aae392dd07"
+        },
+        {
+          "label": "最新の配信成功",
+          "url": "https://github.com/Kou-no1/denki-no-hoshi/actions/runs/48970289848"
+        },
+        {
+          "label": "正式版の自動検証",
+          "url": "https://github.com/Kou-no1/denki-no-hoshi/actions/runs/48965027776"
         }
       ],
       "student": {
@@ -3256,11 +3286,11 @@
           "senior": "高校物理のコースで回路のはたらきを確かめよう。"
         }
       },
-      "changeSummary": "学年別の学習ナビ、比較実験室、電気のしくみ図鑑、発明工房を追加。",
+      "changeSummary": "v1.0.0を公開。回路・比較実験・図鑑・発明工房を収録する正式版。",
       "demo": {
         "src": "/portal/assets/demos/denki-no-hoshi-first-use-v2.mp4",
         "poster": "/portal/assets/demos/denki-no-hoshi-first-use-v2.webp",
-        "label": "小3の回路で電池と豆電球をつなぎ、比較実験室で電池のつなぎ方による違いを調べる操作例"
+        "label": "小3の回路で電池と豆電球をつなぎ、比較実験室で電池のつなぎ方による違いを調べる操作例（収録時点の画面）"
       }
     },
     {
@@ -4294,6 +4324,96 @@
           "senior": "身近な機械の仕組みを探究する入口として、モデルの前提と実物の違いを資料と比較しよう。"
         }
       }
+    },
+    {
+      "id": "inochi-no-chizu",
+      "name": "いのちの地図",
+      "description": "日本固有の絶滅危惧種などを、図鑑・地域・すみかから調べる自然史教材。出典付き写真の観察や比較、探究手帳で学べます。",
+      "subjects": [
+        "理科",
+        "社会"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeLabel": "幼児・小1〜6・中学・高校（発展）",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane-inochi-no-chizu.shv1yyyyyyyyyyyyy.chatgpt.site/",
+      "guideUrl": "https://manabitane.jp/guide/inochi-no-chizu/",
+      "aliases": [
+        "いのち",
+        "生き物",
+        "絶滅危惧種",
+        "固有種",
+        "図鑑",
+        "自然",
+        "環境",
+        "危険生物"
+      ],
+      "publishedOn": "2026-12-12",
+      "updatedOn": null,
+      "changeSummary": "v0.21.0：図鑑200項目・出典付き写真77項目と写真の比較研究室を公開。",
+      "student": {
+        "stages": [
+          "early",
+          "lower",
+          "middle",
+          "upper",
+          "junior",
+          "senior"
+        ],
+        "description": "生き物の写真を観察し、すみかや体の特徴を調べよう。",
+        "uses": {
+          "early": "おうちの人と写真を見て生き物を探そう。",
+          "lower": "すみかや地域から気になる生き物を選ぼう。",
+          "middle": "写真から体の特徴を見つけよう。",
+          "upper": "2枚の写真を見比べて気づきを記録しよう。",
+          "junior": "測定方法や資料の条件をそろえて比較しよう。",
+          "senior": "出典を確かめ、根拠と予想を分けて保全を考えよう。"
+        }
+      },
+      "gradeScope": "specified",
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/catalog-sync/inochi-no-chizu.svg",
+          "alt": "いのちの地図のアイコン",
+          "sourceUrl": "https://manabitane-inochi-no-chizu.shv1yyyyyyyyyyyyy.chatgpt.site/icon.svg"
+        }
+      ],
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "evidence": [
+        {
+          "label": "公開した版のソース",
+          "url": "https://github.com/Kou-no1/inochi-no-chizu/blob/7e2847176adb118c29d33bf824e5bcb715b0aa35/index.html"
+        },
+        {
+          "label": "公開ページ（HTTPS・実行ファイル照合）",
+          "url": "https://manabitane-inochi-no-chizu.shv1yyyyyyyyyyyyy.chatgpt.site/"
+        },
+        {
+          "label": "アイコンの出典",
+          "url": "https://manabitane-inochi-no-chizu.shv1yyyyyyyyyyyyy.chatgpt.site/icon.svg"
+        },
+        {
+          "label": "Sites公開版の配信構成・検証条件",
+          "url": "https://github.com/Kou-no1/inochi-no-chizu/blob/7e2847176adb118c29d33bf824e5bcb715b0aa35/docs/phase-100.md"
+        }
+      ]
     }
   ],
   "teacherDemos": [
