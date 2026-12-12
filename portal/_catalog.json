@@ -4204,6 +4204,96 @@
           "url": "https://github.com/Kou-no1/genso-no-hoshi/actions/runs/47968509331"
         }
       ]
+    },
+    {
+      "id": "inochi-no-chizu",
+      "name": "いのちの地図",
+      "description": "日本固有の絶滅危惧種などを、図鑑・地域・すみかから調べる自然史教材。出典付き写真の観察や比較、探究手帳で学べます。",
+      "subjects": [
+        "理科",
+        "社会"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeLabel": "幼児・小1〜6・中学・高校（発展）",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane-inochi-no-chizu.shv1yyyyyyyyyyyyy.chatgpt.site/",
+      "guideUrl": "https://manabitane.jp/guide/inochi-no-chizu/",
+      "aliases": [
+        "いのち",
+        "生き物",
+        "絶滅危惧種",
+        "固有種",
+        "図鑑",
+        "自然",
+        "環境",
+        "危険生物"
+      ],
+      "publishedOn": "2026-12-12",
+      "updatedOn": null,
+      "changeSummary": "v0.21.0：図鑑200項目・出典付き写真77項目と写真の比較研究室を公開。",
+      "student": {
+        "stages": [
+          "early",
+          "lower",
+          "middle",
+          "upper",
+          "junior",
+          "senior"
+        ],
+        "description": "生き物の写真を観察し、すみかや体の特徴を調べよう。",
+        "uses": {
+          "early": "おうちの人と写真を見て生き物を探そう。",
+          "lower": "すみかや地域から気になる生き物を選ぼう。",
+          "middle": "写真から体の特徴を見つけよう。",
+          "upper": "2枚の写真を見比べて気づきを記録しよう。",
+          "junior": "測定方法や資料の条件をそろえて比較しよう。",
+          "senior": "出典を確かめ、根拠と予想を分けて保全を考えよう。"
+        }
+      },
+      "gradeScope": "specified",
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/catalog-sync/inochi-no-chizu.svg",
+          "alt": "いのちの地図のアイコン",
+          "sourceUrl": "https://manabitane-inochi-no-chizu.shv1yyyyyyyyyyyyy.chatgpt.site/icon.svg"
+        }
+      ],
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "evidence": [
+        {
+          "label": "公開した版のソース",
+          "url": "https://github.com/Kou-no1/inochi-no-chizu/blob/7e2847176adb118c29d33bf824e5bcb715b0aa35/index.html"
+        },
+        {
+          "label": "公開ページ（HTTPS・実行ファイル照合）",
+          "url": "https://manabitane-inochi-no-chizu.shv1yyyyyyyyyyyyy.chatgpt.site/"
+        },
+        {
+          "label": "アイコンの出典",
+          "url": "https://manabitane-inochi-no-chizu.shv1yyyyyyyyyyyyy.chatgpt.site/icon.svg"
+        },
+        {
+          "label": "Sites公開版の配信構成・検証条件",
+          "url": "https://github.com/Kou-no1/inochi-no-chizu/blob/7e2847176adb118c29d33bf824e5bcb715b0aa35/docs/phase-100.md"
+        }
+      ]
     }
   ],
   "teacherDemos": [

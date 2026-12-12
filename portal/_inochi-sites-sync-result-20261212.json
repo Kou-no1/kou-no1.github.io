@@ -1,0 +1,60 @@
+{
+  "base": "8a74d7b1fd04171abf6a9916fad4a0d5a222e458",
+  "new": [
+    {
+      "id": "inochi-no-chizu",
+      "url": "https://manabitane-inochi-no-chizu.shv1yyyyyyyyyyyyy.chatgpt.site/",
+      "commit": "7e2847176adb118c29d33bf824e5bcb715b0aa35",
+      "run": null,
+      "htmlSha256": "19c8fe348e58594f07bd3f40170522ade1c9bd787f145e3dcfcaf9c650181ecf",
+      "iconSha256": "2dfecd05a90fdecfbf5712921331e149ea15baadb832ebad31787fa62679678b",
+      "demo": "not recorded"
+    }
+  ],
+  "updates": [],
+  "skipped": [],
+  "held": [
+    {
+      "id": "tsukumogami-tankentai",
+      "reason": "公開検査のHTTPから正規HTTPSへの転送で失敗。公開検査の解消確認まで保留。",
+      "run": 48915939691
+    },
+    {
+      "id": "karada-daibouken",
+      "reason": "公開先の確定・配信成功証跡未確認"
+    },
+    {
+      "id": "shikumi-museum",
+      "reason": "mainの公開配信成功証跡未確認"
+    },
+    {
+      "id": "kyoryu-time-traveller",
+      "reason": "mainの公開配信成功証跡未確認"
+    },
+    {
+      "id": "bosai-mission",
+      "reason": "監督付き試行・候補検証と一般公開は区別"
+    },
+    {
+      "id": "moshimo-lab",
+      "reason": "回帰検査のみ確認"
+    },
+    {
+      "id": "mirai-no-tane",
+      "reason": "回帰検査のみ確認"
+    },
+    {
+      "id": "manabitane-creators",
+      "reason": "公開配信成功証跡未確認"
+    },
+    {
+      "id": "teacher-only",
+      "reason": "校内専用・児童個人情報を扱うツール、汎用ユーティリティは既存先生ポータルと区別して個別掲載条件を審査する。"
+    }
+  ],
+  "physicalDevices": "not tested",
+  "sourceReview": "Sites live version / pinned executable modules and icon / HTTPS browser check",
+  "catalogCount": 52,
+  "newCount": 1,
+  "updateCount": 0
+}
