@@ -1,0 +1,85 @@
+{
+  "archiveSha256": "c947efba6d140e88d0ca53117695a90c072d56850d7834f9296a9dd3e7f406bb",
+  "items": [
+    {
+      "name": "hero-desktop.mp4",
+      "skip": 2,
+      "size": 3790847,
+      "outputSize": 3793693,
+      "sha256": "1ff35a71e30b4a46e8797adb78b0a20ec8650b0d7b1e991739e0461ad7b005b1",
+      "chunks": [
+        {
+          "path": "hero-desktop.mp4.part00",
+          "sha": "73aaccbfb82b88860dcf474b210698bc18321f28"
+        },
+        {
+          "path": "hero-desktop.mp4.part01",
+          "sha": "2e3d60f378dee22934b8d297e6860f237575b2d8"
+        },
+        {
+          "path": "hero-desktop.mp4.part02",
+          "sha": "c233eefe6d1b6b85bf9d028974b4e668def21e49"
+        },
+        {
+          "path": "hero-desktop.mp4.part03",
+          "sha": "cb5b13e09bd926ef5b9c70a04a9520707df6a198"
+        }
+      ]
+    },
+    {
+      "name": "hero-mobile.mp4",
+      "skip": 1,
+      "size": 5873932,
+      "outputSize": 5876379,
+      "sha256": "5c51924cc854f026c585f326838b6ccd398f0c653eebc062948fc51264a2635d",
+      "chunks": [
+        {
+          "path": "hero-mobile.mp4.part00",
+          "sha": "f205c0955a556086bde5fc95c49c1a6475c97f2d"
+        },
+        {
+          "path": "hero-mobile.mp4.part01",
+          "sha": "3e6b079aa83bad274377f0442e784d89dfad4647"
+        },
+        {
+          "path": "hero-mobile.mp4.part02",
+          "sha": "394f3c4b5ccb99d8b2ed243c10b9a7edde9ec536"
+        },
+        {
+          "path": "hero-mobile.mp4.part03",
+          "sha": "2bed1c5641a33f3cc2a982fdf048f237436bc818"
+        },
+        {
+          "path": "hero-mobile.mp4.part04",
+          "sha": "e391b14c099c05577a62e48bbf05892fcd20ecd5"
+        }
+      ]
+    },
+    {
+      "name": "poster-desktop.webp",
+      "skip": 2,
+      "size": 146481,
+      "outputSize": 146530,
+      "sha256": "ef4423ae4f49e5153d4fe17870fba46b19635eba0719c9d6683be3850b5bef59",
+      "chunks": [
+        {
+          "path": "poster-desktop.webp.part00",
+          "sha": "e70fb09bfe9bee88bc367809929d1c8028bbb7b7"
+        }
+      ]
+    },
+    {
+      "name": "poster-mobile.webp",
+      "skip": 1,
+      "size": 75647,
+      "outputSize": 75668,
+      "sha256": "d5fa53ff5e68062730ba7ee60b337a9409b775ab188b4ebaa5580187d05bf6c0",
+      "chunks": [
+        {
+          "path": "poster-mobile.webp.part00",
+          "sha": "f553402ae5bf73c987e23665816f45947d02a4fb"
+        }
+      ]
+    }
+  ]
+}

@@ -19,6 +19,7 @@ try:
             with browser.new_context(viewport={"width":width,"height":height},reduced_motion="no-preference") as ctx:
                 page=ctx.new_page();errors=[];page.on("pageerror",lambda e:errors.append(str(e)))
                 page.goto(url,wait_until="load")
+                page.evaluate("document.fonts.ready")
                 expect(page.locator("#hero-title")).to_be_visible()
                 expect(page.locator(".cinema-primary")).to_have_attribute("href","https://manabitane.jp/nawatobi-card/")
                 assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
@@ -28,6 +29,8 @@ try:
                 expected="hero-mobile.mp4" if width<=760 else "hero-desktop.mp4"
                 assert page.locator("[data-rope-video]").evaluate("v=>v.currentSrc").endswith(expected)
                 assert page.locator("[data-rope-video]").evaluate("v=>Math.abs(v.duration-12)<0.15 && v.muted && !v.loop")
+                assert page.locator(".cinema-copy").evaluate("el=>{const b=el.getBoundingClientRect(); return b.left>=0&&b.right<=innerWidth+1}")
+                assert page.locator(".cinema-controls").evaluate("el=>{const a=el.getBoundingClientRect(), b=document.querySelector('.cinema-copy').getBoundingClientRect();return a.bottom<=b.top||a.top>=b.bottom||a.right<=b.left||a.left>=b.right}")
                 page.locator(".cinema-stage").screenshot(path=str(out/f"{width}-hero.png"))
                 page.locator("[data-rope-motion]").click()
                 expect(page.locator("[data-rope-video]")).to_be_hidden()
@@ -37,6 +40,13 @@ try:
                 page.locator("[data-rope-motion]").click()
                 assert not errors,errors
                 results.append({"width":width,"pass":True,"source":expected})
+        with browser.new_context(viewport={"width":1280,"height":900}) as ctx:
+            page=ctx.new_page();page.goto(url,wait_until="load")
+            page.wait_for_function("()=>{const v=document.querySelector('[data-rope-video]');return !v.hidden && v.currentTime>0.1}")
+            page.wait_for_function("()=>document.querySelector('[data-rope-video]').hidden",timeout=18000)
+            expect(page.locator("[data-rope-motion]")).to_have_text("映像を再生")
+            assert page.locator(".cinema-poster").evaluate("img=>img.complete&&img.naturalWidth>0")
+            results.append({"mode":"natural-end","pass":True})
         for mode in ("reduced-motion","save-data","no-js","media-error"):
             with browser.new_context(viewport={"width":390,"height":844},reduced_motion="reduce" if mode=="reduced-motion" else "no-preference",java_script_enabled=mode!="no-js") as ctx:
                 if mode=="save-data":ctx.add_init_script("Object.defineProperty(navigator,'connection',{value:Object.assign(new EventTarget(),{saveData:true}),configurable:true})")
@@ -44,6 +54,7 @@ try:
                 page.on("request",lambda x:req.append(x.url) if "/assets/hero/" in x.url and x.url.endswith(".mp4") else None)
                 if mode=="media-error":page.route("**/assets/hero/*.mp4",lambda route:route.abort())
                 page.goto(url,wait_until="load")
+                page.evaluate("document.fonts.ready")
                 page.wait_for_function("document.querySelector('.cinema-poster').naturalWidth>0")
                 page.wait_for_timeout(900)
                 expect(page.locator("[data-rope-video]")).to_be_hidden()
