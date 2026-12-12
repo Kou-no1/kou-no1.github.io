@@ -1,0 +1,26 @@
+// RC60–64: read-only views of canonical replay/calc results; no saved fields.
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const signed=n=>`${n>0?'+':''}${n} C`;
+const pct=(n,max)=>max>0?Math.max(0,Math.min(100,n/max*100)):0;
+const art={home:'interior-family',farm:'products/rice',factory:'interior-logistics',carrier:'trade-port',shop:'interior-store',city:'interior-mayor',bank:'interior-bank'};
+const picture=(path)=>`<img src="assets/${path}.webp" alt="" width="56" height="56" decoding="async" data-path-art>`;
+const meter=(n,max,kind='')=>`<span class="experience-meter ${kind}" aria-hidden="true"><i style="width:${pct(n,max)}%"></i></span>`;
+export function shopForecastView(row,item){
+ const scale=Math.max(1,row.stockBefore+row.qty,row.demand),count=(label,n,kind)=>`<div class="experience-count"><span>${label}</span><strong>${n}個</strong>${meter(n,scale,kind)}</div>`;
+ return `<section class="experience-card shop-forecast" aria-label="開店前の試算" data-shop-forecast data-sold="${row.sold}" data-demand="${row.demand}" data-stock="${row.stock}" data-sales="${row.sales}"><h3>今日、何個売れそう？</h3><p class="experience-subtitle">${esc(item)}・1個 ${row.price}C</p>${count('用意する数',row.stockBefore+row.qty,'stock')}${count('買いたい数',row.demand,'demand')}${count('売れそうな数',row.sold,'sold')}<div class="experience-metrics"><div><small>売れ残り（予定）</small><strong>${row.stock}個</strong></div><div><small>買えない希望数（予定）</small><strong>${row.unmet}個</strong></div><div><small>売上（予定）</small><strong>${row.sales}C</strong></div><div><small>利益（予定）</small><strong>${signed(row.profit)}</strong></div></div><p class="experience-subtitle">売値や仕入れ数を変えて比べよう。模型での試算です。</p></section>`;
+}
+export function bankSavingsView(before,after,goal){
+ const total=after.wallet+after.deposit,bar=(label,value)=>`<div class="experience-count"><span>${label}</span><strong>${value} / ${goal}C</strong>${meter(value,goal,'saving')}</div>`;
+ return `<section class="experience-card bank-savings-preview" data-bank-preview data-wallet="${after.wallet}" data-deposit="${after.deposit}" data-total="${total}" data-goal-remaining="${Math.max(0,goal-after.deposit)}"><h3>今月の貯金はどうなる？</h3>${bar('月のはじめ',before.deposit)}${bar('月末（予定）',after.deposit)}<div class="experience-metrics"><div>${picture(art.home)}<small>財布（予定）</small><strong>${after.wallet}C</strong></div><div>${picture(art.bank)}<small>銀行（予定）</small><strong>${after.deposit}C</strong></div></div><p class="experience-total">合計 ${total}C · 目標まで ${Math.max(0,goal-after.deposit)}C</p><p class="experience-subtitle">預ける・引き出すだけでは合計は変わりません。</p></section>`;
+}
+export function civicBudgetView(row,services){
+ const asked=services.reduce((sum,s)=>sum+row.requests[s.id],0),remaining=services.reduce((sum,s)=>sum+row.gap[s.id],0);
+ return `<section class="experience-card civic-preview" data-civic-preview data-budget="${row.available}" data-allocated="${row.extra}" data-remaining="${row.closing}" data-unfunded="${remaining}"><h3>追加予算の使い道</h3><div class="experience-stack" aria-hidden="true">${services.filter(s=>row.allocations[s.id]>0).map(s=>`<span class="civic-stack-${esc(s.id)}" style="width:${pct(row.allocations[s.id],row.available)}%"></span>`).join('')}<span class="civic-stack-left" style="width:${pct(row.closing,row.available)}%"></span></div><div class="experience-legend">${services.map(s=>`<span><span aria-hidden="true">${esc(s.icon)}</span> ${esc(s.name)} <b>${row.allocations[s.id]}C</b></span>`).join('')}<span>翌年へ <b>${row.closing}C</b></span></div><div class="experience-metrics"><div><small>追加の要望合計</small><strong>${asked}C</strong></div><div><small>まだ配っていない要望</small><strong>${remaining}C</strong></div></div><p class="experience-subtitle">基礎サービス費は確保済み。要望すべてに配分する必要はありません。</p></section>`;
+}
+export function routeOutcomeView(result){
+ return `<span class="route-outcome" data-route-outcome data-shipped="${result.shipped}" data-price="${result.price}" data-factory-left="${result.factoryLeft}"><span>店に届く予定 <b>${result.shipped}袋</b></span><span>工場に残る予定 <b>${result.factoryLeft}袋</b></span><span>店頭価格（試算） <b>${result.price}C</b></span></span>`;
+}
+export function cycleBalanceView(before,after,names,{title='今日のお金の変化（試算）',savings=0}={}){
+ const start=Object.values(before).reduce((n,v)=>n+v,0),end=Object.values(after).reduce((n,v)=>n+v,0);
+ return `<section class="panel section experience-card cycle-balances" data-cycle-balances data-before-total="${start}" data-after-total="${end}"><h2>${esc(title)}</h2><p class="experience-subtitle">始めと終わりを、街の全体 ${start}C を同じものさしにして比べよう。</p><div class="cycle-balance-key"><span>開始</span><span>終了</span></div>${Object.keys(before).map(id=>`<div class="cycle-balance-row" data-balance-place="${esc(id)}" data-before="${before[id]}" data-after="${after[id]}" data-delta="${after[id]-before[id]}">${picture(art[id])}<strong>${esc(names[id])}</strong><div class="cycle-balance-bars"><span>${before[id]}C ${meter(before[id],start,'before')}</span><span>${after[id]}C ${meter(after[id],start,'after')}</span></div><b class="cycle-balance-delta">${signed(after[id]-before[id])}</b></div>`).join('')}<p class="experience-total">街の現金合計 ${start}C → ${end}C</p><p class="experience-subtitle">家計の預金 ${savings}C は銀行の現金の内数なので、合計に二重に足しません。</p></section>`;
+}

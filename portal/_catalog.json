@@ -6,7 +6,7 @@
     {
       "id": "kodomo-keizai-city",
       "name": "こども経済シティ",
-      "description": "架空の街で買い物・お店・銀行・税・物流・貿易を体験。数字を比べ、選んだ理由を自分の言葉で説明できるように練習します。",
+      "description": "架空の街で買い物・銀行・税・物流・貿易を体験。7つの役割、5日間の自由経営、学年別ストーリーで選んだ理由を説明しよう。",
       "subjects": [
         "社会",
         "算数",
@@ -58,7 +58,7 @@
         {
           "kind": "screenshot",
           "path": "/guide/assets/steps/kodomo-keizai-city/02.webp",
-          "alt": "20コインのおつかいで水とパンを選んだ実画面",
+          "alt": "旧版RC34の実画面：20コインのおつかいで水とパンを選んだ実画面",
           "sourceUrl": "https://github.com/Kou-no1/kodomo-keizai-city/tree/04b3456dc7601edcfa3c1b141ad4634dcc9a86bd/assets/tutorial/first-shopping.mp4"
         }
       ],
@@ -80,24 +80,24 @@
         "金銭教育"
       ],
       "publishedOn": "2026-12-11",
-      "updatedOn": null,
-      "changeSummary": "買い物から街全体の経済まで9つの体験、経済大図鑑30語、家庭・授業の活用ガイド9案とテロップ付き実画面動画3本を公開。",
+      "updatedOn": "2026-12-12",
+      "changeSummary": "RC82：職業・イベント研究所、5日間の自由経営、24種類のまなびパスポート、学年別8章、授業案と印刷ワーク、保存・読み上げを追加。",
       "seasonalFeature": null,
       "recommended": true,
       "status": "published",
       "review": "eligible",
       "evidence": [
         {
-          "label": "検証済みRC34のソースと無料教材",
-          "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/04b3456dc7601edcfa3c1b141ad4634dcc9a86bd"
+          "label": "検証済みRC82のソースと無料教材",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/b2793b5d6075dda40efcc812fd1f6dc852c91f26"
         },
         {
           "label": "学習内容・モデルの限界・参考資料",
           "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/04b3456dc7601edcfa3c1b141ad4634dcc9a86bd/docs/CONTENT.md"
         },
         {
-          "label": "技術検証の結果（全5 CIジョブ）",
-          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/48706491750"
+          "label": "RC82技術検証（全9ジョブ合格）",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/48968545984"
         },
         {
           "label": "家庭での10〜15分の活動案",
@@ -114,6 +114,14 @@
         {
           "label": "無料見本PDF（A4・3ページ）",
           "url": "https://manabitane.jp/kodomo-keizai-city/docs/samples/keizai-free-sample.pdf"
+        },
+        {
+          "label": "RC82配布検証（179ファイル）",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/48968545984/artifacts/16614647257"
+        },
+        {
+          "label": "学年別ストーリーと授業準備",
+          "url": "https://manabitane.jp/kodomo-keizai-city/learning-stories.html?mode=teacher"
         }
       ],
       "quickLabel": null,
@@ -122,18 +130,18 @@
       "demo": {
         "src": "/portal/assets/demos/kodomo-keizai-city-first-shopping.mp4",
         "poster": "/portal/assets/demos/kodomo-keizai-city-first-shopping.png",
-        "label": "20コインで水とパンを選び、おつりを計算して記録する実画面操作例"
+        "label": "旧版RC34の操作例：20コインで水とパンを選び、おつりを計算して記録する実画面操作例"
       },
       "additionalDemos": [
         {
           "src": "/portal/assets/demos/kodomo-keizai-city-glossary.mp4",
           "poster": "/portal/assets/demos/kodomo-keizai-city-glossary.png",
-          "label": "経済大図鑑：利益と売上をグラフで比較（29秒）"
+          "label": "旧版RC34の操作例：経済大図鑑：利益と売上をグラフで比較（29秒）"
         },
         {
           "src": "/portal/assets/demos/kodomo-keizai-city-teacher-demo.mp4",
           "poster": "/portal/assets/demos/kodomo-keizai-city-teacher-demo.png",
-          "label": "授業デモ：物流の予想と結果を比較（34秒）"
+          "label": "旧版RC34の操作例：授業デモ：物流の予想と結果を比較（34秒）"
         }
       ],
       "student": {

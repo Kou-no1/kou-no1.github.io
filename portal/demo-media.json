@@ -4,7 +4,7 @@
       "appUrl": "https://manabitane.jp/kodomo-keizai-city/",
       "demo": {
         "src": "/portal/assets/demos/kodomo-keizai-city-first-shopping.mp4",
-        "label": "20コインで水とパンを選び、おつりを計算して記録する実画面操作例",
+        "label": "旧版RC34の操作例：20コインで水とパンを選び、おつりを計算して記録する実画面操作例",
         "poster": "/portal/assets/demos/kodomo-keizai-city-first-shopping.png"
       }
     },

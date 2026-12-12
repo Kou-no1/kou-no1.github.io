@@ -10,5 +10,10 @@ export function tutorialMedia(catalog,manifest){
   if(row.src!==base+'.mp4'||row.poster!==base+'-poster.png'||row.captions!==base+'.vtt'||!Number.isSafeInteger(row.bytes)||row.bytes<=0||row.bytes>5_000_000||!/^[0-9a-f]{64}$/.test(row.sha256??''))return null;
   out.set(row.id,Object.freeze({...row,status:manifest.status}));
  }
+ // Catalog controls whether a video is approved for the current UI. Old media remains intact.
+ for(const row of catalog){
+  const expected=manifest.status==='preview'?'preview':'approved';
+  if(row.media?.status!==expected)out.delete(row.id);
+ }
  return out;
 }

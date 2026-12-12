@@ -1,5 +1,6 @@
 // RC17: read-only home navigation and resume of all nine engines.
 import {GRADES,getLesson} from './core.mjs';
+import {visualCard} from './visual-choice.mjs';
 import {getMarket} from './shopping.mjs';
 import {getShop} from './shop.mjs';
 import {getBankCourse} from './bank.mjs';
@@ -28,11 +29,17 @@ export function resumeItems(state){
 const escape=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function resumeView(state){
  const rows=resumeItems(state);if(!rows.length)return '';
- return '<section class="panel section resume-hub" aria-labelledby="resume-heading"><div class="section-head"><h2 id="resume-heading">つづきから学ぶ</h2><span class="subtle">'+rows.length+'つの体験</span></div><p>途中の体験を選んで再開しよう。開くだけでは記録は変わりません。</p><div class="resume-grid">'+rows.map(r=>'<button type="button" class="resume-card" data-action="'+r.action+'" data-resume-kind="'+r.kind+'" data-id="'+escape(r.id)+'"><img src="assets/'+r.art+'.webp" alt="" width="112" height="80" loading="lazy" data-path-art><span><small>'+r.label+'</small><strong>'+escape(r.title)+'</strong><span class="resume-cta">つづきから →</span></span></button>').join('')+'</div></section>';
+ return '<section class="panel section resume-hub" aria-labelledby="resume-heading"><div class="section-head"><h2 id="resume-heading">つづきから学ぶ</h2><span class="subtle">'+rows.length+'つの体験</span></div><div class="resume-grid">'+rows.map(r=>'<button type="button" class="resume-card" data-action="'+r.action+'" data-resume-kind="'+r.kind+'" data-id="'+escape(r.id)+'"><img src="assets/'+r.art+'.webp" alt="" width="112" height="80" loading="lazy" data-path-art><span><small>'+r.label+'</small><strong>'+escape(r.title)+'</strong><span class="resume-cta">つづきから →</span></span></button>').join('')+'</div></section>';
 }
 export function learningHub(grade){
  const g=GRADES.some(x=>x.id===grade)?grade:'free',q=encodeURIComponent(g);
  const cards=[
+  ['passport','体験コレクション','まなびパスポート','体験と自分の振り返りを集める。','city-map','パスポートを見る →','passport.html'],
+  ['learning-story','学年別のストーリー','街の学習ストーリー','8つの物語で予想し、数字を確かめる。','city-map','学年別に学ぶ →','learning-stories.html?grade='+q],
+  ['free-city','5日間の自由経営','自由にまちを動かそう','7つの役割を操作し、商品とお金を次の日へ。','city-map','自由経営・つづきから →','city-free.html'],
+  ['jobs','職業・役割体験','まちの仕事チャレンジ','7つの役割で一つの条件を変えて比べる。','interior-store','仕事を体験する →','city-lab.html?mode=job'],
+  ['events','天候・配送の変化','街のイベント研究所','収穫不足や配送障害への対応を比べる。','interior-logistics','街の事件を調べる →','city-lab.html?mode=event'],
+  ['journey','7つの仕事をつなぐ','まちの一日チャレンジ','農場から銀行まで、同じ街でお米とお金を動かそう。','city-map','まちの一日を体験する →','city-journey.html'],
   ['worksheet','紙とアプリ','ワークシートから体験する','紙のワーク番号で同じ体験へ。','interior-market','ワークから体験する →',null],
   ['review','確認・復習','学年別ふりかえり','4問で理解を確かめ、ヒントと解説で復習。','glossary/money-overview','ふりかえりを始める →','review.html?grade='+q],
   ['glossary','ことばから学ぶ','こども経済大図鑑','30語の意味・図・数字を動かして学ぶ。','glossary/shop-overview','図鑑を開く →','glossary.html'],
@@ -40,5 +47,5 @@ export function learningHub(grade){
   ['map','つながりから学ぶ','経済のしくみマップ','輸送費・為替・税などの影響をたどる。','trade-port','つながりを調べる →','economy-map.html'],
   ['mission','選択・説明','総合経済ミッション','住民・店長・市長などの役割で作戦を比較。','city-map','作戦をくらべる →','mission.html?grade='+q]
  ];
- return '<section class="panel section learning-hub" id="learning-hub" tabindex="-1" aria-labelledby="hub-heading"><div class="eyebrow">LEARNING HUB · もっと学ぶ</div><h2 id="hub-heading">学びを広げよう</h2><p>知りたいこと、やってみたいことから選ぼう。</p><div class="learning-hub-grid">'+cards.map(([id,tag,title,desc,art,cta,href])=>'<article class="learning-hub-card" data-hub-id="'+id+'"><img src="assets/'+art+'.webp" alt="" width="240" height="135" loading="lazy" data-path-art><div class="learning-hub-copy"><span class="eyebrow">'+tag+'</span><h3>'+title+'</h3><p>'+desc+'</p>'+(href?'<a class="pack-download" href="'+href+'">'+cta+'</a>':'<button type="button" class="primary worksheet-entry" data-action="worksheet-menu">'+cta+'</button>')+'</div></article>').join('')+'</div></section>';
+ return '<section class="panel section learning-hub" id="learning-hub" tabindex="-1" aria-labelledby="hub-heading"><h2 id="hub-heading">もっと学ぶ</h2><div class="visual-choice-grid">'+cards.map(([id,tag,title,desc,art,cta,href])=>visualCard({action:'worksheet-menu',title,art,detail:tag,cta:cta.replace(' →',''),href:href||''})).join('')+'</div></section>';
 }

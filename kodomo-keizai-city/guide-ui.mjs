@@ -42,6 +42,7 @@ function videoControl(v,details){
   const close=node('button','動画を閉じる','tutorial-close');close.type='button';close.addEventListener('click',()=>{stopPlayer();play.focus();});
   const card=wrap.closest('.tutorial-card');card?.classList.add('is-playing');box.append(video,close);activePlayer={video,box,button:play,card};
   video.addEventListener('error',()=>{if(activePlayer?.video!==video)return;stopPlayer();const notice=node('p','動画を再生できません。下の文章で手順を確認できます。','tutorial-error');notice.setAttribute('role','status');box.append(notice);details.open=true;},{once:true});
+  const track=node('track');track.kind='captions';track.label='日本語（補助字幕）';track.srclang='ja';track.src=v.captions;video.append(track);
   video.src=v.src;
   video.play().catch(()=>{/* Native controls remain available; decode/network errors use the fallback. */});
  });
@@ -57,7 +58,7 @@ async function tutorials(){
    const img=node('img');img.src='assets/'+v.art;img.alt='';img.width=500;img.height=500;img.loading='lazy';img.addEventListener('error',()=>img.hidden=true,{once:true});
    const copy=node('div',undefined,'tutorial-copy'),seconds=v.steps.reduce((sum,s)=>sum+s.seconds,0),d=node('details'),summary=node('summary','操作手順（'+v.steps.length+'ステップ）');
    const ol=node('ol');for(const s of v.steps)ol.append(node('li',s.caption));d.append(summary,ol);
-   const m=media?.get(v.id);copy.append(node('small',v.audience+' · '+seconds+'秒'),node('h3',v.title),node('p',v.description));if(m){if(m.status==='preview')copy.append(node('p','確認用動画','subtle'));copy.append(videoControl(m,d));}else copy.append(node('p','動画未登録・またはオフライン。操作手順をご利用ください。','subtle'));copy.append(d,link('体験画面を開く →',v.entry));card.append(img,copy);return card;
+   const m=media?.get(v.id);copy.append(node('small',v.audience+(m?' · '+seconds+'秒':' · '+v.steps.length+'ステップ')),node('h3',v.title),node('p',v.description));if(m){if(m.status==='preview')copy.append(node('p','確認用動画・公開前のレビュー版','tutorial-update-note'));copy.append(videoControl(m,d));}else if(v.media?.status==='needs-review')copy.append(node('p','動画更新準備中。'+v.media.reason+' 最新の操作手順を下に掲載しています。','tutorial-update-note'));else copy.append(node('p','動画未登録・またはオフライン。操作手順をご利用ください。','subtle'));copy.append(d,link('体験画面を開く →',v.entry));card.append(img,copy);return card;
   }));
  }catch{list.replaceChildren(node('p','手順を読み込めませんでした。上の活動案・共通案内をご利用ください。'));}
 }
