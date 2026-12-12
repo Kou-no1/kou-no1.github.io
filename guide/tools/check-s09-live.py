@@ -31,7 +31,9 @@ for attempt in range(24):
         assert 'data-material-id="'+ID+'"' in home and 'data-student-id="'+ID+'"' in learn
         assert 'https://manabitane.jp/guide/'+ID+'/' in directory
         assert 'RC83' in guide and '旧版RC34' in guide and '販売準備中' in guide
-        assert 'learning-pack.html' in guide and 'learning-pack-sample.html' in guide
+        assert 'id="s09-learning-pack"' in guide,'official guide pack CTA section missing'
+        assert 'href="https://manabitane.jp/kodomo-keizai-city/learning-pack.html"' in guide,'official guide pack link missing'
+        assert 'href="https://manabitane.jp/kodomo-keizai-city/learning-pack-sample.html"' in guide,'official guide sample link missing'
         break
     except Exception as e:
         print('Pending deployment or HTTP check',attempt+1,str(e),flush=True)

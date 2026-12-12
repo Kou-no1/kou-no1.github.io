@@ -24,6 +24,14 @@ try:
                 assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+2'),(url,width)
             assert '旧版RC34' in page.locator('body').inner_text()
             assert 'RC83' in page.locator('body').inner_text()
+            # The generated official guide must expose both links, not merely list them in JSON.
+            for path in ('learning-pack.html','learning-pack-sample.html'):
+                link=page.locator(f'#s09-learning-pack a[href="https://manabitane.jp/kodomo-keizai-city/{path}"]')
+                expect(link).to_have_count(1)
+                expect(link).to_be_visible()
+                href=link.get_attribute('href')
+                assert href.endswith('/'+path)
+            assert '販売準備中' in page.locator('#s09-learning-pack').inner_text()
             page.goto(base+'/'+id+'/');page.locator('#town-heading').wait_for()
             page.wait_for_function("navigator.serviceWorker.controller?.state==='activated'",timeout=60000)
             assert page.evaluate("async()=> (await import('./core.mjs')).VERSION")=='1.0.0-rc.83'

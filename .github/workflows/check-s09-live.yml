@@ -5,6 +5,8 @@ on:
     paths:
       - 'kodomo-keizai-city/**'
       - 'guide/kodomo-keizai-city/**'
+      - 'guide/tools/check-s09-live.py'
+      - 'portal/_s09-rc83-sync.json'
   workflow_dispatch:
 permissions:
   contents: read

@@ -88,6 +88,14 @@
       "review": "eligible",
       "evidence": [
         {
+          "label": "家庭・先生向け教材セットの紹介（販売準備中）",
+          "url": "https://manabitane.jp/kodomo-keizai-city/learning-pack.html"
+        },
+        {
+          "label": "無料見本（A4・3ページ、印刷・PDF保存）",
+          "url": "https://manabitane.jp/kodomo-keizai-city/learning-pack-sample.html"
+        },
+        {
           "label": "検証済みRC83のソースと無料教材",
           "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/b4407bf0c788a11812bbc645659a32cb2f5074d6"
         },
@@ -112,20 +120,12 @@
           "url": "https://manabitane.jp/kodomo-keizai-city/teacher.html"
         },
         {
-          "label": "無料見本（A4・3ページ、印刷・PDF保存）",
-          "url": "https://manabitane.jp/kodomo-keizai-city/learning-pack-sample.html"
-        },
-        {
           "label": "RC83配布検証（185ファイル）",
           "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/48976844066/artifacts/16617218770"
         },
         {
           "label": "学年別ストーリーと授業準備",
           "url": "https://manabitane.jp/kodomo-keizai-city/learning-stories.html?mode=teacher"
-        },
-        {
-          "label": "家庭・先生向け教材セットの紹介（販売準備中）",
-          "url": "https://manabitane.jp/kodomo-keizai-city/learning-pack.html"
         }
       ],
       "quickLabel": null,
