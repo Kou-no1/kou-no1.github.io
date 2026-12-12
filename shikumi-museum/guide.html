@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1828">
+<meta name="description" content="しくみ解剖ミュージアムの家庭・授業向け観察ガイド。30展示から選んで予想・観察・説明。">
+<title>観察ガイド｜しくみ解剖ミュージアム</title>
+<link rel="icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="guide-entry.css">
+<link rel="stylesheet" href="guide.css">
+<script defer src="data.js"></script>
+<script defer src="guide-data.js"></script>
+<script defer src="guide.js"></script>
+</head>
+<body class="guide-page">
+<a class="guide-skip" href="#guide-main">学習内容へ</a>
+<header class="guide-header"><a href="./">← ミュージアムへ戻る</a><span>まなびたね / S58</span></header>
+<main id="guide-main" class="guide-main">
+<section class="guide-hero"><span class="guide-kicker">HOME &amp; CLASSROOM</span><h1>見つけたしくみを、<br>自分の言葉で説明しよう。</h1><p>保護者・先生向けの活用ガイド。子どもと一緒に、予想 → 模型で観察 → 理由を考える → 振り返る。時間や学年は目安です。</p><a class="guide-entry" href="#guide-exhibits">道具を選んで始める ↓</a></section>
+<noscript><p>ガイドを使うにはJavaScriptを有効にしてください。</p></noscript>
+<section class="guide-section" aria-labelledby="plan-heading"><h2 id="plan-heading">学び方を選ぶ</h2><p>興味・授業時間に合わせて選べる6コース。順番を強制しません。</p><div id="guide-plans" class="guide-grid guide-plans"></div><div id="guide-plan-detail" hidden aria-live="polite"></div></section>
+<section class="guide-section" id="guide-exhibits" aria-labelledby="exhibit-heading"><h2 id="exhibit-heading">30の道具から選ぶ</h2><p>観察したい道具の絵を選ぼう。選択だけでは学習記録は変わりません。</p><div id="guide-objects" class="guide-grid guide-objects"></div></section>
+<section id="guide-work" class="guide-section guide-work" aria-labelledby="guide-title">
+<div class="guide-controls"><p class="guide-kicker">PREDICT · OBSERVE · EXPLAIN</p><p id="guide-status" role="status"></p></div>
+<article id="guide-sheet" class="guide-sheet">
+<div class="guide-sheet-header"><div><h2 id="guide-title" tabindex="-1">観察ワーク</h2><p id="guide-intro"></p></div><figure class="guide-sheet-figure"><img id="guide-sheet-image" width="160" height="120" alt=""><figcaption>外観イメージ</figcaption></figure></div>
+<div class="guide-print-only">日付：　　　月　　　日　　名前：　　　　　　　　　</div>
+<section class="guide-step"><h3>1　予想する</h3><p id="guide-question"></p><ol id="guide-choices"></ol><p>自分の予想と理由を、話すか書いてみよう。</p><div class="guide-writing" aria-hidden="true"></div></section>
+<section class="guide-step"><h3>2　動かして観察する</h3><p>模型を最初と次の場面で比べよう。どの部品が動くかな？</p><div class="guide-choices guide-controls"><a id="guide-gallery" class="guide-entry">模型を動かす →</a><a id="guide-open" class="guide-entry guide-secondary">展示をじっくり調べる →</a></div><p id="guide-parts"></p><div class="guide-writing" aria-hidden="true"></div></section>
+<section class="guide-step"><h3>3　理由を説明する</h3><p>どの部品が、何のために働いていた？ 模型で見たことを根拠に説明しよう。</p><div class="guide-writing" aria-hidden="true"></div></section>
+<section class="guide-step"><h3>4　別の道具でも考える</h3><p>似た働きをする道具はある？ 次に調べたいことを一つ考えよう。</p><div class="guide-writing" aria-hidden="true"></div></section>
+<p class="guide-safety"><strong>安全：</strong><span id="guide-safety"></span> 実物は分解・修理・通電せず、危険な道具は模型だけで観察してください。</p>
+<details class="guide-controls guide-answer"><summary>大人向け：答えと説明を見る</summary><p id="guide-answer"></p><p>言葉の表現が違っても、観察の根拠を説明できたら受け止めましょう。</p><h3>参照資料</h3><ul id="guide-sources"></ul><p class="guide-source-note">資料は既存教材の出典台帳に基づきます。専門家による最終確認済みという意味ではありません。</p></details>
+<div class="guide-print-answer"><h3>大人用・解答ガイド</h3><p id="guide-print-answer"></p><p>声かけ：どうしてそう思った？ 模型のどこを見て分かった？ 別の道具でも同じかな？</p></div><p class="guide-print-brand">しくみ解剖ミュージアム／まなびたね　<span id="guide-print-id"></span></p>
+</article>
+<div class="guide-choices guide-controls"><button id="guide-print-learner" type="button" class="guide-entry">児童用ワークを印刷</button><button id="guide-print-teacher" type="button" class="guide-entry guide-secondary">解答付きガイドを印刷</button><a id="guide-workbook" class="guide-entry guide-secondary">既存の観察ノート →</a><a id="guide-quiz" class="guide-entry guide-secondary">部品クイズ →</a></div>
+</section>
+<section class="guide-section guide-note"><h2>利用上の注意</h2><p>図と模型は学習用の一般化されたモデルです。実物の内部寸法や修理手順ではありません。学年・時間は目安で、正式な単元の全範囲や学習効果を保証しません。名前・学校・回答などの入力・送信はありません。印刷後に紙へ書き込めます。</p><p><a href="./#/settings">端末内の学習記録・設定へ</a> · <a href="./">ミュージアムへ戻る</a></p></section>
+</main>
+<footer class="guide-footer">しくみ解剖ミュージアム｜まなびたね</footer>
+</body>
+</html>

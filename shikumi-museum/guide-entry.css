@@ -1,0 +1,6 @@
+/* S58 classroom guide and accessible entry. The app's existing design is preserved. */
+.guide-entry{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:48px;padding:.7rem 1rem;border-radius:12px;border:2px solid #a86f19;background:#f5d18c;color:#172435!important;text-decoration:none;font:inherit;font-weight:750;text-align:center;cursor:pointer;line-height:1.45}
+.guide-entry:hover{background:#ffe3a9}.guide-entry:focus-visible,.guide-page :focus-visible{outline:3px solid #1569bc;outline-offset:3px}
+.guide-entry.guide-secondary{background:#fff;border-color:#677d90}.guide-entry.guide-secondary:hover{background:#e9f1f7}
+.guide-home-entry{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;margin:1rem 0}.guide-home-entry small{font-size:.95rem}
+.high .guide-entry{background:#fff;color:#000!important;border-color:#000}.high .guide-entry:focus-visible{outline-color:#155acf}
