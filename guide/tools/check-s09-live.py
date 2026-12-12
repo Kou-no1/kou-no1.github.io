@@ -1,4 +1,4 @@
-"""Verify the official S09 runtime against the exact approved RC82 inventory."""
+"""Verify the official S09 runtime against the exact approved RC83 inventory."""
 from pathlib import Path
 from urllib.request import Request,urlopen
 from urllib.parse import urljoin
@@ -14,32 +14,33 @@ def fetch(path):
         if r.status!=200 or not r.geturl().startswith(BASE):raise ValueError('Unexpected response '+r.geturl())
         return r.read()
 def sha(b):return hashlib.sha256(b).hexdigest()
-manifest=ROOT/'portal/_s09-rc82-sync.json'
+manifest=ROOT/'portal/_s09-rc83-sync.json'
 assert manifest.exists(),'missing verified release inventory'
 inv=json.loads(manifest.read_text(encoding='utf-8'))
-assert inv['version']=='1.0.0-rc.82' and inv['siteFiles']==179 and len(inv['files'])==179
+assert inv['version']=='1.0.0-rc.83' and inv['siteFiles']==185 and len(inv['files'])==185
 rows=inv['files']
 for attempt in range(24):
     try:
-        for name in ['index.html','core.mjs','sw.js']:
+        for name in ['index.html','core.mjs','sw.js','learning-pack.html','learning-pack-sample.html','learning-pack-model.mjs']:
             row=next(x for x in rows if x['path']==name)
-            assert sha(fetch(ID+'/'+name+'?publication-check=rc82'))==row['sha256'],name
+            assert sha(fetch(ID+'/'+name+'?publication-check=rc83'))==row['sha256'],name
         guide=fetch('guide/'+ID+'/').decode('utf-8')
         home=fetch('').decode('utf-8')
         learn=fetch('learn/').decode('utf-8')
         directory=fetch('guide/').decode('utf-8')
         assert 'data-material-id="'+ID+'"' in home and 'data-student-id="'+ID+'"' in learn
         assert 'https://manabitane.jp/guide/'+ID+'/' in directory
-        assert 'RC82' in guide and '旧版RC34' in guide
+        assert 'RC83' in guide and '旧版RC34' in guide and '販売準備中' in guide
+        assert 'learning-pack.html' in guide and 'learning-pack-sample.html' in guide
         break
     except Exception as e:
         print('Pending deployment or HTTP check',attempt+1,str(e),flush=True)
         if attempt==23:raise
         time.sleep(10)
 def check(row):
-    rel=row['path']; data=fetch(ID+'/'+rel+'?publication-check=rc82')
+    rel=row['path']; data=fetch(ID+'/'+rel+'?publication-check=rc83')
     assert len(data)==row['bytes'] and sha(data)==row['sha256'],rel
     return len(data)
 # .nojekyll controls Pages building and need not be publicly served.
 with ThreadPoolExecutor(max_workers=6) as pool:sizes=list(pool.map(check,[r for r in rows if r['path']!='.nojekyll']))
-print('PASS: public official S09 RC82; all '+str(len(sizes))+' served runtime files match the verified inventory; '+str(sum(sizes))+' bytes; catalog and guide routes match.')
+print('PASS: public official S09 RC83; all '+str(len(sizes))+' served runtime files match the verified inventory; '+str(sum(sizes))+' bytes; catalog and guide routes match.')
