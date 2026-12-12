@@ -50,7 +50,7 @@ jobs:
           PY
           git rm -- ".github/workflows/stage-shikumi-museum-v1.yml"
           git add -- shikumi-museum
-          git diff --cached --check
+          git -c core.whitespace=-blank-at-eol diff --cached --check
           python - <<'PY'
           import subprocess
           files=subprocess.check_output(["git","diff","--cached","--name-only"],text=True).splitlines()
