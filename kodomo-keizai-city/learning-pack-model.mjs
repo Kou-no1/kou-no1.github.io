@@ -22,7 +22,7 @@ export const PACK_TOPICS=Object.freeze([
  ['PLUS-04','まちの未来を考える','小5〜高校','city-map','city-free.html']
 ].map(row=>Object.freeze(row)));
 export const NOTE_ACCOUNT='manabitane_jp';
-export const PACK_REVISION='S09-PACK-01-RC83-official-qr';
+export const PACK_REVISION='S09-PACK-01-RC83-official-qr-r2';
 // Review fields are an operator's explicit checklist, not a network verification or purchase entitlement.
 export function purchaseInfo(product=PRODUCT){
  if(product.status!=='published'||!Number.isSafeInteger(product.price)||product.price<=0||typeof product.noteUrl!=='string'||!product.noteUrl)return null;

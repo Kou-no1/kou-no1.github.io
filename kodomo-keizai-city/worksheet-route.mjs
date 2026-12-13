@@ -30,7 +30,7 @@ const rows=[
  ['07','cycle','normal','街をめぐるお金','紙で7つの勘定を整理 → いつもの街で動きを観察 → 資金の合計を確かめる。'],
  ['08','story','bread-price','パンの値段を調べる','紙の資料を整理 → パンの値段が上がった理由を調査 → 数字を根拠に説明する。'],
  ['09','trade','import','海外から商品を仕入れる','紙で為替と代金を予想 → 同じ条件にそろえて輸入を試す → 結果を比較する。'],
- ['10','story','empty-shelf','品不足の理由を調べる','紙の資料で予想 → お店の棚が空っぽの調査に挑戦 → 似た仕組みを説明する。紙には別の架空資料も含まれます。']
+ ['10','story','empty-shelf','品不足の理由を調べる','紙の資料で予想 → お店の棚が空っぽの調査に挑戦 → 紙とアプリの資料を比べ、不足する数と理由を説明する。']
 ];
 export const WORKSHEETS=Object.freeze(rows.map(([number,mode,contentId,label,activity])=>{
  const [key,field,start,resume,get,art]=modes[mode],lesson=get(contentId);

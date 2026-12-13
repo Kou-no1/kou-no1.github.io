@@ -81,7 +81,7 @@
       ],
       "publishedOn": "2026-12-11",
       "updatedOn": "2026-12-13",
-      "changeSummary": "RC85：無料見本と全14ワークの教材紹介を維持し、販売設定を分離。最新の販売状況・価格・購入方法は教材紹介ページで案内。",
+      "changeSummary": "RC86：全14ワークのアプリ対応を確認し、改訂教材R2の添付識別子に対応。無料見本・学習機能・最新の販売案内を維持。",
       "seasonalFeature": null,
       "recommended": true,
       "status": "published",
@@ -96,16 +96,16 @@
           "url": "https://manabitane.jp/kodomo-keizai-city/learning-pack-sample.html"
         },
         {
-          "label": "検証済みRC85のソースと無料教材",
-          "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/133e5547841da9b29fc9f8186acad55b143695df"
+          "label": "検証済みRC86のソースと無料教材",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/9f1605692aa4cb4fa90f43e444986ed2d581915b"
         },
         {
           "label": "学習内容・モデルの限界・参考資料",
           "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/04b3456dc7601edcfa3c1b141ad4634dcc9a86bd/docs/CONTENT.md"
         },
         {
-          "label": "RC85技術検証（全9ジョブ合格）",
-          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/49061867884"
+          "label": "RC86技術検証（全9ジョブ合格）",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/49077111964"
         },
         {
           "label": "家庭での10〜15分の活動案",
@@ -120,8 +120,8 @@
           "url": "https://manabitane.jp/kodomo-keizai-city/teacher.html"
         },
         {
-          "label": "RC85配布検証（187ファイル）",
-          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/49061867884/artifacts/16653998019"
+          "label": "RC86配布検証（187ファイル）",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/49077111964/artifacts/16660444289"
         },
         {
           "label": "学年別ストーリーと授業準備",
