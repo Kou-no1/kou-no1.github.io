@@ -81,7 +81,7 @@
       ],
       "publishedOn": "2026-12-11",
       "updatedOn": "2026-12-13",
-      "changeSummary": "RC87：第2弾「こども店長・お店経営実践BOOK」の紹介と2ページの無料見本を追加。第1弾・第2弾とも販売は準備中。",
+      "changeSummary": "RC88：第3弾「みんなでつくる街・経済探究授業BOX」の紹介と無料見本を追加。3商品の最新販売状況は各教材ページで案内。",
       "seasonalFeature": null,
       "recommended": true,
       "status": "published",
@@ -104,16 +104,24 @@
           "url": "https://manabitane.jp/kodomo-keizai-city/shop-pack-sample.html"
         },
         {
-          "label": "検証済みRC87のソースと無料教材",
-          "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/3c2eb8572a3a5d98738c15491f07607c3f7cafe0"
+          "label": "第3弾・経済探究授業BOX紹介",
+          "url": "https://manabitane.jp/kodomo-keizai-city/class-pack.html"
+        },
+        {
+          "label": "第3弾無料見本（A4・2ページ）",
+          "url": "https://manabitane.jp/kodomo-keizai-city/class-pack-sample.html"
+        },
+        {
+          "label": "検証済みRC88のソースと無料教材",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/7bcad7f313807f8c1d10e753af90e7426cefb3d2"
         },
         {
           "label": "学習内容・モデルの限界・参考資料",
           "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/04b3456dc7601edcfa3c1b141ad4634dcc9a86bd/docs/CONTENT.md"
         },
         {
-          "label": "RC87技術検証（全9ジョブ合格）",
-          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/49083956401"
+          "label": "RC88技術検証（全9ジョブ合格）",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/49086155772"
         },
         {
           "label": "家庭での10〜15分の活動案",
@@ -128,8 +136,8 @@
           "url": "https://manabitane.jp/kodomo-keizai-city/teacher.html"
         },
         {
-          "label": "RC87配布検証（192ファイル）",
-          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/49083956401/artifacts/16663362076"
+          "label": "RC88配布検証（197ファイル）",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/49086155772/artifacts/16664861309"
         },
         {
           "label": "学年別ストーリーと授業準備",
