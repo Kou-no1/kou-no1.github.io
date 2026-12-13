@@ -271,21 +271,19 @@ strong {
 .hero {
   position: relative;
   isolation: isolate;
-  background: var(--navy);
+  background: linear-gradient(90deg, #031938ea 0%, #072656c9 34%, transparent 73%),
+    var(--navy) url("assets/horizon.webp") center / cover no-repeat;
   color: #fff;
   min-height: 560px;
   overflow: hidden;
 }
 .hero-art {
   position: absolute;
-  inset: 0;
+  inset: 50% max(10%, calc(50% - 490px)) auto auto;
+  transform: translateY(-50%);
+  width: min(34%, 384px);
+  height: auto;
   z-index: -1;
-}
-.hero-art img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
 }
 .hero-inner {
   padding-block: 58px 54px;
@@ -988,9 +986,6 @@ dialog::backdrop {
   display: none;
 }
 @media (min-width: 1600px) {
-  .hero-art img {
-    object-fit: contain;
-  }
   .hero {
     min-height: 580px;
   }
@@ -1015,12 +1010,8 @@ dialog::backdrop {
     max-width: 570px;
   }
   .hero-art {
-    inset: 50px 20px auto auto;
-    width: 440px;
-    height: 440px;
-  }
-  .hero-art img {
-    object-fit: contain;
+    right: 6%;
+    width: 37%;
   }
   .feature-layout,
   .mode-panel,
@@ -1058,9 +1049,7 @@ dialog::backdrop {
     min-height: 540px;
   }
   .hero-art {
-    inset: 150px 0 auto auto;
-    width: 320px;
-    height: 320px;
+    right: 3%;
   }
   .intro-strip-inner {
     font-size: 12px;
@@ -1170,10 +1159,12 @@ dialog::backdrop {
     flex-basis: 16px;
   }
   .hero {
-    min-height: 562px;
+    background: linear-gradient(180deg, #041638c9 0%, #052353bd 64%, transparent 83%),
+      var(--navy) url("assets/horizon.webp") 87% center / cover no-repeat;
+    min-height: 0;
   }
   .hero-inner {
-    padding-block: 30px;
+    padding-block: 26px 214px;
   }
   .hero-copy {
     max-width: none;
@@ -1202,21 +1193,17 @@ dialog::backdrop {
     padding: 12px 22px;
   }
   .hero-note {
-    font-size: 10px;
+    font-size: 12px;
+    color: white;
     margin-top: 12px;
   }
   .hero-note span {
     margin-inline: 2px;
   }
   .hero-art {
-    opacity: 1;
-    inset: auto 10px -28px auto;
-    width: 244px;
-    height: 244px;
-    z-index: -1;
-  }
-  .hero-art img {
-    object-fit: contain;
+    inset: auto auto 6px 10%;
+    width: 198px;
+    transform: none;
   }
   .intro-strip-inner {
     min-height: 116px;
@@ -1522,13 +1509,6 @@ dialog::backdrop {
   }
   .hero-message {
     font-size: 22px;
-  }
-  .hero {
-    min-height: 562px;
-  }
-  .hero-art {
-    width: 228px;
-    height: 228px;
   }
   .button-small {
     padding-inline: 9px;
