@@ -1,4 +1,4 @@
-"""Verify the official S09 runtime against the exact approved RC86 inventory."""
+"""Verify the official S09 runtime against the exact approved RC87 inventory."""
 from pathlib import Path
 from urllib.request import Request,urlopen
 from urllib.parse import urljoin
@@ -14,35 +14,37 @@ def fetch(path):
         if r.status!=200 or not r.geturl().startswith(BASE):raise ValueError('Unexpected response '+r.geturl())
         return r.read()
 def sha(b):return hashlib.sha256(b).hexdigest()
-manifest=ROOT/'portal/_s09-rc86-sync.json'
+manifest=ROOT/'portal/_s09-rc87-sync.json'
 assert manifest.exists(),'missing verified release inventory'
 inv=json.loads(manifest.read_text(encoding='utf-8'))
-assert inv['version']=='1.0.0-rc.86' and inv['siteFiles']==187 and len(inv['files'])==187
+assert inv['version']=='1.0.0-rc.87' and inv['siteFiles']==192 and len(inv['files'])==192
 rows=inv['files']
 for attempt in range(24):
     try:
-        for name in ['index.html','core.mjs','sw.js','learning-pack.html','learning-pack-sample.html','learning-pack-model.mjs','learning-pack-sale-config.mjs','assets/pack-w01-qr.svg']:
+        for name in ['index.html','core.mjs','sw.js','learning-pack.html','learning-pack-sample.html','learning-pack-model.mjs','learning-pack-sale-config.mjs','assets/pack-w01-qr.svg','shop-pack.html','shop-pack-model.mjs','shop-pack-sample.html']:
             row=next(x for x in rows if x['path']==name)
-            assert sha(fetch(ID+'/'+name+'?publication-check=rc86'))==row['sha256'],name
+            assert sha(fetch(ID+'/'+name+'?publication-check=rc87'))==row['sha256'],name
         guide=fetch('guide/'+ID+'/').decode('utf-8')
         home=fetch('').decode('utf-8')
         learn=fetch('learn/').decode('utf-8')
         directory=fetch('guide/').decode('utf-8')
         assert 'data-material-id="'+ID+'"' in home and 'data-student-id="'+ID+'"' in learn
         assert 'https://manabitane.jp/guide/'+ID+'/' in directory
-        assert 'RC86' in guide and '旧版RC34' in guide and '最新の販売状況・価格・購入方法は教材紹介ページで確認してください。' in guide,'guide sale-status source missing'
+        assert 'RC87' in guide and '旧版RC34' in guide and '最新の販売状況・価格・購入方法は教材紹介ページで確認してください。' in guide,'guide sale-status source missing'
         assert 'id="s09-learning-pack"' in guide,'official guide pack CTA section missing'
         assert 'href="https://manabitane.jp/kodomo-keizai-city/learning-pack.html"' in guide,'official guide pack link missing'
         assert 'href="https://manabitane.jp/kodomo-keizai-city/learning-pack-sample.html"' in guide,'official guide sample link missing'
+        assert 'href="https://manabitane.jp/kodomo-keizai-city/shop-pack.html"' in guide,'second pack link missing'
+        assert 'href="https://manabitane.jp/kodomo-keizai-city/shop-pack-sample.html"' in guide,'second sample link missing'
         break
     except Exception as e:
         print('Pending deployment or HTTP check',attempt+1,str(e),flush=True)
         if attempt==23:raise
         time.sleep(10)
 def check(row):
-    rel=row['path']; data=fetch(ID+'/'+rel+'?publication-check=rc86')
+    rel=row['path']; data=fetch(ID+'/'+rel+'?publication-check=rc87')
     assert len(data)==row['bytes'] and sha(data)==row['sha256'],rel
     return len(data)
 # .nojekyll controls Pages building and need not be publicly served.
 with ThreadPoolExecutor(max_workers=6) as pool:sizes=list(pool.map(check,[r for r in rows if r['path']!='.nojekyll']))
-print('PASS: public official S09 RC86; all '+str(len(sizes))+' served runtime files match the verified inventory; '+str(sum(sizes))+' bytes; catalog and guide routes match.')
+print('PASS: public official S09 RC87; all '+str(len(sizes))+' served runtime files match the verified inventory; '+str(sum(sizes))+' bytes; catalog and guide routes match.')
