@@ -24,10 +24,10 @@ export const PACK_TOPICS=Object.freeze([
 export const NOTE_ACCOUNT='manabitane_jp';
 export const PACK_REVISION='S09-PACK-01-RC83-official-qr-r2';
 // Review fields are an operator's explicit checklist, not a network verification or purchase entitlement.
-export function purchaseInfo(product=PRODUCT){
+export function purchaseInfo(product=PRODUCT,expectedRevision=PACK_REVISION){
  if(product.status!=='published'||!Number.isSafeInteger(product.price)||product.price<=0||typeof product.noteUrl!=='string'||!product.noteUrl)return null;
  const review=product.publicationReview;
- if(!review||review.articleConfirmed!==true||review.priceConfirmed!==true||review.paidAttachmentConfirmed!==true||review.attachmentRevision!==PACK_REVISION)return null;
+ if(!review||review.articleConfirmed!==true||review.priceConfirmed!==true||review.paidAttachmentConfirmed!==true||review.attachmentRevision!==expectedRevision)return null;
  if(typeof review.checkedOn!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(review.checkedOn))return null;
  const day=new Date(review.checkedOn+'T00:00:00Z');
  if(!Number.isFinite(day.getTime())||day.toISOString().slice(0,10)!==review.checkedOn)return null;

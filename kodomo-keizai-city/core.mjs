@@ -7,7 +7,7 @@ import {bankFresh,validateBankSave} from './bank.mjs';
 import {shopFresh,validateShopSave} from './shop.mjs';
 import {marketFresh,validateMarketSave} from './shopping.mjs';
 // S09: a deterministic, fictional, closed 100-coin teaching model.
-export const VERSION = '1.0.0-rc.88';
+export const VERSION = '1.0.0-rc.89';
 export const STORAGE_KEY = 'manabitane.s09.economy-city.v1';
 export const ACCOUNTS = Object.freeze({home:'家計',shop:'お店',city:'行政',outside:'街の外・サービス提供者'});
 export const START = Object.freeze({home:50,shop:35,city:15,outside:0});

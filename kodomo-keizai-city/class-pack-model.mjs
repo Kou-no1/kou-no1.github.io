@@ -1,7 +1,8 @@
 // Third product. The free sample uses actual cycle transactions, not the paid answers.
 import {CYCLE_START,CYCLE_NAMES,cycleDefault,cycleReplay} from './cycle.mjs';
-import {purchaseInfo,PACK_REVISION} from './learning-pack-model.mjs';
-export const CLASS_PACK=Object.freeze({id:'S09-PACK-03',title:'みんなでつくる街・経済探究授業BOX',worksheets:8,pages:21,revision:'S09-PACK-03-R1',status:'preparing',price:null,noteUrl:'',publicationReview:null});
+import {purchaseInfo} from './learning-pack-model.mjs';
+import {saleConfigFor} from './learning-pack-sale-config.mjs';
+export const CLASS_PACK=Object.freeze({id:'S09-PACK-03',title:'みんなでつくる街・経済探究授業BOX',worksheets:8,pages:21,revision:'S09-PACK-03-R1',...saleConfigFor('S09-PACK-03')});
 export const CLASS_TOPICS=Object.freeze([
  ['C01','街の7つの役割','開始現金と役割を確かめる。'],
  ['C02','1日目の取引を追おう','紙コインを使って取引を体験する。'],
@@ -23,5 +24,5 @@ export function classSample(){
 }
 export function classPurchaseInfo(product=CLASS_PACK){
  if(product?.publicationReview?.attachmentRevision!==CLASS_PACK.revision)return null;
- return purchaseInfo({...product,publicationReview:{...product.publicationReview,attachmentRevision:PACK_REVISION}});
+ return purchaseInfo(product,CLASS_PACK.revision);
 }

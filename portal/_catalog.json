@@ -81,7 +81,7 @@
       ],
       "publishedOn": "2026-12-11",
       "updatedOn": "2026-12-13",
-      "changeSummary": "RC88：第3弾「みんなでつくる街・経済探究授業BOX」の紹介と無料見本を追加。3商品の最新販売状況は各教材ページで案内。",
+      "changeSummary": "RC89：3商品の販売設定を一元化し、記事URLや添付版の取り違えを防止。最新販売状況は各教材ページで案内。",
       "seasonalFeature": null,
       "recommended": true,
       "status": "published",
@@ -112,16 +112,16 @@
           "url": "https://manabitane.jp/kodomo-keizai-city/class-pack-sample.html"
         },
         {
-          "label": "検証済みRC88のソースと無料教材",
-          "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/7bcad7f313807f8c1d10e753af90e7426cefb3d2"
+          "label": "検証済みRC89のソースと無料教材",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/16f5228b2ee2b87f57e3f32d56fc007fe854cfab"
         },
         {
           "label": "学習内容・モデルの限界・参考資料",
           "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/04b3456dc7601edcfa3c1b141ad4634dcc9a86bd/docs/CONTENT.md"
         },
         {
-          "label": "RC88技術検証（全9ジョブ合格）",
-          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/49086155772"
+          "label": "RC89技術検証（全9ジョブ合格）",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/49092181853"
         },
         {
           "label": "家庭での10〜15分の活動案",
@@ -136,8 +136,8 @@
           "url": "https://manabitane.jp/kodomo-keizai-city/teacher.html"
         },
         {
-          "label": "RC88配布検証（197ファイル）",
-          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/49086155772/artifacts/16664861309"
+          "label": "RC89配布検証（197ファイル）",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/49092181853/artifacts/16666998312"
         },
         {
           "label": "学年別ストーリーと授業準備",

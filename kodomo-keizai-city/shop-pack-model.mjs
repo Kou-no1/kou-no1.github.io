@@ -1,7 +1,8 @@
 // Public product introduction; no paid workbook or paid answer data.
 import {shopReplay} from './shop.mjs';
-import {purchaseInfo,PACK_REVISION} from './learning-pack-model.mjs';
-export const SHOP_PACK=Object.freeze({id:'S09-PACK-02',title:'こども店長・お店経営実践BOOK',worksheets:10,pages:19,revision:'S09-PACK-02-R1',status:'preparing',price:null,noteUrl:'',publicationReview:null});
+import {purchaseInfo} from './learning-pack-model.mjs';
+import {saleConfigFor} from './learning-pack-sale-config.mjs';
+export const SHOP_PACK=Object.freeze({id:'S09-PACK-02',title:'こども店長・お店経営実践BOOK',worksheets:10,pages:19,revision:'S09-PACK-02-R1',...saleConfigFor('S09-PACK-02')});
 export const SHOP_TOPICS=Object.freeze([
  ['M01','仕入れる数を決めよう','同じ値段で、仕入れ数を比べる。'],
  ['M02','値段を変えるとどうなる？','値付けによる売上と利益の違い。'],
@@ -22,5 +23,5 @@ export function shopSample(){
 // Validate independently. Never inherit the first product's sale configuration.
 export function shopPurchaseInfo(product=SHOP_PACK){
  if(product?.publicationReview?.attachmentRevision!==SHOP_PACK.revision)return null;
- return purchaseInfo({...product,publicationReview:{...product.publicationReview,attachmentRevision:PACK_REVISION}});
+ return purchaseInfo(product,SHOP_PACK.revision);
 }
