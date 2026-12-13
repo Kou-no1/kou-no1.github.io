@@ -1,0 +1,64 @@
+name: Stage verified S09 RC90 and unified sale status
+on:
+  push:
+    branches: [publish/s09-rc90-catalog-rebase-20261213]
+    paths: ['.github/workflows/stage-s09-rc90-sync.yml']
+permissions:
+  contents: write
+jobs:
+  stage:
+    if: github.ref == 'refs/heads/publish/s09-rc90-catalog-rebase-20261213'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild and compare exact verified RC90 inventory (three-product configuration pin)
+        run: |
+          git clone --no-checkout https://github.com/Kou-no1/kodomo-keizai-city.git "$RUNNER_TEMP/s09-src"
+          git -C "$RUNNER_TEMP/s09-src" checkout --detach 543ed56504c5e0eac5dc66bd6772707a7e82db13
+          python "$RUNNER_TEMP/s09-src/scripts/package-candidate.py" --output "$RUNNER_TEMP/s09-pack"
+          python guide/tools/stage-s09-rc90.py "$RUNNER_TEMP/s09-pack"
+      - name: Build catalog and verify all unrelated entries unchanged
+        run: |
+          python portal/build.py
+          node guide/build.mjs
+          node guide/build.mjs --check
+          git diff --check
+          python - <<'PY'
+          import json,subprocess,pathlib
+          for name in ['portal/_catalog.json','guide/_guide-content.json','guide/_illustrated-steps.json']:
+              a=json.loads(subprocess.check_output(['git','show','6673bee4ea6ff5b2c2d6ad21c40a01dab2bd6806:'+name],text=True))
+              b=json.loads(pathlib.Path(name).read_text())
+              assert {k:v for k,v in a.items() if k!='items'}=={k:v for k,v in b.items() if k!='items'}
+              if isinstance(a['items'],list):
+                  assert [x['id'] for x in a['items']]==[x['id'] for x in b['items']]
+                  assert [x for x in a['items'] if x['id']!='kodomo-keizai-city']==[x for x in b['items'] if x['id']!='kodomo-keizai-city']
+              else:
+                  assert {k:v for k,v in a['items'].items() if k!='kodomo-keizai-city'}=={k:v for k,v in b['items'].items() if k!='kodomo-keizai-city'}
+          diff=subprocess.check_output(['git','diff','--name-only'],text=True).splitlines()
+          allowed={'portal/_catalog.json','portal/demo-media.json','guide/_guide-content.json','guide/kodomo-keizai-city/index.html','guide/index.html','guide/sitemap.xml','index.html','learn/index.html','sitemap.xml'}
+          assert all(p.startswith('kodomo-keizai-city/') or p in allowed for p in diff),diff
+          PY
+      - name: Test official subpath, sale config, three-page print and offline save
+        run: |
+          python -m pip install playwright==1.57.0
+          google-chrome --version
+          python guide/tools/test-s09-rc90-sync.py
+      - name: Commit validated sync only to staging branch
+        run: |
+          test "$GITHUB_REF" = refs/heads/publish/s09-rc90-catalog-rebase-20261213
+          git rm -- .github/workflows/stage-s09-rc90-sync.yml
+          git add -A -- kodomo-keizai-city portal/_catalog.json portal/_s09-rc90-sync.json portal/demo-media.json guide/_guide-content.json guide/kodomo-keizai-city/index.html guide/index.html guide/sitemap.xml index.html learn/index.html sitemap.xml
+          git diff --cached --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync official S09 to verified RC90 unified sale configuration"
+          git push origin HEAD:refs/heads/publish/s09-rc90-catalog-rebase-20261213
