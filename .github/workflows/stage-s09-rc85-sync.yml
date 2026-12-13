@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Rebuild and compare exact verified RC85 inventory
+      - name: Rebuild and compare exact verified RC85 inventory (fixed source pin)
         run: |
           git clone --no-checkout https://github.com/Kou-no1/kodomo-keizai-city.git "$RUNNER_TEMP/s09-src"
           git -C "$RUNNER_TEMP/s09-src" checkout --detach 133e5547841da9b29fc9f8186acad55b143695df

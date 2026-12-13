@@ -3,7 +3,7 @@ import hashlib,json,shutil,sys
 from pathlib import Path
 ROOT=Path.cwd()
 ID='kodomo-keizai-city'
-SOURCE='133e5547841da9b29fc9f8187acad55b143695df'
+SOURCE='133e5547841da9b29fc9f8186acad55b143695df'
 INVENTORY_SHA='7c824a1065ae2a4489b0257520ed92cd14bebbf72325e2a9380c447c4d5b20f4'
 pack=Path(sys.argv[1]).resolve()
 def sha(b):return hashlib.sha256(b).hexdigest()
