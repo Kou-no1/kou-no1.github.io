@@ -6,7 +6,7 @@ on:
       - 'kodomo-keizai-city/**'
       - 'guide/kodomo-keizai-city/**'
       - 'guide/tools/check-s09-live.py'
-      - 'portal/_s09-rc88-sync.json'
+      - 'portal/_s09-rc89-sync.json'
   workflow_dispatch:
 permissions:
   contents: read
