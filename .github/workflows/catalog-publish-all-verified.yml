@@ -1,0 +1,64 @@
+name: Verify official catalog all verified releases
+on:
+  push:
+    branches: [catalog/publish-all-verified-20261213]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  stage:
+    if: github.ref == 'refs/heads/catalog/publish-all-verified-20261213'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify live source and stage approved entries
+        run: |
+          python -m pip install playwright==1.51.0
+          google-chrome --version
+          python portal/tools/stage-publish-all-verified.py
+      - name: Build and verify portal and guides
+        run: |
+          python portal/build.py
+          node guide/build.mjs
+          node guide/build.mjs --check
+          git diff --check
+          python - <<'PY'
+          import json,subprocess,pathlib
+          root=pathlib.Path('.')
+          def old(p):return json.loads(subprocess.check_output(['git','show','HEAD:'+p],text=True))
+          def new(p):return json.loads((root/p).read_text())
+          p='portal/_catalog.json';a=old(p);b=new(p)
+          report=new('portal/_publish-all-verified-result-20261213.json')
+          changes={x['id'] for x in report['updates']};added={x['id'] for x in report['new']}
+          assert changes <= {'denki-no-hoshi','detective-science'} and added <= {'inochi-no-chizu','karada-daibouken','tsukumogami-tankentai'}
+          assert changes or added
+          assert len(b['items'])==len(a['items'])+len(added)
+          assert [x['id'] for x in b['items'] if x['id'] not in added]==[x['id'] for x in a['items']]
+          assert {x['id']:x for x in b['items'] if x['id'] not in changes|added}=={x['id']:x for x in a['items'] if x['id'] not in changes}
+          assert {k:v for k,v in a.items() if k!='items'}=={k:v for k,v in b.items() if k!='items'}
+          for p in ['guide/_guide-content.json','guide/_benefits.json']:
+              a,b=old(p),new(p)
+              assert {k:v for k,v in a['items'].items() if k not in changes}=={k:v for k,v in b['items'].items() if k not in changes|added}
+          for id in added|changes:
+              assert f'data-material-id="{id}"' in (root/'index.html').read_text()
+              assert f'data-student-id="{id}"' in (root/'learn/index.html').read_text()
+              assert (root/'guide'/id/'index.html').is_file()
+          PY
+      - name: Check existing guide and hero regressions
+        run: |
+          python guide/tools/test-benefit-guides.py --out catalog-sync-qa/guides
+          python portal/tools/check-hero-video.py
+      - name: Commit only validated catalog outputs
+        run: |
+          test "$GITHUB_REF" = refs/heads/catalog/publish-all-verified-20261213
+          git rm -- .github/workflows/catalog-publish-all-verified.yml portal/tools/stage-publish-all-verified.py
+          git add -- portal/_catalog.json portal/demo-media.json portal/_publish-all-verified-result-20261213.json guide/_guide-content.json guide/_benefits.json guide/index.html guide/sitemap.xml index.html learn/index.html sitemap.xml
+          for id in inochi-no-chizu karada-daibouken tsukumogami-tankentai; do
+            if [ -f "guide/$id/index.html" ]; then git add -- "guide/$id/index.html" "portal/assets/catalog-sync/$id."*; fi
+          done
+          git add -- guide/detective-science/index.html guide/denki-no-hoshi/index.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync verified public releases and preserve existing catalog"
+          git push origin HEAD:refs/heads/catalog/publish-all-verified-20261213

@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "base": "bffd2665f63055f2e89ffc3a920c58f200d7c153",
+  "newItems": [
+    {
+      "id": "inochi-no-chizu",
+      "name": "いのちの地図",
+      "repo": "inochi-no-chizu",
+      "version": "7e2847176adb118c29d33bf824e5bcb715b0aa35",
+      "run": null,
+      "appUrl": "https://manabitane-inochi-no-chizu.shv1yyyyyyyyyyyyy.chatgpt.site/",
+      "icon": "icon.svg",
+      "publishedOn": "2026-12-12",
+      "updatedOn": null,
+      "changeSummary": "v0.21.0：図鑑200項目・出典付き写真77項目と写真の比較研究室を公開。",
+      "description": "日本固有の絶滅危惧種などを、図鑑・地域・すみかから調べる自然史教材。出典付き写真の観察や比較、探究手帳で学べます。",
+      "subjects": [
+        "理科",
+        "社会"
+      ],
+      "grades": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeLabel": "幼児・小1〜6・中学・高校（発展）",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "aliases": [
+        "いのち",
+        "生き物",
+        "絶滅危惧種",
+        "固有種",
+        "図鑑",
+        "自然",
+        "環境",
+        "危険生物"
+      ],
+      "student": {
+        "stages": [
+          "early",
+          "lower",
+          "middle",
+          "upper",
+          "junior",
+          "senior"
+        ],
+        "description": "生き物の写真を観察し、すみかや体の特徴を調べよう。",
+        "uses": {
+          "early": "おうちの人と写真を見て生き物を探そう。",
+          "lower": "すみかや地域から気になる生き物を選ぼう。",
+          "middle": "写真から体の特徴を見つけよう。",
+          "upper": "2枚の写真を見比べて気づきを記録しよう。",
+          "junior": "測定方法や資料の条件をそろえて比較しよう。",
+          "senior": "出典を確かめ、根拠と予想を分けて保全を考えよう。"
+        }
+      },
+      "steps": [
+        "生き物を探す｜ホームの探検・図鑑から、地域やすみかを選んで生き物を見つけます。",
+        "写真を観察する｜写真のある項目を選び、体の特徴や撮影状況、出典を確かめます。",
+        "比べて記録する｜写真の比較研究室で2項目を選び、違いや共通点をメモします。"
+      ],
+      "tip": "実際の動物や植物を採集せず、写真や公開資料を使って観察しましょう。",
+      "caution": "地図は収録状況の概略で、詳細な生息位置や個体数ではありません。写真の表示倍率は実物の大きさを表しません。危険生物に触れず、出典・評価年を確認してください。科学的な独立監修・実機確認は未完了です。",
+      "benefit": {
+        "headline": "写真から生き物の特徴と環境のつながりを考える。",
+        "pain": "名前を覚えるだけでは、生き物の体やすみかの違いが分からない。",
+        "values": [
+          [
+            "地域から探す",
+            "図鑑と地図で生き物やすみかを調べる。"
+          ],
+          [
+            "写真で比べる",
+            "出典付き写真を2枚並べて特徴を観察する。"
+          ],
+          [
+            "気づきを記録",
+            "分かったこと・疑問を探究手帳や比較メモに残す。"
+          ]
+        ],
+        "scenes": [
+          [
+            "家庭",
+            "気になる生き物を一つ選んで写真を観察する。"
+          ],
+          [
+            "授業",
+            "2種類を比べて共通点と違いを話し合う。"
+          ]
+        ],
+        "outcome": "写真で確認できた特徴と、自分の予想を区別して説明する。",
+        "cta": "生き物を探してみる"
+      },
+      "guideUrl": "https://manabitane.jp/guide/inochi-no-chizu/",
+      "titleMatch": "いのちの地図",
+      "iconSource": "https://raw.githubusercontent.com/Kou-no1/inochi-no-chizu/7e2847176adb118c29d33bf824e5bcb715b0aa35/icon.svg",
+      "publicSource": "https://github.com/Kou-no1/inochi-no-chizu/blob/7e2847176adb118c29d33bf824e5bcb715b0aa35/index.html",
+      "build": "sites",
+      "runtimeFiles": [
+        "app.mjs",
+        "home-guide.mjs",
+        "photo-comparison.mjs",
+        "data.mjs",
+        "style.css",
+        "sw.js",
+        "manifest.webmanifest"
+      ],
+      "versionText": "公開版 v0.21.0"
+    },
+    {
+      "id": "karada-daibouken",
+      "name": "からだ大探検",
+      "version": "543d24b56ce9ed888c29cb069e3bbce830dde462",
+      "run": 48970427982,
+      "titleMatch": "からだ大探検",
+      "runtimeFiles": [
+        "src/content.js",
+        "src/engine.js",
+        "src/app.js",
+        "sw.js"
+      ],
+      "description": "食べ物や血液の旅を通して、消化・呼吸・循環など体のつながりを調べる人体学習アプリ。図鑑、操作模型、映像、クイズ、観察ワークで学べます。",
+      "changeSummary": "v1.0.0公開版。食べ物の旅7地点・血液の旅12地点、7つの学習コースと人体博物館。",
+      "subjects": [
+        "理科"
+      ],
+      "grades": [
+        6
+      ],
+      "gradeLabel": "小6・中学（発展）・家庭での観察",
+      "aliases": [
+        "からだ大冒険",
+        "人体",
+        "消化",
+        "血液",
+        "呼吸",
+        "循環",
+        "骨格",
+        "筋肉",
+        "細胞",
+        "人体図鑑"
+      ],
+      "student": {
+        "stages": [
+          "upper",
+          "junior"
+        ],
+        "description": "食べ物や血液が体の中をどう進むか、旅をしながら調べよう。",
+        "uses": {
+          "upper": "食べ物と血液の通り道を予想し、観察して組み立てよう。",
+          "junior": "器官の働きと細胞への酸素・養分のつながりを説明しよう。"
+        }
+      },
+      "steps": [
+        "旅を選ぶ｜食べ物の旅や血液の旅を選びます。",
+        "予想して観察する｜通り道を予想し、図鑑や模型で器官の働きを調べます。",
+        "つながりを説明する｜通り道を組み立て、クイズや観察ワークで振り返ります。"
+      ],
+      "tip": "小6理科では予想と観察結果を分け、体の器官がどうつながるか話し合いましょう。",
+      "caution": "学習用の模式表現です。実物の大きさ・速度の測定や、医療・診断には使えません。学習記録は端末内に保存されます。",
+      "benefit": {
+        "headline": "体の中を旅して、器官のつながりを見つけよう。",
+        "pain": "器官の名前だけを覚えても、食べ物や血液の通り道を説明しにくい。",
+        "values": [
+          [
+            "予想する",
+            "体の中の通り道を自分で考える。"
+          ],
+          [
+            "観察する",
+            "図鑑・操作模型・映像で器官の働きを調べる。"
+          ],
+          [
+            "説明する",
+            "通り道を組み立て直し、理由を言葉にする。"
+          ]
+        ],
+        "scenes": [
+          [
+            "家庭",
+            "食べ物がどこへ行くのか一緒に予想する。"
+          ],
+          [
+            "授業",
+            "消化や循環の学習で、予想と観察結果を比較する。"
+          ]
+        ],
+        "outcome": "器官の働きと、食べ物や血液の通り道を自分の言葉で説明する。",
+        "cta": "体の中を探検する"
+      },
+      "appUrl": "https://manabitane.jp/karada-daibouken/",
+      "guideUrl": "https://manabitane.jp/guide/karada-daibouken/",
+      "repo": "karada-daibouken",
+      "icon": "assets/icon-192.png",
+      "iconSource": "https://raw.githubusercontent.com/Kou-no1/karada-daibouken/543d24b56ce9ed888c29cb069e3bbce830dde462/assets/icon-192.png",
+      "publicSource": "https://github.com/Kou-no1/karada-daibouken/blob/543d24b56ce9ed888c29cb069e3bbce830dde462/README.md",
+      "publishedOn": "2026-12-12",
+      "updatedOn": null,
+      "audiences": [
+        "家庭",
+        "授業"
+      ]
+    },
+    {
+      "id": "tsukumogami-tankentai",
+      "name": "つくもがみ探検隊",
+      "version": "dc212aebf101aac0e96dfddf1b644628a3ca8036",
+      "run": 48972108651,
+      "titleMatch": "つくもがみ探検隊",
+      "runtimeFiles": [
+        "sw.js",
+        "learning-path.js",
+        "missions.js"
+      ],
+      "description": "妖怪たちの記憶を取り戻す物語を通して、昔の道具の名前・使い方・暮らしの変化を調べる学習アドベンチャー。探索、観察、操作模型、図鑑で学べます。",
+      "changeSummary": "公開試用版 v1.0.0-rc.120。全四章・終章、24の道具の記憶、136画像、授業・印刷教材。",
+      "subjects": [
+        "社会"
+      ],
+      "grades": [
+        3
+      ],
+      "gradeLabel": "小3の昔の道具・家庭での探究",
+      "aliases": [
+        "付喪神",
+        "つくもがみ",
+        "妖怪",
+        "昔の道具",
+        "昔のくらし",
+        "暮らしの変化",
+        "社会科"
+      ],
+      "student": {
+        "stages": [
+          "middle",
+          "upper"
+        ],
+        "description": "妖怪の記憶を集めながら、昔の道具の使い方や暮らしを調べよう。",
+        "uses": {
+          "middle": "昔の道具の絵を観察して、何に使ったか考えよう。",
+          "upper": "昔と今の道具を比べ、暮らしの変化を説明しよう。"
+        }
+      },
+      "steps": [
+        "冒険を始める｜章を選び、絵の中の手がかりを探します。",
+        "道具を調べる｜正体や使い方を推理し、図鑑や操作模型で確かめます。",
+        "記憶を振り返る｜資料館や学びの工房で道具の変化を比べます。"
+      ],
+      "tip": "小3社会の昔の道具の学習では、実物資料や写真と比べ、道具が変わった理由を話し合いましょう。",
+      "caution": "妖怪の名前と物語は創作です。絵と操作模型は学習用の表現であり、実物の操作手順や史実そのものではありません。",
+      "benefit": {
+        "headline": "妖怪の記憶を集めながら、昔の暮らしを発見する。",
+        "pain": "昔の道具を写真や名前だけで覚えると、使い方や暮らしとの関係が分かりにくい。",
+        "values": [
+          [
+            "手がかりを探す",
+            "絵や物語を観察し、道具の正体を推理する。"
+          ],
+          [
+            "使い方を考える",
+            "操作模型と図鑑で道具の働きを確かめる。"
+          ],
+          [
+            "昔と今を比べる",
+            "暮らしの変化を資料や学習ノートで整理する。"
+          ]
+        ],
+        "scenes": [
+          [
+            "家庭",
+            "昔の道具を一つ選び、家族と使い方を話す。"
+          ],
+          [
+            "授業",
+            "道具の写真や実物と比較して暮らしの変化を調べる。"
+          ]
+        ],
+        "outcome": "昔の道具の使い方と、今の道具との違いを説明する。",
+        "cta": "道具の記憶を探す"
+      },
+      "appUrl": "https://manabitane.jp/tsukumogami-tankentai/",
+      "guideUrl": "https://manabitane.jp/guide/tsukumogami-tankentai/",
+      "repo": "tsukumogami-tankentai",
+      "icon": "assets/icon-192.png",
+      "iconSource": "https://raw.githubusercontent.com/Kou-no1/tsukumogami-tankentai/dc212aebf101aac0e96dfddf1b644628a3ca8036/assets/icon-192.png",
+      "publicSource": "https://github.com/Kou-no1/tsukumogami-tankentai/blob/dc212aebf101aac0e96dfddf1b644628a3ca8036/README.md",
+      "publishedOn": "2026-12-12",
+      "updatedOn": null,
+      "audiences": [
+        "家庭",
+        "授業"
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "id": "denki-no-hoshi",
+      "repo": "denki-no-hoshi",
+      "version": "be2251e053160a766c726a8f936f67aae392dd07",
+      "run": 48970289848,
+      "date": "2026-12-12",
+      "description": null,
+      "change": "v1.0.0を公開。回路・比較実験・図鑑・発明工房を収録する正式版。",
+      "tip": null,
+      "extra": [
+        [
+          "正式版の自動検証",
+          "https://github.com/Kou-no1/denki-no-hoshi/actions/runs/48965027776"
+        ]
+      ],
+      "runtimeFiles": [
+        "app.js",
+        "sw.js",
+        "release-ui.js",
+        "classroom-lab.js"
+      ]
+    },
+    {
+      "id": "detective-science",
+      "repo": "detective-science",
+      "version": "728f03d0a17a09b4e34b9d8f4cb725e30aca77fd",
+      "run": 48969709728,
+      "date": "2026-12-12",
+      "description": "小3〜中3の267事件・30実験を通して、証拠を集め、観察・考察・説明を行う理科学習アプリ。4つの総合捜査と30の自由探究ノートにも取り組めます。",
+      "change": "v0.50.0を公開。267事件・64単元・77図鑑・30実験、総合捜査4件と自由探究ノート30件。",
+      "tip": "学年別の事件を選び、予想・観察・根拠・結論を分けて説明しましょう。自由探究ノートは問いを立てる活動に使えます。",
+      "extra": [
+        [
+          "正式公開の記録",
+          "https://github.com/Kou-no1/detective-science/commit/728f03d0a17a09b4e34b9d8f4cb725e30aca77fd"
+        ],
+        [
+          "自動テスト・ブラウザ検証",
+          "https://github.com/Kou-no1/detective-science/actions/runs/48968316055"
+        ]
+      ],
+      "runtimeFiles": [
+        "sw.js",
+        "manifest.webmanifest"
+      ]
+    }
+  ],
+  "hold": [
+    {
+      "id": "kyoryu-time-traveller",
+      "reason": "mainの公開配信成功証跡未確認"
+    },
+    {
+      "id": "bosai-mission",
+      "reason": "監督付き試行・候補検証と一般公開は区別"
+    },
+    {
+      "id": "moshimo-lab",
+      "reason": "回帰検査のみ確認"
+    },
+    {
+      "id": "mirai-no-tane",
+      "reason": "回帰検査のみ確認"
+    },
+    {
+      "id": "manabitane-creators",
+      "reason": "公開配信成功証跡未確認"
+    },
+    {
+      "id": "teacher-only",
+      "reason": "校内専用・児童個人情報を扱うツール、汎用ユーティリティは既存先生ポータルと区別して個別掲載条件を審査する。"
+    }
+  ]
+}
