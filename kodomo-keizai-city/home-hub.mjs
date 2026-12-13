@@ -34,6 +34,7 @@ export function resumeView(state){
 export function learningHub(grade){
  const g=GRADES.some(x=>x.id===grade)?grade:'free',q=encodeURIComponent(g);
  const cards=[
+  ['pack-catalog','3商品の比較','印刷教材を選ぶ','目的別に教材と無料見本を比較。','city-map','教材一覧を見る →','pack-catalog.html'],
   ['pack','家庭・授業用の印刷教材','お金と街の探究ワーク','無料見本と教材セットの案内。','glossary/budget','教材・無料見本を見る →','learning-pack.html'],
   ['shop-pack','第2弾・印刷教材','こども店長・お店経営実践BOOK','お店経営の10ワークと無料見本。','interior-store','店長教材を見る →','shop-pack.html'],
   ['class-pack','第3弾・授業用印刷教材','みんなでつくる街・経済探究授業BOX','7班で行う経済探究の教材と無料見本。','city-map','授業BOXを見る →','class-pack.html'],

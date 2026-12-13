@@ -1,0 +1,1215 @@
+{
+  "id": "kodomo-keizai-city",
+  "sourceCommit": "543ed56504c5e0eac5dc66bd6772707a7e82db13",
+  "sourceRun": 49096933919,
+  "inventorySha256": "9f6906747fbdfa80c5ff7eb413f194afeaf1887996e5c990e4b6f01824d21bd5",
+  "version": "1.0.0-rc.90",
+  "siteFiles": 200,
+  "precacheFiles": 196,
+  "files": [
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "delivery": "online"
+    },
+    {
+      "path": "app.mjs",
+      "bytes": 65108,
+      "sha256": "227bf64d473f6233b15ec67ad60c4a0046469437f0c7315d88dd59e17f2ed58a",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/city-map.webp",
+      "bytes": 710846,
+      "sha256": "131004cd71219486ed3968d9d1f7d1a20575149999d39564a5918c68f1941035",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/allocation.webp",
+      "bytes": 90762,
+      "sha256": "71c6d9d414b78cfa1a5cb4d6079b76ed956fb227760846544d601e6eb5def23e",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/bank-overview.webp",
+      "bytes": 78686,
+      "sha256": "caffeaaacc3e48598b7297b4f05af0ced14b494efafe11a585bde217e3cad362",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/budget.webp",
+      "bytes": 71178,
+      "sha256": "7b99e2cd96d578faeb9f0414b10fa3c07a8be44d254c42e16892232c6a2aa6d4",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/carry.webp",
+      "bytes": 72006,
+      "sha256": "b808553a2d94f47cbab9210f212a138cf4e8587ddb666712cb35f954e2f8e3f5",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/change.webp",
+      "bytes": 66798,
+      "sha256": "1beb20bfa5c73cd4a0f03480fa909c007dc550f5766f60f49cda2adfc8e2176b",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/city-overview.webp",
+      "bytes": 98344,
+      "sha256": "b2d128f7ad1b29cc0bb329335b8b4b38dcae7e02c8cf60bba31cdf9d9f887dcb",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/compound.webp",
+      "bytes": 61352,
+      "sha256": "21c97f08f1b31f783947e14ca4edca2d9f4b0f6a126d815ab6153496b7b14be6",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/cost.webp",
+      "bytes": 76870,
+      "sha256": "7a4f82f16ad06b353a9d90013cec20eea868f258e928adbef26193a2da7e2c03",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/demand.webp",
+      "bytes": 96902,
+      "sha256": "d9d3082a41d0159afb3e97b5dd702a09b6376b8e504a9f5789c1fe0151fc6282",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/deposit.webp",
+      "bytes": 77448,
+      "sha256": "814de481316ac3f7088305af341f7eca2713e54438ce10b6cf434a784ffc8913",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/exchange.webp",
+      "bytes": 101642,
+      "sha256": "6f2bbd6589c21b0a17d6f7546d0386bf851a01974c109e397933b02dadbdc8a6",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/export.webp",
+      "bytes": 104224,
+      "sha256": "cf582153d218e46c3707d588eef6f1b34696fbd210454377a4196297f017465b",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/import.webp",
+      "bytes": 94176,
+      "sha256": "48eff511238b324f8973a41d2b2aed49d037414afcd5cb621b9d0398245fb332",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/income.webp",
+      "bytes": 64678,
+      "sha256": "592b37aca50d6243f6f7add1859a2b1a7e11afe4bc3382dbb6cf06732e95fa89",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/interest.webp",
+      "bytes": 64994,
+      "sha256": "ec3827246ddd73ed61cc4f4730370cf19c718178592404fb483f16783efeca1d",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/logistics.webp",
+      "bytes": 83128,
+      "sha256": "65eac3d9ef46b85be64268d977fabda5636a925d9e32971712b73450858c59d3",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/money-overview.webp",
+      "bytes": 74098,
+      "sha256": "a9ca18ebb455cd82d2776eb704ec44ef332b4fb8058bb02cdc40471586f59d59",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/prices.webp",
+      "bytes": 102416,
+      "sha256": "784121645c1bc9dfb3768c5808607e591e74e1e825aaa27a93f8436fb4700375",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/production.webp",
+      "bytes": 100454,
+      "sha256": "e3c1515ccee9e5e45ff296e73b5472e36d79ede278107a2ffdeeaf4cd9589924",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/profit.webp",
+      "bytes": 82336,
+      "sha256": "a17a397e97375c3c8fdcdec7d369fa37e6e6d2375223e011021e486a04ac55e9",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/public.webp",
+      "bytes": 99062,
+      "sha256": "82fb705b6c0a303be4c6123f37de82730262b23ee0176d6f92f1646c3cb3a27d",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/purchase.webp",
+      "bytes": 80126,
+      "sha256": "ba019720b5da70bf3fdbc2ce952e33a1fdd4d70c19550ce220d39b5d3f4563b2",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/repayment.webp",
+      "bytes": 73024,
+      "sha256": "a5da45964960d55ab4706149058756094db82e3f25a1d9fcf939cb11d64a36b2",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/revenue.webp",
+      "bytes": 74804,
+      "sha256": "f7ed7290790ca8ff80a01936c918b04cd1282ed92b930ae3222c9c44e1e55484",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/sales.webp",
+      "bytes": 76780,
+      "sha256": "84ed56c3f0570212d4f03bb5b7a148c5754893d1b03feb749a157bfb4964ac2e",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/saving.webp",
+      "bytes": 69834,
+      "sha256": "3420061aa17a28ac76616ee52e1a94f36b2ca2dc0f98ff835170d435d7d5dec3",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/shop-overview.webp",
+      "bytes": 90110,
+      "sha256": "637978077bad53255354144188e96bd6cf2ab274d80dac1ac63bdf260b879f49",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/simple.webp",
+      "bytes": 67926,
+      "sha256": "c241247398711f40a40f1c9d67d304c869a9fa027c9c16f865c28187aefd3e76",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/spending.webp",
+      "bytes": 67574,
+      "sha256": "7d213764c11c666320ce33baf27f5ea0383f29d89ad57bdd421aeb409ef59f97",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/stock.webp",
+      "bytes": 84294,
+      "sha256": "872b649b148a54fb3043164d712d8c0039be73fc4ce5c6cceed0a8a27ed556d7",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/supply-overview.webp",
+      "bytes": 109914,
+      "sha256": "f2f71757a6b82d60ea157ae9a789330896bffe812feb53047da8c45e292b2860",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/supply.webp",
+      "bytes": 107044,
+      "sha256": "e181c5db5ffc693a190b0a8ec7f332f015779fb10d2d20b36c2737d3d0867a70",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/tax.webp",
+      "bytes": 77530,
+      "sha256": "ca279ad148897d5b75ec7fc8ae368f687e2c25f4bea4b277c93f883b7f6f0ea8",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/trade-balance.webp",
+      "bytes": 98830,
+      "sha256": "d42e5cae18e262ddae1ddc7c1fd0fdb0550c7d8d6c6eb6bccda2504c32a37701",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/weak-yen.webp",
+      "bytes": 101398,
+      "sha256": "a9a80fd9c661f5aa0663f0609e7457f921a9a301b2ba97a847b5fe75775206ff",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/glossary/world-overview.webp",
+      "bytes": 118996,
+      "sha256": "9dad83714ce2e2c3294b5e9a1c8c5f957dd79753f408d78ec67f1b85fbed3b8a",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/interior-bank.webp",
+      "bytes": 80920,
+      "sha256": "96fa3f8182ad01641886b11674c2bdc52dc993b35083af5009403d4205b58bf6",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/interior-family.webp",
+      "bytes": 89524,
+      "sha256": "0aa5ca2476776ec0edaa07f8327e0d1a8d5aae810238c1ce01a1d2f5d284d9da",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/interior-logistics.webp",
+      "bytes": 87940,
+      "sha256": "f57b2159d7d4376b838d9b1134f6f5ab8c732510357459a05dc3964580a18ef2",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/interior-market.webp",
+      "bytes": 101262,
+      "sha256": "005b80a965c3d0b1ec79da14ff0f19028d1e5bd400e95b0ff29373ab971713a2",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/interior-mayor.webp",
+      "bytes": 89846,
+      "sha256": "69fbe60a500d9d6a3bbcab147d11cacf0254b0c2a47e3228fac9f661d1f6b6ee",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/interior-store.webp",
+      "bytes": 98748,
+      "sha256": "560b23efad4b70f604c8f23b8a0ece009f5cddf41b977192dd100ed1a9b2ae0c",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/pack-w01-qr.svg",
+      "bytes": 9539,
+      "sha256": "3a4a8ac166a50aa443c7d1fdf432f0eedccd2f5cf0e1bbb00c14592f7de4376f",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/products/apple.webp",
+      "bytes": 17830,
+      "sha256": "a099f1571a78d99d33495711f9fed5bf229326ea1e45a743ffa71aaa28c0fc9c",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/products/banana.webp",
+      "bytes": 9656,
+      "sha256": "2981684935a63309c5549f2210cb202e459a8b7caa729874b0621fd823ebf899",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/products/basket.webp",
+      "bytes": 21892,
+      "sha256": "0b4af1905235f18d8ef3e3ab33dbc57b9c1037d7138f3779f3780d7cc9fe75be",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/products/book.webp",
+      "bytes": 20374,
+      "sha256": "e719a44247b24504721a2c1d8418fdfaf49ab2b9984f216baa1c338d6eb12e4c",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/products/bread.webp",
+      "bytes": 15836,
+      "sha256": "a7e621b5acc9c0f11373ed60f0c412d06710fa8fef3b98efd3c15c30d0a9c26a",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/products/cookie.webp",
+      "bytes": 21288,
+      "sha256": "c8ae79b84dff14602cc9288fdee157edd6d887bc4ea4cfd5e3667364ed05ec14",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/products/eraser.webp",
+      "bytes": 10256,
+      "sha256": "bed56b1e9a33aaa95d854a83c3a9c341a3469955605e11e11d974c3fcec1541b",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/products/garden.webp",
+      "bytes": 18824,
+      "sha256": "3a89bd58ef681d2b5119af4795b33d6fcd06a6bb6bd38c7bdaf7daa131811cf5",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/products/notebook.webp",
+      "bytes": 11798,
+      "sha256": "64e7b7fe7200c4851c2096b08a173e35ed55a0cd4b947187bce907a2b769a772",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/products/pencil.webp",
+      "bytes": 7198,
+      "sha256": "59ce2f74c185fe879e7bf2bdce7b274a4ce7dd2f9b93e38cf9950c58c1851e2e",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/products/rice.webp",
+      "bytes": 13268,
+      "sha256": "655b470cc19053f988524ca80154d7d4f9708202fe3cdd96adc5b9c8b1879b73",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/products/snacks.webp",
+      "bytes": 17766,
+      "sha256": "7bcfe1cf6eecdb99a25f8d251a94ae4beabc9dcfaf136f063bc8a0feafbc5a31",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/products/sticker.webp",
+      "bytes": 15674,
+      "sha256": "74c5acfe2bffc7e508f056e31b7b8634d5bbfe2ea20f457eb378a41e15d13b58",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/products/tea.webp",
+      "bytes": 12982,
+      "sha256": "b21c0965abe974a81a645255c22f967021f795bd205da82aaf6bb7a087af7a8a",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/products/ticket.webp",
+      "bytes": 11936,
+      "sha256": "ac26dd7c5e206a6fc0fff42d213f72c5883fd6e0230cf6fc0ca0b8cee1e10d83",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/products/water.webp",
+      "bytes": 13446,
+      "sha256": "0036e5b7bfbd4eebc46cea2a3ecbcc0ab626e4860ccae475ae729eb7cb546139",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/trade-airport.webp",
+      "bytes": 142612,
+      "sha256": "7c80a7aea70dfe5766ab4922ba3357b98c45f42ac378bf04883dced086cc2af0",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/trade-factory.webp",
+      "bytes": 164500,
+      "sha256": "80be56c6a4338ccb0818b4943ff6bb3edff590a99e31dede9362599ac5a14eae",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/trade-port.webp",
+      "bytes": 170256,
+      "sha256": "8b99835fcda894b09e73b0b362a414be408eb425f27542a0d52e9a7bef7f5757",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/video/home-banner-poster.webp",
+      "bytes": 119258,
+      "sha256": "56c0cfa02c81c50634fe9c1c723c718c8970a53ac91f69cca45669edc5937095",
+      "delivery": "precache"
+    },
+    {
+      "path": "assets/video/home-banner.mp4",
+      "bytes": 2941302,
+      "sha256": "66fc098c146be7029bd77f1f67cac74ef4a11ac80b23702f60244839aaec4361",
+      "delivery": "online"
+    },
+    {
+      "path": "bank-ui.mjs",
+      "bytes": 15218,
+      "sha256": "4962de489c2295785e50c373a422863c0e3edc46e7556d658a876cb2d1122e8c",
+      "delivery": "precache"
+    },
+    {
+      "path": "bank-year-visual.mjs",
+      "bytes": 7628,
+      "sha256": "e60dcdcf932f6e25829a8acde5031e338565d171cccb46fa5acf280fc357dff5",
+      "delivery": "precache"
+    },
+    {
+      "path": "bank.mjs",
+      "bytes": 6137,
+      "sha256": "0eb3d18ec786609bbf23768ebf678b21ea542d68e41fba80db0c2aaa3e096ac7",
+      "delivery": "precache"
+    },
+    {
+      "path": "city-free-save.mjs",
+      "bytes": 2650,
+      "sha256": "0e5a892f17eb531cb00aa68f1090a9a00f27083164a26bb518e7514de2ed4d76",
+      "delivery": "precache"
+    },
+    {
+      "path": "city-free-ui.mjs",
+      "bytes": 18723,
+      "sha256": "5da1d2d5a055345a4b456380bec54e0124285da7b9748cf1ae4bf3c002945af6",
+      "delivery": "precache"
+    },
+    {
+      "path": "city-free.css",
+      "bytes": 5832,
+      "sha256": "baabb95c0ad74764324f30e9f8cf277dbbc41e738f12cc2b2d5589197c4e661c",
+      "delivery": "precache"
+    },
+    {
+      "path": "city-free.html",
+      "bytes": 1754,
+      "sha256": "c735f602a154c8fdd2ebce1f1825dc554d229992df4a6210c292cb486430d532",
+      "delivery": "precache"
+    },
+    {
+      "path": "city-free.mjs",
+      "bytes": 4810,
+      "sha256": "341be89a335832bfae628591c4abe99acb4c52d10b26c1f597e4e656d3ae647e",
+      "delivery": "precache"
+    },
+    {
+      "path": "city-journey-ui.mjs",
+      "bytes": 8320,
+      "sha256": "9955ad5d324b2e41f0b66abb405f8296a9b8625cb8ae61b13b845e0485fc39cc",
+      "delivery": "precache"
+    },
+    {
+      "path": "city-journey.css",
+      "bytes": 5697,
+      "sha256": "ddfae0aa66e077e3fb0fe8edc19e07e3ac37063d30b99064e576d8506b41b892",
+      "delivery": "precache"
+    },
+    {
+      "path": "city-journey.html",
+      "bytes": 1465,
+      "sha256": "9af751b0a48fc8ce28a6e493d4f5cc7801b7082ffa9b01a1920c6d4a58f26fe2",
+      "delivery": "precache"
+    },
+    {
+      "path": "city-journey.mjs",
+      "bytes": 4844,
+      "sha256": "6c61188541a24d866ce0206a97c9fc51a1220026d225c5b5163a501354921f93",
+      "delivery": "precache"
+    },
+    {
+      "path": "city-lab-ui.mjs",
+      "bytes": 10841,
+      "sha256": "95329f2ffd048468ec06e9bdbae93e41e87dad494ae15dab5ed2f88c4de0d55a",
+      "delivery": "precache"
+    },
+    {
+      "path": "city-lab.css",
+      "bytes": 4164,
+      "sha256": "c87395d36e0a0b3a30244ee99808c45a66af49cbaa53f43b31895b07bc805d74",
+      "delivery": "precache"
+    },
+    {
+      "path": "city-lab.html",
+      "bytes": 1727,
+      "sha256": "bae2fabfcc7e9bbb190d7c10f0f306ac785a4e6449014f8a95322b075625330e",
+      "delivery": "precache"
+    },
+    {
+      "path": "city-lab.mjs",
+      "bytes": 5910,
+      "sha256": "b24b5ea65844279eefad80e258ebc8e53f6ffa521e1c723b9f9ea67e16837ab7",
+      "delivery": "precache"
+    },
+    {
+      "path": "civic-cargo-objects.mjs",
+      "bytes": 12755,
+      "sha256": "38d3a9dc83112a44ba53b7d79c5541db6b2350294420daaa198d4c243c303d86",
+      "delivery": "precache"
+    },
+    {
+      "path": "class-pack-model.mjs",
+      "bytes": 2319,
+      "sha256": "26abd0358a4d23ff33ef1acd326e5c3f6e64f72ed77ee3b61b9aca02acb85958",
+      "delivery": "precache"
+    },
+    {
+      "path": "class-pack-sample.html",
+      "bytes": 2539,
+      "sha256": "65452e407bc3ffc685264135af17cb1c7ce8096b3dfe5b87edf182654202d9cb",
+      "delivery": "precache"
+    },
+    {
+      "path": "class-pack-sample.mjs",
+      "bytes": 896,
+      "sha256": "a4fdf98b5e26928568e06b7e61e82d6ebe1ecd2647a9be0691b131786337ffc6",
+      "delivery": "precache"
+    },
+    {
+      "path": "class-pack-ui.mjs",
+      "bytes": 1463,
+      "sha256": "9df7076c6159e3d07828cd9e0595ce1ec34254f8638efa1c7f5794b200385135",
+      "delivery": "precache"
+    },
+    {
+      "path": "class-pack.html",
+      "bytes": 3113,
+      "sha256": "eb1e286b665fae01ea8598214b8d080c06f359323868b4835488e4c5e2daca2e",
+      "delivery": "precache"
+    },
+    {
+      "path": "core.mjs",
+      "bytes": 9839,
+      "sha256": "5976c9b577755ec2d111f018e4410ab0cd7e663ca7dc086f87e865c3663472bf",
+      "delivery": "precache"
+    },
+    {
+      "path": "curriculum-ui.mjs",
+      "bytes": 1362,
+      "sha256": "ee47d564e6d8369688798390844e553bfc72c028218347250bf6c8dfd12924ae",
+      "delivery": "precache"
+    },
+    {
+      "path": "curriculum.mjs",
+      "bytes": 6460,
+      "sha256": "3fd26688900552dc381727ea423bb5e38b101790c6747c252855a18ce171c16b",
+      "delivery": "precache"
+    },
+    {
+      "path": "cycle-direct-objects.mjs",
+      "bytes": 9252,
+      "sha256": "2fb29fd25bb322706ea19d00d259ebe25b67bc5b778f98835a9e93626452d5b2",
+      "delivery": "precache"
+    },
+    {
+      "path": "cycle-ui.mjs",
+      "bytes": 10508,
+      "sha256": "fc157e8a4a5916f42cbd6c9f1026e885b8b1c8c7360e205e9655a284599e6515",
+      "delivery": "precache"
+    },
+    {
+      "path": "cycle.mjs",
+      "bytes": 6186,
+      "sha256": "19715ae48219bb4fa9feef53e3cd7c77a64b7bc047eb2a4bcdc000bef1d275cb",
+      "delivery": "precache"
+    },
+    {
+      "path": "direct-objects.mjs",
+      "bytes": 8984,
+      "sha256": "8485016400ffce2ce189cfdc73931a65031f8b2c7295a978d8b1487348d0e792",
+      "delivery": "precache"
+    },
+    {
+      "path": "docs/samples/keizai-free-sample.pdf",
+      "bytes": 897259,
+      "sha256": "1635faa6ea2f0d58de393aaccfb2384064b0151a325e7c5a987153e9102b868d",
+      "delivery": "precache"
+    },
+    {
+      "path": "economy-map-ui.mjs",
+      "bytes": 10987,
+      "sha256": "48b99c6ae5131b8df8e97ad35d0a04eb9625f96d720505172e77fccecd6064d6",
+      "delivery": "precache"
+    },
+    {
+      "path": "economy-map-visual-state.mjs",
+      "bytes": 2538,
+      "sha256": "cdcf659b36a7e686308dae9b6368b238c832478312b07a85ebb52d59da9824e1",
+      "delivery": "precache"
+    },
+    {
+      "path": "economy-map.css",
+      "bytes": 10899,
+      "sha256": "d5b907d953e8e4aff2dbc2de02f40ee0783dfa07eb8ab484e28627e9bb34ca86",
+      "delivery": "precache"
+    },
+    {
+      "path": "economy-map.html",
+      "bytes": 1527,
+      "sha256": "6bc55eaaa59fb5bfa33fe2222b59f0859deb18482000b84a46b2e4fdb74f7ed7",
+      "delivery": "precache"
+    },
+    {
+      "path": "economy-map.mjs",
+      "bytes": 8001,
+      "sha256": "4b3e38443ddc008a748f9eaf0a43d60a5c684c80bfb49fa5f3cf7cb8356c1a5a",
+      "delivery": "precache"
+    },
+    {
+      "path": "experience-visual.mjs",
+      "bytes": 5919,
+      "sha256": "99315844739cf25c948f19e1a98d483b23b0ce9f1aa488586e711e0bf797af10",
+      "delivery": "precache"
+    },
+    {
+      "path": "facility-scene.mjs",
+      "bytes": 9474,
+      "sha256": "77a4739544c4a5da26551d3728bc2f30a5ac61df55683173dee70fdf4a4f5b24",
+      "delivery": "precache"
+    },
+    {
+      "path": "family-direct-objects.mjs",
+      "bytes": 5868,
+      "sha256": "ecf521cbeccbea62c1ffcc4110ad56d77c5988bf71e4c69d95836b00e9da5b07",
+      "delivery": "precache"
+    },
+    {
+      "path": "glossary-art-ready.mjs",
+      "bytes": 204,
+      "sha256": "ba72332f0420e364d29347007824f6febe267fccd24a5d226300d0cfa94fe68a",
+      "delivery": "precache"
+    },
+    {
+      "path": "glossary-compare.mjs",
+      "bytes": 4109,
+      "sha256": "14efb31abe4a76a307a56c16d960484c5cbde4748701e08d18c5c141704c8a5c",
+      "delivery": "precache"
+    },
+    {
+      "path": "glossary-extra-art.mjs",
+      "bytes": 3016,
+      "sha256": "c7e7b377575e2457c88289471b8c6ce0813a404de9b54a7f1d39b6f0a6c25986",
+      "delivery": "precache"
+    },
+    {
+      "path": "glossary-supply.mjs",
+      "bytes": 7231,
+      "sha256": "e4d41213035a850d5c4e8c26419209b456d3f5847cb38e555b48b73a12e9892c",
+      "delivery": "precache"
+    },
+    {
+      "path": "glossary-ui.mjs",
+      "bytes": 17808,
+      "sha256": "5e3a32df401c44a741c382ef326040c819d6205ee9e814551b315e4334fa8e71",
+      "delivery": "precache"
+    },
+    {
+      "path": "glossary-visual.mjs",
+      "bytes": 21128,
+      "sha256": "a9ade4a6574bcadb0d0b28d0e1bfadc4aac8f2e0184d471ab028876f6e7470d5",
+      "delivery": "precache"
+    },
+    {
+      "path": "glossary-world.mjs",
+      "bytes": 5557,
+      "sha256": "fa7a5283c960dde43ab7837dc25a92ff59f5f7b6b41bb8d2e0db46993f998ead",
+      "delivery": "precache"
+    },
+    {
+      "path": "glossary.css",
+      "bytes": 15081,
+      "sha256": "c52651e2186f64959436d2a59972d3aeb5054c171eefb748cea09145f9bb66f6",
+      "delivery": "precache"
+    },
+    {
+      "path": "glossary.html",
+      "bytes": 2009,
+      "sha256": "d37f75a14eba55f0046547e668ad3c1701dad653f67cbd5f375e4bdd3202efc1",
+      "delivery": "precache"
+    },
+    {
+      "path": "glossary.mjs",
+      "bytes": 16191,
+      "sha256": "8695f8de4f8e0d43c15e5dcbc6f99fb3f59988391b684f767e038ebf596c87bd",
+      "delivery": "precache"
+    },
+    {
+      "path": "guide-model.mjs",
+      "bytes": 9744,
+      "sha256": "a8245a14f25909254329805e9f7a7c44d3b3c32e09689f88b32acb1834b1fd28",
+      "delivery": "precache"
+    },
+    {
+      "path": "guide-ui.mjs",
+      "bytes": 7289,
+      "sha256": "d0431accc6455028abba1ed6c6462eccaefb370b332097a7ae880999114da5be",
+      "delivery": "precache"
+    },
+    {
+      "path": "guide.css",
+      "bytes": 4871,
+      "sha256": "fed3d639bab1e24874e6a6a7003f268563642ea96d45421152433d49234f5cef",
+      "delivery": "precache"
+    },
+    {
+      "path": "guide.html",
+      "bytes": 5708,
+      "sha256": "acbac4ac0c4ad94915dfa6603323913dfca119d73e85c47ed852da8bd7bc875e",
+      "delivery": "precache"
+    },
+    {
+      "path": "home-banner.mjs",
+      "bytes": 2885,
+      "sha256": "85a58482ad987e634d1b875be41e19a1d3f46aa2f9b351619493f9d703af3d28",
+      "delivery": "precache"
+    },
+    {
+      "path": "home-hub.mjs",
+      "bytes": 6080,
+      "sha256": "2a3f17aea6ca846126cfc18b86d24f3e9ba0b71748b5740b31a7c8fab9d61aca",
+      "delivery": "precache"
+    },
+    {
+      "path": "icon-192.png",
+      "bytes": 1423,
+      "sha256": "012c59479504f4d2ee31a337bbec04535104da08f0e0adea04affd7baa487836",
+      "delivery": "precache"
+    },
+    {
+      "path": "icon-512.png",
+      "bytes": 4029,
+      "sha256": "b05916d6c2ecd6d3c7ce7c55bfb1a8b78324d3a3c0535e7e3ab4c6d4215eacd2",
+      "delivery": "precache"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1991,
+      "sha256": "44a035c818e57d8f0f7c3945b5d25dc0d33cb7168c0dfce8ee6f339c2ad0ff93",
+      "delivery": "precache"
+    },
+    {
+      "path": "learning-pack-model.mjs",
+      "bytes": 3428,
+      "sha256": "4e5e36d3ac18aecb196bf885181460c4416395d6015054cc73e7ca5f0791e819",
+      "delivery": "precache"
+    },
+    {
+      "path": "learning-pack-sale-config.mjs",
+      "bytes": 1416,
+      "sha256": "43e749dab2ee873e7eea6964d7c5977ae01d00ff73d36c365b11ebc22c034f13",
+      "delivery": "precache"
+    },
+    {
+      "path": "learning-pack-sample.html",
+      "bytes": 4008,
+      "sha256": "54317bf29d2eda17c5077d058647bcbf0a31ba11fc949f5cc778c0278cf704e9",
+      "delivery": "precache"
+    },
+    {
+      "path": "learning-pack-sample.mjs",
+      "bytes": 212,
+      "sha256": "dacb3447350fa2ccf61cb77d7bc2f4c546ddabb2c3ca8ec41ae527a746c9b463",
+      "delivery": "precache"
+    },
+    {
+      "path": "learning-pack-ui.mjs",
+      "bytes": 1771,
+      "sha256": "fad1af82605f6affef8cc245badfb1f0e16c1dcc06183fc9ebf100bed26ed45b",
+      "delivery": "precache"
+    },
+    {
+      "path": "learning-pack.css",
+      "bytes": 5876,
+      "sha256": "0f1afa98e69247a4b337aa7572502384707e8c4903632439fa1575b362a6f56b",
+      "delivery": "precache"
+    },
+    {
+      "path": "learning-pack.html",
+      "bytes": 3575,
+      "sha256": "14a998f9e7ab9a32788ab070d9e7b3b3424a807519007608fc44135a109a41e7",
+      "delivery": "precache"
+    },
+    {
+      "path": "learning-stories-ui.mjs",
+      "bytes": 10288,
+      "sha256": "573cc32b1d04e37068714eb1b7b59f6ad200754626c8780abf469d24d0f5a457",
+      "delivery": "precache"
+    },
+    {
+      "path": "learning-stories.css",
+      "bytes": 5275,
+      "sha256": "29535f0eb4788292ff68dd91c9e5fa412d8a710376c8749254a5137cd15cc50d",
+      "delivery": "precache"
+    },
+    {
+      "path": "learning-stories.html",
+      "bytes": 1867,
+      "sha256": "2a0ac0f9e8381ccc08942c087ab05b543e6fff2590c504e8c8f50b513332ff78",
+      "delivery": "precache"
+    },
+    {
+      "path": "learning-stories.mjs",
+      "bytes": 11016,
+      "sha256": "10bc8c0d9e84f57c73f2f078dbaa1f759f1203aa78aa2aa0a975d1814e0dabbd",
+      "delivery": "precache"
+    },
+    {
+      "path": "local-reading.mjs",
+      "bytes": 2574,
+      "sha256": "e6ae5c9e65620a43eea108f1eb7c501a4058559d3849c6cd6e8fb260e0815edb",
+      "delivery": "precache"
+    },
+    {
+      "path": "logistics-ui.mjs",
+      "bytes": 14434,
+      "sha256": "9b43d5e3feae3d0cd116173fd9a7e0c2fd1aa2b3e1d4deadc7e3fbf0c0e53a14",
+      "delivery": "precache"
+    },
+    {
+      "path": "logistics.mjs",
+      "bytes": 7275,
+      "sha256": "6abcb3a685e758b248f4e4e5bab248e17ee80303661a7908adcef279c19af184",
+      "delivery": "precache"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "bytes": 375,
+      "sha256": "583821f14ebc9b3ed0785727d284228feb1fad9b75ee0b04c23f50c6130c8afb",
+      "delivery": "precache"
+    },
+    {
+      "path": "market-basket-board.mjs",
+      "bytes": 4446,
+      "sha256": "7fc7fdd29af5121d90cfebf035b5fc3c015dd13186c00d812674f2e3e1c833e3",
+      "delivery": "precache"
+    },
+    {
+      "path": "market-register-coins.mjs",
+      "bytes": 5881,
+      "sha256": "37f19d8096c67f40161ba95f25f7bddd731d0da79bdd0ec7effbe26ead69f3fb",
+      "delivery": "precache"
+    },
+    {
+      "path": "market-ui.mjs",
+      "bytes": 7951,
+      "sha256": "14db07655f810569c55180b25a95d5151d8b8187a14410b3bb03f2aacea44d78",
+      "delivery": "precache"
+    },
+    {
+      "path": "market-visual.mjs",
+      "bytes": 8244,
+      "sha256": "d47e5df58f57419a082ddd3da3a96d920394b3988efba716b7afd8cf2b9a4ba3",
+      "delivery": "precache"
+    },
+    {
+      "path": "mayor-ui.mjs",
+      "bytes": 12360,
+      "sha256": "585c8a1c4529b0d4222732acbc67b98854dc949a618693bc2be2043f98834928",
+      "delivery": "precache"
+    },
+    {
+      "path": "mayor.mjs",
+      "bytes": 6642,
+      "sha256": "59fff1d983f71edebdac198960784bf2bee86cf2cd9f89ed8ee395966a56d259",
+      "delivery": "precache"
+    },
+    {
+      "path": "mission-model.mjs",
+      "bytes": 11369,
+      "sha256": "32e078113a32ae49302ee5bcac53a1c9e9677af18b77113cd1d50a86171fd5c2",
+      "delivery": "precache"
+    },
+    {
+      "path": "mission-ui.mjs",
+      "bytes": 12000,
+      "sha256": "fa64bf6505feb60a4618939bc35585aaaf41a82e754240266efac58bd9dfef56",
+      "delivery": "precache"
+    },
+    {
+      "path": "mission-visual-state.mjs",
+      "bytes": 1625,
+      "sha256": "074486d97db1616df9cfa5bcaca8b098eefa5776117d2cf0921e0af8a2f258b5",
+      "delivery": "precache"
+    },
+    {
+      "path": "mission.css",
+      "bytes": 7156,
+      "sha256": "c625104c37606ae287775165281dc5b76249ca5cab6dc2565bbee6106d52c1cd",
+      "delivery": "precache"
+    },
+    {
+      "path": "mission.html",
+      "bytes": 1596,
+      "sha256": "1e680c13f67153b7b02ca64a02d76bd5058eb36fcd96ed60877cd7de3fd4b7fa",
+      "delivery": "precache"
+    },
+    {
+      "path": "pack-catalog.css",
+      "bytes": 419,
+      "sha256": "65b325f642c110a75fbdcace085357bf07dadf7cc0ba0f562c9475b1ef273034",
+      "delivery": "precache"
+    },
+    {
+      "path": "pack-catalog.html",
+      "bytes": 1389,
+      "sha256": "f5177c52090e199494a796eb2fb80711aa0f38cb0f87e61e0ef33874a370ec87",
+      "delivery": "precache"
+    },
+    {
+      "path": "pack-catalog.mjs",
+      "bytes": 1520,
+      "sha256": "8cbab2069f51250682bebedc7aaf132fa07bd0d7908ca50fd7bc6611a7f71139",
+      "delivery": "precache"
+    },
+    {
+      "path": "passport-model.mjs",
+      "bytes": 5986,
+      "sha256": "425f4b05dc53044185174302fe732810aec43131c3629fa5ffd0d271c2c26a16",
+      "delivery": "precache"
+    },
+    {
+      "path": "passport-stamp.mjs",
+      "bytes": 1965,
+      "sha256": "ea005b90f58c5085569bed9e4c33bc41cc277dc60d4deec681fe8bb2566155f1",
+      "delivery": "precache"
+    },
+    {
+      "path": "passport-ui.mjs",
+      "bytes": 7300,
+      "sha256": "5bf6734b96a7d1a4c9ff98e3c59ba9e431facf7f6c35de7bd41b21df3a124447",
+      "delivery": "precache"
+    },
+    {
+      "path": "passport.css",
+      "bytes": 2786,
+      "sha256": "ac7b3e21cf152b38e18528779d8b9fbb3847f088a0224dbd6a682d2627ae6ced",
+      "delivery": "precache"
+    },
+    {
+      "path": "passport.html",
+      "bytes": 1650,
+      "sha256": "e5583cbbe456a37c51db2f182a8e9cc011d8a968b936ddbd8219b5af3f3c4873",
+      "delivery": "precache"
+    },
+    {
+      "path": "reading.mjs",
+      "bytes": 11717,
+      "sha256": "ec52c79a515cb14f8b27683c10c324ad57d674b4ebd5f49a3ab518f70626f6ca",
+      "delivery": "precache"
+    },
+    {
+      "path": "research-ui.mjs",
+      "bytes": 11368,
+      "sha256": "e2f0ce472b7a01122301f05678c8de5b286f3b0980aadd85eaae725936c58651",
+      "delivery": "precache"
+    },
+    {
+      "path": "research-visual-state.mjs",
+      "bytes": 2199,
+      "sha256": "9f168dee632cffe6a5bac5539275c79d18fc7f398b70f47cf9aadd149c035e63",
+      "delivery": "precache"
+    },
+    {
+      "path": "research.css",
+      "bytes": 11372,
+      "sha256": "b31760faebea0d58e1527cf5013b528b53a3401725c22e4686ad085faad3fe9a",
+      "delivery": "precache"
+    },
+    {
+      "path": "research.html",
+      "bytes": 1542,
+      "sha256": "4c60639f695ae139e2f4bd378181ee06a117a44039ecf6f21686202f44b7e844",
+      "delivery": "precache"
+    },
+    {
+      "path": "research.mjs",
+      "bytes": 12715,
+      "sha256": "fb22d50d102a67b707961a98366b45fefe764b3266813ade4e6ba3f9362dfd27",
+      "delivery": "precache"
+    },
+    {
+      "path": "result-visual.mjs",
+      "bytes": 1949,
+      "sha256": "d54bc02af26075559fa61d32647827d0c2d59a07a2e5712e892dfa36e32e7522",
+      "delivery": "precache"
+    },
+    {
+      "path": "review-model.mjs",
+      "bytes": 19664,
+      "sha256": "989fb1fc15f08be8721bcd61b0c8b6add9d71a1a6876aca34922d78f6ec76f2c",
+      "delivery": "precache"
+    },
+    {
+      "path": "review-ui.mjs",
+      "bytes": 8590,
+      "sha256": "42acac90c5a312e6c3f0caf4aa65debc19effb6a0b6995026745875ccbef3d85",
+      "delivery": "precache"
+    },
+    {
+      "path": "review-visual.mjs",
+      "bytes": 9321,
+      "sha256": "98f906a3971cf28680ecd25c86123dc64d93af01d0298e58ee2da629c7cbbdd2",
+      "delivery": "precache"
+    },
+    {
+      "path": "review.css",
+      "bytes": 9079,
+      "sha256": "c8ae6b81122735f2dc062a3d8e3df96d2ba45c7d6cf1fed8b9aed40b28924f5c",
+      "delivery": "precache"
+    },
+    {
+      "path": "review.html",
+      "bytes": 1729,
+      "sha256": "996797713715dacbc035673c8c298730805301f9b9d2578c0c154dfe3e1c62e1",
+      "delivery": "precache"
+    },
+    {
+      "path": "shop-pack-model.mjs",
+      "bytes": 2025,
+      "sha256": "60acea35c4b20b2b071c7b7808fff5ff1fcc59a9f7c0f9fd0e49de000416d99d",
+      "delivery": "precache"
+    },
+    {
+      "path": "shop-pack-sample.html",
+      "bytes": 2493,
+      "sha256": "92eb688cb60701f5057e5eb72144169f3a5559dae92ec94f2292131de19d6847",
+      "delivery": "precache"
+    },
+    {
+      "path": "shop-pack-sample.mjs",
+      "bytes": 650,
+      "sha256": "00ebcdcf64194d36c723db44694989971925328a0c2296e05b4b5863fea1b2f7",
+      "delivery": "precache"
+    },
+    {
+      "path": "shop-pack-ui.mjs",
+      "bytes": 1149,
+      "sha256": "694930803de35329880d984d3998d3f6bc519ef2efe2c7e01442cfb15b1a12c5",
+      "delivery": "precache"
+    },
+    {
+      "path": "shop-pack.html",
+      "bytes": 3078,
+      "sha256": "1d65165620aeb501d496983477bdf207fa098fdae2cb6780cceec0649a95ac93",
+      "delivery": "precache"
+    },
+    {
+      "path": "shop-ui.mjs",
+      "bytes": 12141,
+      "sha256": "4b9f0d36481b44a57c092a824a93971bf9166780fcc302a126506a4e74813bff",
+      "delivery": "precache"
+    },
+    {
+      "path": "shop.mjs",
+      "bytes": 6135,
+      "sha256": "3299568fd9de7581098e36c8e33ef127dfbe537aabdb852e82ec0c83f829d0b8",
+      "delivery": "precache"
+    },
+    {
+      "path": "shopping.mjs",
+      "bytes": 7653,
+      "sha256": "0a362f2f078d22ac31ebb544f16eb0e08118f5214ba48b5b914cbedc9c3f9c84",
+      "delivery": "precache"
+    },
+    {
+      "path": "storage-guard.mjs",
+      "bytes": 785,
+      "sha256": "e44b8b84ed96c098062b02f1633adfebaafb53b53eff7318da72965dd36f9e43",
+      "delivery": "precache"
+    },
+    {
+      "path": "story-evidence-board.mjs",
+      "bytes": 7872,
+      "sha256": "ff6a5529be2cfa0201e2e3b31da194b43eab6575fb13295a662cbe57cd46c8bd",
+      "delivery": "precache"
+    },
+    {
+      "path": "story-ui.mjs",
+      "bytes": 6917,
+      "sha256": "2111b318a7b3014a1860e726020b3ee2d88559862fc542b0a860b454c0eb73e2",
+      "delivery": "precache"
+    },
+    {
+      "path": "story.mjs",
+      "bytes": 11345,
+      "sha256": "61cf2a590b7da8db6d2ebb468fa8b5a943dba9fdba5a260be2e7872a0a48a0db",
+      "delivery": "precache"
+    },
+    {
+      "path": "style.css",
+      "bytes": 161104,
+      "sha256": "04a6cbc83997b7cd1e50296dfebb953cff0198bd80f4ca1cbabff85b813ba04b",
+      "delivery": "precache"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 8265,
+      "sha256": "c0ec30a0a29b4915590a98e097eaef6be0cb2fc1de4fb142219458c5040d74e0",
+      "delivery": "online"
+    },
+    {
+      "path": "teacher-model.mjs",
+      "bytes": 6438,
+      "sha256": "5d30fe5b58847430a35cd1dfdb47983c18b6d56fe1738f4357e8e9b8035bc205",
+      "delivery": "precache"
+    },
+    {
+      "path": "teacher.css",
+      "bytes": 6319,
+      "sha256": "ada6bf4134391a5f7f6e498ab8d441204138c688f994a4e48d54cdf9253c147b",
+      "delivery": "precache"
+    },
+    {
+      "path": "teacher.html",
+      "bytes": 1871,
+      "sha256": "a5d2846ba1c2471529cc29a788520cb8f1429bd209bfa1b30bf0c858b62e57ef",
+      "delivery": "precache"
+    },
+    {
+      "path": "teacher.mjs",
+      "bytes": 7093,
+      "sha256": "fca62cbe9cfb47474ea99467f5d6059143d10c09d654e488ed00f0d3e02f14f1",
+      "delivery": "precache"
+    },
+    {
+      "path": "touch-objects.mjs",
+      "bytes": 7495,
+      "sha256": "aac3b05429549a4d17ca633d855690c120fd83aa340fd6bd49e1b6c4e262bdc0",
+      "delivery": "precache"
+    },
+    {
+      "path": "town-explore.mjs",
+      "bytes": 5175,
+      "sha256": "31d9c42484dbbdb7d7cb9d722e5b1351c083246aa041b96ff4a9e1a3d2c8ac67",
+      "delivery": "precache"
+    },
+    {
+      "path": "trade-direct-objects.mjs",
+      "bytes": 10391,
+      "sha256": "fbee4fc86ceece6d982dc5befe7869b79b955a4ea7e7ffc5e4e52faa91eb89ba",
+      "delivery": "precache"
+    },
+    {
+      "path": "trade-ui.mjs",
+      "bytes": 12200,
+      "sha256": "f4d6b278b32c1199beb228aba02b9fb6ab1456c6ddb834ba990f6b2721ab0d74",
+      "delivery": "precache"
+    },
+    {
+      "path": "trade.mjs",
+      "bytes": 5773,
+      "sha256": "04a1d77baa2820e336a950276c1685807474f2cc0db41025b60977412e4e8c61",
+      "delivery": "precache"
+    },
+    {
+      "path": "tutorial-catalog.json",
+      "bytes": 3747,
+      "sha256": "f2466f129b4e911b922b1f165dd17971902175ff58d18fe964a6e26eacd26ee6",
+      "delivery": "precache"
+    },
+    {
+      "path": "tutorial-media.json",
+      "bytes": 1090,
+      "sha256": "45b615f755dd5552a0ad60958dd469a8628369483149fda68eb4a335c0731736",
+      "delivery": "online"
+    },
+    {
+      "path": "tutorial-media.mjs",
+      "bytes": 1224,
+      "sha256": "86fb7479cb42b403d0eb57b5ce312ce75e835bf3b94ddc1e72ba425d78e079cf",
+      "delivery": "precache"
+    },
+    {
+      "path": "visual-choice.mjs",
+      "bytes": 1869,
+      "sha256": "86ff06fda23141cba39d69f2ac4fa55863d8aa7a4ee142c5a341b9cfb51aeeb5",
+      "delivery": "precache"
+    },
+    {
+      "path": "visual-facility-menu.mjs",
+      "bytes": 6986,
+      "sha256": "6bc7463f81a89f49789150a21c43ae64bbccae86a1525d34416ab55618131bf3",
+      "delivery": "precache"
+    },
+    {
+      "path": "worksheet-route.mjs",
+      "bytes": 6125,
+      "sha256": "dc780f5ffbfc61c665a782bb3bf5f5f4fbc98cf9dcb1018d05d3de407963e3e8",
+      "delivery": "precache"
+    },
+    {
+      "path": "worksheet-w01.mjs",
+      "bytes": 2411,
+      "sha256": "e3894d8523f92129edca52f02332b89022447629cdcbab14ded08015540b2be6",
+      "delivery": "precache"
+    }
+  ],
+  "previousVersion": "1.0.0-rc.89",
+  "oldGuideMedia": "RC34 reference only; no new unapproved video published",
+  "paidPack": "preparing; noteUrl empty; price null; review null; paid attachments excluded",
+  "status": "staged-not-live"
+}
