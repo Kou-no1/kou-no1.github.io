@@ -1,7 +1,8 @@
-// RC83: public, read-only sales introduction. The paid attachment never belongs in this repo.
+// RC85: product content is separate from public sale settings. The paid attachment never belongs in this repo.
+import {SALE_CONFIG} from './learning-pack-sale-config.mjs';
 export const PRODUCT=Object.freeze({
  id:'S09-PACK-01',name:'こども経済シティ お金と街の探究ワーク',
- worksheets:14,pages:26,price:null,status:'preparing',noteUrl:'',publicationReview:null,
+ worksheets:14,pages:26,...SALE_CONFIG,
  files:Object.freeze([{name:'児童用ワーク14枚（表紙つき）',pages:15},{name:'先生・保護者用 解答・解説・授業案',pages:9},{name:'紙コイン・お買い物トレー',pages:2}])
 });
 export const PACK_TOPICS=Object.freeze([
