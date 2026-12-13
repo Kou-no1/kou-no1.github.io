@@ -80,8 +80,8 @@
         "金銭教育"
       ],
       "publishedOn": "2026-12-11",
-      "updatedOn": "2026-12-12",
-      "changeSummary": "RC83：RC82の職業・自由経営・学年別ストーリー・授業案に加え、家庭・先生向け印刷教材の紹介と無料見本を追加。教材セットの販売は準備中。",
+      "updatedOn": "2026-12-13",
+      "changeSummary": "RC84：無料印刷見本に公式URLのQRコードを追加。A4・3ページの出力を検証し、note記事・価格・購入者限定添付の確認を購入リンクの条件に追加。販売は準備中。",
       "seasonalFeature": null,
       "recommended": true,
       "status": "published",
@@ -96,16 +96,16 @@
           "url": "https://manabitane.jp/kodomo-keizai-city/learning-pack-sample.html"
         },
         {
-          "label": "検証済みRC83のソースと無料教材",
-          "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/b4407bf0c788a11812bbc645659a32cb2f5074d6"
+          "label": "検証済みRC84のソースと無料教材",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/ef4147901ce6f747dd54ef7a97182300d11f10be"
         },
         {
           "label": "学習内容・モデルの限界・参考資料",
           "url": "https://github.com/Kou-no1/kodomo-keizai-city/tree/04b3456dc7601edcfa3c1b141ad4634dcc9a86bd/docs/CONTENT.md"
         },
         {
-          "label": "RC83技術検証（全9ジョブ合格）",
-          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/48976844066"
+          "label": "RC84技術検証（全9ジョブ合格）",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/49032520736"
         },
         {
           "label": "家庭での10〜15分の活動案",
@@ -120,8 +120,8 @@
           "url": "https://manabitane.jp/kodomo-keizai-city/teacher.html"
         },
         {
-          "label": "RC83配布検証（185ファイル）",
-          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/48976844066/artifacts/16617218770"
+          "label": "RC84配布検証（186ファイル）",
+          "url": "https://github.com/Kou-no1/kodomo-keizai-city/actions/runs/49032520736/artifacts/16641951125"
         },
         {
           "label": "学年別ストーリーと授業準備",

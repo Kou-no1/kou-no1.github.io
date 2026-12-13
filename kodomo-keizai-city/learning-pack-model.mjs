@@ -1,7 +1,7 @@
 // RC83: public, read-only sales introduction. The paid attachment never belongs in this repo.
 export const PRODUCT=Object.freeze({
  id:'S09-PACK-01',name:'こども経済シティ お金と街の探究ワーク',
- worksheets:14,pages:26,price:980,status:'preparing',noteUrl:'',
+ worksheets:14,pages:26,price:null,status:'preparing',noteUrl:'',publicationReview:null,
  files:Object.freeze([{name:'児童用ワーク14枚（表紙つき）',pages:15},{name:'先生・保護者用 解答・解説・授業案',pages:9},{name:'紙コイン・お買い物トレー',pages:2}])
 });
 export const PACK_TOPICS=Object.freeze([
@@ -20,12 +20,22 @@ export const PACK_TOPICS=Object.freeze([
  ['PLUS-03','5日間の自由経営','小5〜高校','city-map','city-free.html'],
  ['PLUS-04','まちの未来を考える','小5〜高校','city-map','city-free.html']
 ].map(row=>Object.freeze(row)));
-export function publicNoteUrl(product=PRODUCT){
- if(product.status!=='published'||typeof product.noteUrl!=='string'||!product.noteUrl)return null;
+export const NOTE_ACCOUNT='manabitane_jp';
+export const PACK_REVISION='S09-PACK-01-RC83-official-qr';
+// Review fields are an operator's explicit checklist, not a network verification or purchase entitlement.
+export function purchaseInfo(product=PRODUCT){
+ if(product.status!=='published'||!Number.isSafeInteger(product.price)||product.price<=0||typeof product.noteUrl!=='string'||!product.noteUrl)return null;
+ const review=product.publicationReview;
+ if(!review||review.articleConfirmed!==true||review.priceConfirmed!==true||review.paidAttachmentConfirmed!==true||review.attachmentRevision!==PACK_REVISION)return null;
+ if(typeof review.checkedOn!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(review.checkedOn))return null;
+ const day=new Date(review.checkedOn+'T00:00:00Z');
+ if(!Number.isFinite(day.getTime())||day.toISOString().slice(0,10)!==review.checkedOn)return null;
  try{
   const url=new URL(product.noteUrl);
-  if(url.protocol!=='https:'||url.hostname!=='note.com'||url.port||url.username||url.password||url.search||url.hash)return null;
-  if(!/^\/[A-Za-z0-9_-]+\/n\/n[0-9a-f]{8,}$/i.test(url.pathname))return null;
-  return url.href;
+  if(url.protocol!=='https:'||url.hostname!=='note.com'||url.port||url.username||url.password||url.search||url.hash||url.href!==product.noteUrl)return null;
+  const route=url.pathname.split('/');
+  if(route.length!==4||route[1]!==NOTE_ACCOUNT||route[2]!=='n'||!/^n[0-9a-f]{8,32}$/.test(route[3]))return null;
+  return Object.freeze({url:url.href,price:product.price});
  }catch{return null;}
 }
+export function publicNoteUrl(product=PRODUCT){return purchaseInfo(product)?.url??null;}
