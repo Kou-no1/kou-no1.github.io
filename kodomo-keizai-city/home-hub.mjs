@@ -35,6 +35,7 @@ export function learningHub(grade){
  const g=GRADES.some(x=>x.id===grade)?grade:'free',q=encodeURIComponent(g);
  const cards=[
   ['pack','家庭・授業用の印刷教材','お金と街の探究ワーク','無料見本と教材セットの案内。','glossary/budget','教材・無料見本を見る →','learning-pack.html'],
+  ['shop-pack','第2弾・印刷教材','こども店長・お店経営実践BOOK','お店経営の10ワークと無料見本。','interior-store','店長教材を見る →','shop-pack.html'],
   ['passport','体験コレクション','まなびパスポート','体験と自分の振り返りを集める。','city-map','パスポートを見る →','passport.html'],
   ['learning-story','学年別のストーリー','街の学習ストーリー','8つの物語で予想し、数字を確かめる。','city-map','学年別に学ぶ →','learning-stories.html?grade='+q],
   ['free-city','5日間の自由経営','自由にまちを動かそう','7つの役割を操作し、商品とお金を次の日へ。','city-map','自由経営・つづきから →','city-free.html'],
