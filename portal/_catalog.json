@@ -81,14 +81,14 @@
       ],
       "publishedOn": "2026-12-11",
       "updatedOn": "2026-12-13",
-      "changeSummary": "RC84：無料印刷見本に公式URLのQRコードを追加。A4・3ページの出力を検証し、note記事・価格・購入者限定添付の確認を購入リンクの条件に追加。販売は準備中。",
+      "changeSummary": "RC84：無料印刷見本に公式URLのQRコードを追加。A4・3ページの出力を検証し、note記事・価格・購入者限定添付の確認を購入リンクの条件に追加。販売状況は教材紹介ページで案内。",
       "seasonalFeature": null,
       "recommended": true,
       "status": "published",
       "review": "eligible",
       "evidence": [
         {
-          "label": "家庭・先生向け教材セットの紹介（販売準備中）",
+          "label": "家庭・先生向け教材セット・最新の販売案内",
           "url": "https://manabitane.jp/kodomo-keizai-city/learning-pack.html"
         },
         {

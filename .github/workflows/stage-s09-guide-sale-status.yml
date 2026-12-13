@@ -1,0 +1,58 @@
+name: Verify S09 guide sale-status source
+on:
+  push:
+    branches: [fix/s09-sale-status-guide-20261213]
+    paths: ['.github/workflows/stage-s09-guide-sale-status.yml']
+permissions:
+  contents: write
+jobs:
+  stage:
+    if: github.ref == 'refs/heads/fix/s09-sale-status-guide-20261213'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild only catalog and guide outputs
+        run: |
+          python portal/build.py
+          node guide/build.mjs
+          node guide/build.mjs --check
+          python - <<'PY'
+          import json,subprocess
+          from pathlib import Path
+          for name in ['portal/_catalog.json','guide/_guide-content.json']:
+              a=json.loads(subprocess.check_output(['git','show','0a6a9013bab2be10c4c2b45f9bf558c29012bc19:'+name],text=True))
+              b=json.loads(Path(name).read_text())
+              assert {k:v for k,v in a.items() if k!='items'}=={k:v for k,v in b.items() if k!='items'}
+              if isinstance(a['items'],list):
+                  assert [x for x in a['items'] if x['id']!='kodomo-keizai-city']==[x for x in b['items'] if x['id']!='kodomo-keizai-city']
+              else:
+                  assert {k:v for k,v in a['items'].items() if k!='kodomo-keizai-city'}=={k:v for k,v in b['items'].items() if k!='kodomo-keizai-city'}
+          diff=subprocess.check_output(['git','diff','--name-only'],text=True).splitlines()
+          assert 'guide/kodomo-keizai-city/index.html' in diff
+          assert set(diff)<={'guide/kodomo-keizai-city/index.html','index.html','learn/index.html','portal/demo-media.json','guide/index.html','guide/sitemap.xml','sitemap.xml'},diff
+          PY
+          git diff --check
+      - name: Confirm runtime hashes, free sample, disabled checkout and guide links
+        run: |
+          python -m pip install playwright==1.57.0
+          google-chrome --version
+          python guide/tools/test-s09-rc84-sync.py
+      - name: Commit only generated outputs
+        run: |
+          test "$GITHUB_REF" = refs/heads/fix/s09-sale-status-guide-20261213
+          git rm -- .github/workflows/stage-s09-guide-sale-status.yml
+          git add -- guide/kodomo-keizai-city/index.html index.html learn/index.html portal/demo-media.json guide/index.html guide/sitemap.xml sitemap.xml
+          git diff --cached --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Generate S09 guide with canonical sale-status destination"
+          git push origin HEAD:refs/heads/fix/s09-sale-status-guide-20261213

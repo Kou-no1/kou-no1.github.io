@@ -31,7 +31,7 @@ try:
                 expect(link).to_be_visible()
                 href=link.get_attribute('href')
                 assert href.endswith('/'+path)
-            assert '販売準備中' in page.locator('#s09-learning-pack').inner_text()
+            assert '最新の販売状況・価格・購入方法は教材紹介ページで確認してください。' in page.locator('#s09-learning-pack').inner_text()
             page.goto(base+'/'+id+'/');page.locator('#town-heading').wait_for()
             page.wait_for_function("navigator.serviceWorker.controller?.state==='activated'",timeout=60000)
             assert page.evaluate("async()=> (await import('./core.mjs')).VERSION")=='1.0.0-rc.84'

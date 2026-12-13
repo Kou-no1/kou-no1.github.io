@@ -30,7 +30,7 @@ for attempt in range(24):
         directory=fetch('guide/').decode('utf-8')
         assert 'data-material-id="'+ID+'"' in home and 'data-student-id="'+ID+'"' in learn
         assert 'https://manabitane.jp/guide/'+ID+'/' in directory
-        assert 'RC84' in guide and '旧版RC34' in guide and '販売準備中' in guide
+        assert 'RC84' in guide and '旧版RC34' in guide and '最新の販売状況・価格・購入方法は教材紹介ページで確認してください。' in guide,'guide sale-status source missing'
         assert 'id="s09-learning-pack"' in guide,'official guide pack CTA section missing'
         assert 'href="https://manabitane.jp/kodomo-keizai-city/learning-pack.html"' in guide,'official guide pack link missing'
         assert 'href="https://manabitane.jp/kodomo-keizai-city/learning-pack-sample.html"' in guide,'official guide sample link missing'
