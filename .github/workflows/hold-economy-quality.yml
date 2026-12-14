@@ -1,0 +1,30 @@
+name: Hold economy city listing for quality review
+on:
+  push:
+    branches: [catalog/hold-economy-quality-20261214]
+permissions:
+  contents: write
+jobs:
+  stage:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: |
+          python portal/build.py
+          node guide/build.mjs
+          node guide/build.mjs --check
+          git diff --check
+          python - <<'PY'
+          import json,pathlib
+          c=json.load(open('portal/_catalog.json'))
+          assert sum(x['status']=='published' and x['review']=='eligible' for x in c['items'])==54
+          for p in ['index.html','learn/index.html','guide/index.html','sitemap.xml','guide/sitemap.xml','portal/demo-media.json']:
+              assert 'kodomo-keizai-city' not in pathlib.Path(p).read_text(),p
+          PY
+      - run: |
+          git rm .github/workflows/hold-economy-quality.yml
+          git add index.html learn/index.html guide/index.html guide/sitemap.xml sitemap.xml portal/demo-media.json
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git commit -m "Regenerate catalog without economy city"
+          git push origin HEAD:refs/heads/catalog/hold-economy-quality-20261214

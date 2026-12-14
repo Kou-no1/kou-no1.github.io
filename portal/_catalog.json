@@ -83,8 +83,8 @@
       "updatedOn": "2026-12-13",
       "changeSummary": "RC89：3商品の販売設定を一元化し、記事URLや添付版の取り違えを防止。最新販売状況は各教材ページで案内。",
       "seasonalFeature": null,
-      "recommended": true,
-      "status": "published",
+      "recommended": false,
+      "status": "draft",
       "review": "eligible",
       "evidence": [
         {
