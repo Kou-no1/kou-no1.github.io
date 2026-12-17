@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedOn": "2026-12-12",
+  "reviewedOn": "2026-12-17",
   "timeZone": "Asia/Tokyo",
   "items": [
     {
@@ -4593,6 +4593,80 @@
         {
           "label": "本番配信・公開検査の成功",
           "url": "https://github.com/Kou-no1/tsukumogami-tankentai/actions/runs/48972108651"
+        }
+      ]
+    },
+    {
+      "id": "inochi-no-monosashi",
+      "name": "いのちのものさし",
+      "description": "約0.14mmの受精卵から誕生までを、週のダイヤルでたどる小5理科「人のたんじょう」の観察教材。子宮の中を虫めがねで調べ、動物4種の育ち方とも比べられます。",
+      "subjects": [
+        "理科"
+      ],
+      "grades": [
+        5
+      ],
+      "gradeLabel": "小5",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/inochi-no-monosashi/",
+      "guideUrl": "https://manabitane.jp/guide/inochi-no-monosashi/",
+      "aliases": [
+        "人のたんじょう",
+        "人の誕生",
+        "動物の誕生",
+        "受精卵",
+        "たい児",
+        "胎児",
+        "子宮",
+        "たいばん",
+        "へそのお",
+        "羊水",
+        "メダカ",
+        "いのち"
+      ],
+      "publishedOn": "2026-12-17",
+      "updatedOn": null,
+      "changeSummary": "受精卵から誕生までの8つの節目、子宮の中の観察、動物4種との比較、12枚の成長図鑑を公開。",
+      "student": {
+        "stages": [
+          "upper"
+        ],
+        "description": "小さな点から赤ちゃんが生まれるまでを、ダイヤルを動かして見てみよう。",
+        "uses": {
+          "upper": "5年の「人のたんじょう」で、大きさの変わり方と、子宮の中のしくみを調べよう。"
+        }
+      },
+      "gradeScope": "specified",
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/catalog-sync/inochi-no-monosashi.svg",
+          "alt": "いのちのものさしのアイコン",
+          "sourceUrl": "https://manabitane.jp/inochi-no-monosashi/assets/mark.svg"
+        }
+      ],
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "evidence": [
+        {
+          "label": "公開した版のソース",
+          "url": "https://github.com/Kou-no1/inochi-no-monosashi/blob/fc9b9f2d8d642207b38dd7660b75608517ad4d92/README.md"
+        },
+        {
+          "label": "公開ページ（HTTPSで表示を確認）",
+          "url": "https://manabitane.jp/inochi-no-monosashi/"
+        },
+        {
+          "label": "アイコンの出典",
+          "url": "https://manabitane.jp/inochi-no-monosashi/assets/mark.svg"
         }
       ]
     }
