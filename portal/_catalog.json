@@ -2372,6 +2372,55 @@
       }
     },
     {
+      "id": "pdf",
+      "name": "PDF道具箱",
+      "description": "PDFの連結とPNG・JPEGへの画像変換は端末内で完結。Word文書のPDF保存手順と外部変換サイトも案内します。",
+      "subjects": [
+        "授業支援"
+      ],
+      "grades": [],
+      "gradeScope": "unspecified",
+      "gradeLabel": "学年指定なし",
+      "audiences": [
+        "先生"
+      ],
+      "appUrl": "https://manabitane.jp/pdf/",
+      "guideUrl": "https://manabitane.jp/pdf/#guide",
+      "images": [
+        {
+          "kind": "illustration",
+          "path": "/pdf/assets/toolbox.svg",
+          "alt": "PDF道具箱",
+          "sourceUrl": "https://manabitane.jp/pdf/"
+        }
+      ],
+      "aliases": [
+        "校務",
+        "PDF連結くん",
+        "PDF2PNG",
+        "Word",
+        "DOCX",
+        "結合",
+        "画像変換"
+      ],
+      "quickOrder": null,
+      "quickLabel": null,
+      "seasonalFeature": null,
+      "recommended": false,
+      "publishedOn": "2026-12-21",
+      "updatedOn": null,
+      "changeSummary": null,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "PDF道具箱の公開ページ",
+          "url": "https://manabitane.jp/pdf/"
+        }
+      ],
+      "legacyGuideUrl": null
+    },
+    {
       "id": "masume",
       "name": "マス目・罫線PDFジェネレーター",
       "description": "漢字マス・罫線・原稿用紙をA4のPDFに。列や行の数、補助線、余白を調整して、練習用の空欄プリントを作れます。",
