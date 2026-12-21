@@ -4495,7 +4495,7 @@
     {
       "id": "karada-daibouken",
       "name": "からだ大探検",
-      "description": "食べ物や血液の旅を通して、消化・呼吸・循環など体のつながりを調べる人体学習アプリ。図鑑、操作模型、映像、クイズ、観察ワークで学べます。",
+      "description": "3Dの全身模型を回して、肺や心臓、胃の位置を観察。消化管や血管の中を進みながら、食べ物や血液がどこを通るかを確かめられます。",
       "subjects": [
         "理科"
       ],
@@ -4519,20 +4519,28 @@
         "骨格",
         "筋肉",
         "細胞",
-        "人体図鑑"
+        "人体図鑑",
+        "3D",
+        "全身透視",
+        "臓器",
+        "消化管",
+        "血管",
+        "心臓",
+        "人体模型",
+        "からだのつくり"
       ],
       "publishedOn": "2026-12-12",
-      "updatedOn": null,
-      "changeSummary": "v1.0.0公開版。食べ物の旅7地点・血液の旅12地点、7つの学習コースと人体博物館。",
+      "updatedOn": "2026-12-21",
+      "changeSummary": "全身を透かして見られる3D模型を追加。消化管や血管の中を進むと、左下の模型に現在地と通った道が表示されます。",
       "student": {
         "stages": [
           "upper",
           "junior"
         ],
-        "description": "食べ物や血液が体の中をどう進むか、旅をしながら調べよう。",
+        "description": "食べ物や血液はどこを通るかな？ 3Dの体の中に入って、矢印を追いかけよう。",
         "uses": {
-          "upper": "食べ物と血液の通り道を予想し、観察して組み立てよう。",
-          "junior": "器官の働きと細胞への酸素・養分のつながりを説明しよう。"
+          "upper": "食べ物が胃の次にどこへ進むか予想して、消化管の中で確かめよう。",
+          "junior": "血管の中を進み、肺と筋肉で血液が酸素をどう受け渡すか説明しよう。"
         }
       },
       "gradeScope": "specified",
@@ -4554,7 +4562,7 @@
       "evidence": [
         {
           "label": "公開した版のソース",
-          "url": "https://github.com/Kou-no1/karada-daibouken/blob/543d24b56ce9ed888c29cb069e3bbce830dde462/README.md"
+          "url": "https://github.com/Kou-no1/karada-daibouken/blob/a1a3912dbcff771ad236e9de66e361dd3ed8152c/README.md"
         },
         {
           "label": "公開ページ（HTTPS・実行ファイル照合）",
@@ -4566,7 +4574,7 @@
         },
         {
           "label": "本番配信・公開検査の成功",
-          "url": "https://github.com/Kou-no1/karada-daibouken/actions/runs/48970427982"
+          "url": "https://github.com/Kou-no1/karada-daibouken/actions/runs/50773800096"
         }
       ]
     },
