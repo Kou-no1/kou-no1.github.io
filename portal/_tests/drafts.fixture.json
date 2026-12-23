@@ -1,0 +1,78 @@
+{
+ "note": "テスト用の下書き。説明文・学年は仮。公開カタログには未登録",
+ "items": [
+  {
+   "id": "wariai-lab",
+   "name": "ぴったり！わりあいラボ",
+   "description": "絵や液体を動かして、割合の関係を確かめる教材。",
+   "subjects": [
+    "算数"
+   ],
+   "grades": [
+    5
+   ],
+   "aliases": [],
+   "status": "draft",
+   "review": "pending",
+   "mediaTypes": [
+    "app"
+   ],
+   "purposes": [
+    "learn",
+    "experiment"
+   ],
+   "keywords": [
+    "割合",
+    "割引",
+    "濃さ"
+   ],
+   "units": [
+    {
+     "unitId": "math-5-ratio-percent",
+     "coverage": "core"
+    }
+   ]
+  },
+  {
+   "id": "rika-lab",
+   "name": "ふしぎの実験室",
+   "description": "条件を変え、予想し、実験して考察する仮想理科室。",
+   "subjects": [
+    "理科"
+   ],
+   "grades": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "aliases": [],
+   "status": "draft",
+   "review": "pending",
+   "mediaTypes": [
+    "app"
+   ],
+   "purposes": [
+    "learn",
+    "experiment"
+   ],
+   "keywords": [
+    "仮想実験"
+   ],
+   "units": [
+    {
+     "unitId": "sci-6-lever",
+     "coverage": "core"
+    },
+    {
+     "unitId": "sci-5-pendulum",
+     "coverage": "core"
+    },
+    {
+     "unitId": "sci-5-dissolution",
+     "coverage": "core"
+    }
+   ]
+  }
+ ]
+}

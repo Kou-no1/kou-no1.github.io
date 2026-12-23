@@ -1,0 +1,16 @@
+name: Portal search
+on:
+  pull_request:
+  push:
+    branches: [main, 'phase1/**']
+permissions:
+  contents: read
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 portal/tests/masters.py
+      - run: python3 portal/build.py
+      - run: git diff --exit-code -- index.html learn/index.html portal/demo-media.json
+      - run: node portal/_tests/search.test.mjs portal/_catalog.json
