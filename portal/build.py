@@ -220,6 +220,9 @@ def card(item, *, in_catalog, demo=None):
 
 
 def event_date(item):
+    # PDF道具箱の初回掲載は告知対象外。後日の更新は通常どおり掲載する。
+    if item["id"] == "pdf" and item.get("publishedOn") == "2026-12-21" and not item.get("updatedOn"):
+        return ""
     return max(item.get("updatedOn") or "", item.get("publishedOn") or "")
 
 
