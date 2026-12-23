@@ -59,6 +59,8 @@ import { createEngine, extractGrades, normalize } from "./search-core.mjs";
       card.hidden = !matches;
       if (matches) visible++;
     }
+    const term = fields.q.value.trim();
+    document.querySelector("#catalog-title").textContent = term ? "「" + term + "」の検索結果" : "全教材一覧";
     count.textContent = visible + "件の教材";
     emptyResult.hidden = visible !== 0;
     suggestions.replaceChildren();
@@ -99,7 +101,7 @@ import { createEngine, extractGrades, normalize } from "./search-core.mjs";
   function showResults() {
     filter();
     collection.focus({ preventScroll: true });
-    collection.scrollIntoView({ block: "start" });
+    collection.scrollIntoView({ block: "start", behavior: "instant" });
   }
   form.addEventListener("submit", event => {
     event.preventDefault();

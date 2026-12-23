@@ -94,12 +94,14 @@ $update_rows
 $update_archive
   </section>
   <section class="catalog" id="catalog" tabindex="-1" aria-labelledby="catalog-title"><div class="section-heading"><h2 id="catalog-title">全教材一覧</h2><span role="status" aria-live="polite" data-filter-count>${total}件の教材</span></div>
-    <div class="catalog-filters" data-enhance>
+    <details class="refine" data-enhance><summary>条件を絞り込む</summary>
+    <div class="catalog-filters">
       <label>教科<select name="subject" form="material-search"><option value="">すべての教科</option>$subject_options</select></label>
       <label>学年<select name="grade" form="material-search"><option value="">すべての学年</option>$grade_options</select></label>
       <label>対象者<select name="audience" form="material-search"><option value="">すべての対象者</option>$audience_options</select></label>
       <button type="button" class="text-button" data-filter-reset>条件を解除</button>
     </div>
+    </details>
     <p class="empty" data-filter-empty hidden>$empty_text</p>
     <div id="catalog-list" class="card-grid">
 $all_cards
