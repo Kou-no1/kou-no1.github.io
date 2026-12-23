@@ -383,3 +383,16 @@ footer { background: #f0efe7; border-top: 1px solid var(--line); margin-top: cla
 .update-archive > summary { min-height: 48px; display: list-item; padding: 12px 16px; border: 1px solid var(--line); border-radius: 10px; color: var(--blue-deep); font-weight: 700; background: transparent; overflow-wrap: anywhere; }
 .update-archive > summary:hover { background: #e3ebff; }
 .update-archive[open] > summary { margin-bottom: 8px; }
+
+[data-relax-grade] button {
+  min-height: 44px;
+  padding: 10px 18px;
+  border: 2px solid currentColor;
+  border-radius: 12px;
+  background: white;
+  color: #145648;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+[data-relax-grade] button:focus-visible { outline: 3px solid #2154ac; outline-offset: 3px; }
