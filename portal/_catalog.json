@@ -1729,6 +1729,66 @@
         {
           "unitId": "sci-6-electricity-use",
           "coverage": "part"
+        },
+        {
+          "unitId": "sci-3-living-things",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-3-sun-ground",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-3-wind-rubber",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-3-light-sound",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-3-magnets",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-3-circuit",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-3-weight",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-4-body-movement",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-4-seasons-life",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-4-rainwater",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-4-weather",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-4-moon-stars",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-4-air-water",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-4-temperature",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-4-current",
+          "coverage": "part"
         }
       ]
     },
@@ -1969,6 +2029,86 @@
       "units": [
         {
           "unitId": "sci-6-lever",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-5-pendulum",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-4-air-water",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-3-light-sound",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-5-dissolution",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-3-circuit",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-4-current",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-5-electromagnet",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-6-solution",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-5-germination",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-3-magnets",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-6-combustion",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-4-temperature",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-6-moon-sun",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-6-plant-body",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-6-strata",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-5-running-water",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-6-human-body",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-3-weight",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-4-moon-stars",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-5-weather-change",
           "coverage": "part"
         }
       ]
@@ -3904,6 +4044,14 @@
         },
         {
           "unitId": "sci-4-current",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-5-electromagnet",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-6-electricity-use",
           "coverage": "part"
         }
       ]
