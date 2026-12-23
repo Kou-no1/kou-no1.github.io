@@ -30,6 +30,7 @@ NEWS_LIMIT = 4
 BROWSER_FIELDS = (
     "id", "name", "description", "subjects", "grades", "gradeScope", "gradeLabel",
     "subjectGrades", "audiences", "appUrl", "guideUrl", "images", "aliases",
+    "units", "purposes", "keywords", "mediaTypes",
     "quickOrder", "quickLabel", "seasonalFeature", "recommended",
 )
 
@@ -124,6 +125,8 @@ def collect_demos(catalog, items):
 def browser_item(item):
     data = {key: item[key] for key in BROWSER_FIELDS if key in item}
     data["grades"] = list(GRADE_NUMBERS) if item.get("gradeScope") == "all" else item.get("grades") or []
+    if item.get("student"):
+        data["student"] = {"stages": item["student"]["stages"]}
     return data
 
 
@@ -262,6 +265,26 @@ def options(values):
     return "".join(f'<option value="{escape(str(value))}">{escape(label)}</option>' for value, label in values)
 
 
+def search_data(items):
+    units = json.loads((PORTAL / "_units.json").read_text(encoding="utf-8"))["units"]
+    synonyms = json.loads((PORTAL / "_synonyms.json").read_text(encoding="utf-8"))
+    known = {unit["id"] for unit in units}
+    if len(known) != len(units):
+        raise ValueError("Duplicate unit ID")
+    for item in items:
+        seen = set()
+        for link in item["units"]:
+            key = link["unitId"]
+            if key not in known or key in seen:
+                raise ValueError(f'{item["id"]}: invalid or duplicate unit {key}')
+            seen.add(key)
+            if "url" in link:
+                value = link["url"]
+                if not isinstance(value, str) or not value.startswith("https://") or not urlsplit(value).hostname or re.search(r"\s", value):
+                    raise ValueError(f'{item["id"]}: invalid HTTPS unit URL')
+    return {"items": items, "units": units, "synonyms": synonyms}
+
+
 def homepage_and_manifest(items, demos):
     quick = sorted((i for i in items if i.get("quickOrder") is not None), key=lambda i: i["quickOrder"])
     seasonal = sorted((i for i in items if i.get("seasonalFeature")), key=lambda i: i["seasonalFeature"]["priority"])
@@ -281,7 +304,7 @@ def homepage_and_manifest(items, demos):
         grades.append(("unspecified", "学年指定なし"))
         grade_links.append('<button type="button" data-shortcut="grade" data-value="unspecified" aria-pressed="false">学年指定なし</button>')
     # Script-data serialization must preserve Japanese text and escape HTML end tags.
-    payload = json.dumps({"items": browser_items}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    payload = json.dumps(search_data(browser_items), ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     quick_links = "\n".join(quick_link(i) for i in quick[:3])
     quick_shelf = f'<nav class="quick-launches" aria-label="主要な教材をすぐに開く">{quick_links}</nav>' if quick else ""
     default_panel = (feature(fallback, False) if fallback else
