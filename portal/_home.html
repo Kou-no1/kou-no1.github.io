@@ -94,10 +94,12 @@ $update_rows
 $update_archive
   </section>
   <section class="catalog" id="catalog" tabindex="-1" aria-labelledby="catalog-title"><div class="section-heading"><h2 id="catalog-title">全教材一覧</h2><span role="status" aria-live="polite" data-filter-count>${total}件の教材</span></div>
-    <details class="refine" data-enhance><summary>条件を絞り込む</summary>
+    <details class="refine" data-enhance><summary>学年・教科・単元・目的で絞り込む</summary>
     <div class="catalog-filters">
-      <label>教科<select name="subject" form="material-search"><option value="">すべての教科</option>$subject_options</select></label>
       <label>学年<select name="grade" form="material-search"><option value="">すべての学年</option>$grade_options</select></label>
+      <label>教科<select name="subject" form="material-search"><option value="">すべての教科</option>$subject_options</select></label>
+      <label>単元<select name="unit" form="material-search"></select></label>
+      <label>目的<select name="purpose" form="material-search"></select></label>
       <label>対象者<select name="audience" form="material-search"><option value="">すべての対象者</option>$audience_options</select></label>
       <button type="button" class="text-button" data-filter-reset>条件を解除</button>
     </div>

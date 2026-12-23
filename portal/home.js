@@ -1,3 +1,4 @@
+import { keys, purposes, readFilters, resultUrl, refine } from "./catalog-filters.mjs";
 import { createEngine, extractGrades, normalize } from "./search-core.mjs";
 
 (() => {
@@ -22,36 +23,53 @@ import { createEngine, extractGrades, normalize } from "./search-core.mjs";
   suggestions.setAttribute("aria-live", "polite");
   emptyResult.after(suggestions);
   let composing = false;
-  fields.q.value = new URLSearchParams(location.search).get("q") ?? "";
+  const panel = collection.querySelector(".refine");
+  const state = () => Object.fromEntries(keys.map(k => [k, fields[k].value]));
+  let typing = false;
+  function restore() {
+    const saved = readFilters(new URL(location.href));
+    for (const key of ["q", "subject", "grade", "audience"]) fields[key].value = saved[key];
+    typing = false;
+    filter(saved);
+  }
+  function updateOptions(select, label, options, value) {
+    select.replaceChildren(new Option(label, ""), ...options);
+    select.value = value;
+    select.disabled = !options.length;
+  }
+  function apply(isTyping = false) {
+    if (composing) return;
+    filter();
+    const next = resultUrl(location.href, state());
+    if (next !== location.href) {
+      history[typing && isTyping ? "replaceState" : "pushState"](null, "", next);
+    }
+    typing = isTyping;
+  }
+  window.addEventListener("popstate", restore);
   fields.q.addEventListener("compositionstart", () => { composing = true; });
   fields.q.addEventListener("compositionend", () => { composing = false; });
 
-  function filter() {
+  function filter(saved = state()) {
     if (composing) return;
-    const subject = fields.subject.value;
-    const grade = fields.grade.value;
-    const audience = fields.audience.value;
-    const ranked = engine.search(fields.q.value);
-    const hits = new Set(ranked.map(hit => hit.id));
-    const allowed = item => (!subject || item.subjects.includes(subject))
-      && (!audience || item.audiences.includes(audience));
-    // Match reading and tab order. Keep the original static NodeList for reset.
+    const values = { ...state(), unit: saved.unit, purpose: saved.purpose };
+    const { grade } = values;
+    const result = refine(catalog, engine.search(values.q), values);
+    updateOptions(fields.unit, "すべての単元", result.units.map(u =>
+      new Option((grade ? "" : "小" + u.grade + " ") + (values.subject ? "" : u.subject + " ") + u.name, u.id)), result.unit);
+    updateOptions(fields.purpose, "すべての目的", result.options.map(k => new Option(purposes[k], k)), result.purpose);
+    const labels = keys.slice(1).filter(k => fields[k].value).map(k => fields[k].selectedOptions[0].text);
+    panel.querySelector("summary").textContent = labels.length ? "条件　" + labels.join(" ／ ") : "学年・教科・単元・目的で絞り込む";
+    const hits = new Set(result.matches.map(i => i.id));
     let next = list.firstElementChild;
-    for (const { id } of ranked) {
+    for (const { id } of result.matches) {
       const card = byId.get(id);
       if (card !== next) list.insertBefore(card, next);
       next = card.nextElementSibling;
     }
     let visible = 0;
     for (const card of cards) {
-      const id = card.dataset.materialId;
-      const item = items.get(id);
-      // With per-subject assignments, a missing assignment means the grade is unspecified.
-      const grades = subject && item.subjectGrades ? item.subjectGrades[subject] ?? [] : item.grades;
-      const unspecified = grades.length === 0 || (!subject && item.subjectGrades
-        && item.subjects.some(name => !item.subjectGrades[name]?.length));
-      const gradeMatches = !grade || (grade === "unspecified" ? unspecified : grades.includes(Number(grade)));
-      const matches = allowed(item) && gradeMatches && hits.has(id);
+      const matches = hits.has(card.dataset.materialId);
       if (!matches && !card.hidden) {
         const demo = card.querySelector(".card-demo video");
         if (demo && !demo.paused) demo.pause();
@@ -67,7 +85,7 @@ import { createEngine, extractGrades, normalize } from "./search-core.mjs";
     if (!visible) {
       const { grades, stages, rest } = extractGrades(normalize(fields.q.value));
       if (grade || grades.length || stages.length) {
-        const alternatives = engine.search(rest).filter(hit => allowed(items.get(hit.id)));
+        const alternatives = refine(catalog, engine.search(rest), { ...state(), grade: "" }).matches;
         if (alternatives.length) {
           const button = document.createElement("button");
           button.type = "button";
@@ -90,16 +108,17 @@ import { createEngine, extractGrades, normalize } from "./search-core.mjs";
   }
 
   // Some controls belong to the form through the form attribute and live outside it.
-  function filterOnInput(event) {
-    if (event.target.form === form && !event.isComposing) filter();
-  }
-  document.addEventListener("input", filterOnInput);
-  document.addEventListener("change", event => {
-    if (event.target !== fields.q) filterOnInput(event);
+  document.addEventListener("input", event => {
+    if (event.target === fields.q && !event.isComposing) apply(true);
   });
-  document.addEventListener("compositionend", filterOnInput);
+  fields.q.addEventListener("compositionend", () => apply(true));
+  fields.q.addEventListener("blur", () => { typing = false; });
+  document.addEventListener("change", event => {
+    if (event.target.form === form && event.target !== fields.q) apply();
+  });
   function showResults() {
-    filter();
+    apply();
+    panel.open = false;
     collection.focus({ preventScroll: true });
     collection.scrollIntoView({ block: "start", behavior: "instant" });
   }
@@ -109,7 +128,7 @@ import { createEngine, extractGrades, normalize } from "./search-core.mjs";
   });
   form.addEventListener("reset", () => {
     // The reset event fires before controls regain their initial values.
-    queueMicrotask(filter);
+    queueMicrotask(() => apply());
   });
 
   const { lists, restrictToCatalog } = window.manabitaneSaved;
@@ -247,12 +266,12 @@ import { createEngine, extractGrades, normalize } from "./search-core.mjs";
     filter();
     updateSeason();
   }
-  window.addEventListener("pageshow", resume);
+  window.addEventListener("pageshow", () => { restore(); resume(); });
   document.addEventListener("visibilitychange", () => {
     if (document.visibilityState === "visible") resume();
   });
 
-  filter();
+  restore();
   refreshSaved(true);
   updateSeason();
   document.documentElement.classList.add("js");
