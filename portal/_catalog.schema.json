@@ -1,0 +1,195 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "required": [
+  "schemaVersion",
+  "reviewedOn",
+  "timeZone",
+  "items"
+ ],
+ "properties": {
+  "schemaVersion": {
+   "const": 2
+  },
+  "reviewedOn": {
+   "type": "string",
+   "format": "date"
+  },
+  "timeZone": {
+   "const": "Asia/Tokyo"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "name",
+     "description",
+     "subjects",
+     "grades",
+     "gradeLabel",
+     "audiences",
+     "aliases",
+     "appUrl",
+     "status",
+     "review",
+     "units",
+     "purposes",
+     "keywords",
+     "mediaTypes"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+     },
+     "name": {
+      "type": "string",
+      "minLength": 1
+     },
+     "description": {
+      "type": "string",
+      "minLength": 1
+     },
+     "subjects": {
+      "type": "array",
+      "items": {
+       "enum": [
+        "算数",
+        "理科",
+        "国語",
+        "社会",
+        "生活",
+        "外国語",
+        "体育",
+        "音楽",
+        "図工",
+        "家庭科",
+        "総合",
+        "プログラミング",
+        "タイピング",
+        "授業支援",
+        "学校行事"
+       ]
+      },
+      "uniqueItems": true,
+      "minItems": 1
+     },
+     "grades": {
+      "type": "array",
+      "items": {
+       "type": "integer",
+       "minimum": 1,
+       "maximum": 6
+      },
+      "uniqueItems": true
+     },
+     "gradeLabel": {
+      "type": "string",
+      "minLength": 1
+     },
+     "audiences": {
+      "type": "array",
+      "items": {
+       "enum": [
+        "家庭",
+        "授業",
+        "先生"
+       ]
+      },
+      "uniqueItems": true
+     },
+     "aliases": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      },
+      "uniqueItems": true
+     },
+     "appUrl": {
+      "type": "string",
+      "pattern": "^https://"
+     },
+     "status": {
+      "enum": [
+       "published",
+       "draft"
+      ]
+     },
+     "review": {
+      "type": "string",
+      "minLength": 1
+     },
+     "units": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "unitId",
+        "coverage"
+       ],
+       "additionalProperties": false,
+       "properties": {
+        "unitId": {
+         "type": "string",
+         "pattern": "^(math|sci)-[1-6]-[a-z0-9-]+$"
+        },
+        "coverage": {
+         "enum": [
+          "core",
+          "part",
+          "related"
+         ]
+        },
+        "url": {
+         "type": "string",
+         "pattern": "^https://"
+        }
+       }
+      }
+     },
+     "purposes": {
+      "type": "array",
+      "items": {
+       "enum": [
+        "learn",
+        "practice",
+        "review",
+        "experiment",
+        "explore",
+        "create",
+        "record",
+        "present",
+        "prep",
+        "classroom"
+       ]
+      },
+      "uniqueItems": true
+     },
+     "keywords": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      },
+      "uniqueItems": true
+     },
+     "mediaTypes": {
+      "type": "array",
+      "items": {
+       "enum": [
+        "app",
+        "print",
+        "video"
+       ]
+      },
+      "uniqueItems": true,
+      "minItems": 1
+     }
+    }
+   }
+  }
+ }
+}

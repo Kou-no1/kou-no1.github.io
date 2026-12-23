@@ -1,0 +1,1832 @@
+{
+ "schemaVersion": 1,
+ "units": [
+  {
+   "id": "math-1-numbers",
+   "subject": "算数",
+   "grade": 1,
+   "order": 1,
+   "slug": "numbers",
+   "name": "10までのかず・大きいかず",
+   "domain": "数と計算",
+   "terms": [
+    "かず",
+    "数"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g1-07ookii",
+    "g1-14ookii"
+   ]
+  },
+  {
+   "id": "math-1-addition",
+   "subject": "算数",
+   "grade": 1,
+   "order": 2,
+   "slug": "addition",
+   "name": "たしざん",
+   "domain": "数と計算",
+   "terms": [
+    "足し算",
+    "くりあがり"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g1-11tashizan",
+    "g1-09mittsu"
+   ]
+  },
+  {
+   "id": "math-1-subtraction",
+   "subject": "算数",
+   "grade": 1,
+   "order": 3,
+   "slug": "subtraction",
+   "name": "ひきざん",
+   "domain": "数と計算",
+   "terms": [
+    "引き算",
+    "くりさがり"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g1-13hikizan"
+   ]
+  },
+  {
+   "id": "math-1-clock",
+   "subject": "算数",
+   "grade": 1,
+   "order": 4,
+   "slug": "clock",
+   "name": "とけい",
+   "domain": "測定",
+   "terms": [
+    "時計",
+    "時刻"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g1-08nanji",
+    "g1-16jikan"
+   ]
+  },
+  {
+   "id": "math-1-compare",
+   "subject": "算数",
+   "grade": 1,
+   "order": 5,
+   "slug": "compare",
+   "name": "長さ・かさ・広さくらべ",
+   "domain": "測定",
+   "terms": [
+    "どちらがおおい",
+    "どちらがひろい"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g1-10ooi",
+    "g1-15hirosa"
+   ]
+  },
+  {
+   "id": "math-1-shapes",
+   "subject": "算数",
+   "grade": 1,
+   "order": 6,
+   "slug": "shapes",
+   "name": "かたち",
+   "domain": "図形",
+   "terms": [
+    "形",
+    "かたちあそび",
+    "かたちづくり"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g1-12katachi",
+    "g1-18katachi"
+   ]
+  },
+  {
+   "id": "math-1-data",
+   "subject": "算数",
+   "grade": 1,
+   "order": 7,
+   "slug": "data",
+   "name": "せいりのしかた",
+   "domain": "データの活用",
+   "terms": [
+    "表",
+    "グラフ"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g1-06seiri"
+   ]
+  },
+  {
+   "id": "math-2-graph",
+   "subject": "算数",
+   "grade": 2,
+   "order": 1,
+   "slug": "graph",
+   "name": "グラフと表",
+   "domain": "データの活用",
+   "terms": [
+    "グラフ",
+    "表"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g2-01gurafu"
+   ]
+  },
+  {
+   "id": "math-2-column-add-sub",
+   "subject": "算数",
+   "grade": 2,
+   "order": 2,
+   "slug": "column-add-sub",
+   "name": "たし算とひき算の筆算",
+   "domain": "数と計算",
+   "terms": [
+    "ひっ算",
+    "筆算"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g2-02tasizan",
+    "g2-03hikizan",
+    "g2-09hissan",
+    "g2-15tashizan"
+   ]
+  },
+  {
+   "id": "math-2-large-numbers",
+   "subject": "算数",
+   "grade": 2,
+   "order": 3,
+   "slug": "large-numbers",
+   "name": "3けた・4けたの数",
+   "domain": "数と計算",
+   "terms": [
+    "大きい数"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g2-053keta",
+    "g2-134keta"
+   ]
+  },
+  {
+   "id": "math-2-multiplication",
+   "subject": "算数",
+   "grade": 2,
+   "order": 4,
+   "slug": "multiplication",
+   "name": "かけ算（九九）",
+   "domain": "数と計算",
+   "terms": [
+    "かけ算",
+    "九九"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g2-11kakezan1",
+    "g2-12kakezan2"
+   ]
+  },
+  {
+   "id": "math-2-length",
+   "subject": "算数",
+   "grade": 2,
+   "order": 5,
+   "slug": "length",
+   "name": "長さ",
+   "domain": "測定",
+   "terms": [
+    "長さのたんい",
+    "cm",
+    "mm"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g2-04nagasa",
+    "g2-14nagasa"
+   ]
+  },
+  {
+   "id": "math-2-volume",
+   "subject": "算数",
+   "grade": 2,
+   "order": 6,
+   "slug": "volume",
+   "name": "水のかさ",
+   "domain": "測定",
+   "terms": [
+    "かさ",
+    "L",
+    "dL"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g2-06mizu"
+   ]
+  },
+  {
+   "id": "math-2-time",
+   "subject": "算数",
+   "grade": 2,
+   "order": 7,
+   "slug": "time",
+   "name": "時こくと時間",
+   "domain": "測定",
+   "terms": [
+    "時刻",
+    "時間",
+    "時計"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g2-07tokei"
+   ]
+  },
+  {
+   "id": "math-2-quadrilaterals",
+   "subject": "算数",
+   "grade": 2,
+   "order": 8,
+   "slug": "quadrilaterals",
+   "name": "三角形・四角形",
+   "domain": "図形",
+   "terms": [
+    "長方形",
+    "正方形",
+    "直角三角形"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g2-10chouhoukei"
+   ]
+  },
+  {
+   "id": "math-2-boxes",
+   "subject": "算数",
+   "grade": 2,
+   "order": 9,
+   "slug": "boxes",
+   "name": "はこの形",
+   "domain": "図形",
+   "terms": [
+    "箱の形"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g2-17hako"
+   ]
+  },
+  {
+   "id": "math-2-fractions",
+   "subject": "算数",
+   "grade": 2,
+   "order": 10,
+   "slug": "fractions",
+   "name": "分数",
+   "domain": "数と計算",
+   "terms": [
+    "分数"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g2-16bunsu"
+   ]
+  },
+  {
+   "id": "math-3-multiplication",
+   "subject": "算数",
+   "grade": 3,
+   "order": 1,
+   "slug": "multiplication",
+   "name": "かけ算",
+   "domain": "数と計算",
+   "terms": [
+    "九九",
+    "かけ算の筆算"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g3-01kuku"
+   ]
+  },
+  {
+   "id": "math-3-division",
+   "subject": "算数",
+   "grade": 3,
+   "order": 2,
+   "slug": "division",
+   "name": "わり算",
+   "domain": "数と計算",
+   "terms": [
+    "割り算",
+    "あまりのあるわり算"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g3-03warizan"
+   ]
+  },
+  {
+   "id": "math-3-column-add-sub",
+   "subject": "算数",
+   "grade": 3,
+   "order": 3,
+   "slug": "column-add-sub",
+   "name": "たし算とひき算の筆算",
+   "domain": "数と計算",
+   "terms": [
+    "筆算",
+    "暗算"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g3-04tashizan",
+    "g3-07anzan"
+   ]
+  },
+  {
+   "id": "math-3-large-numbers",
+   "subject": "算数",
+   "grade": 3,
+   "order": 4,
+   "slug": "large-numbers",
+   "name": "大きい数",
+   "domain": "数と計算",
+   "terms": [
+    "万の位"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "math-3-decimals",
+   "subject": "算数",
+   "grade": 3,
+   "order": 5,
+   "slug": "decimals",
+   "name": "小数",
+   "domain": "数と計算",
+   "terms": [
+    "小数"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "math-3-fractions",
+   "subject": "算数",
+   "grade": 3,
+   "order": 6,
+   "slug": "fractions",
+   "name": "分数",
+   "domain": "数と計算",
+   "terms": [
+    "分数"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "math-3-time",
+   "subject": "算数",
+   "grade": 3,
+   "order": 7,
+   "slug": "time",
+   "name": "時こくと時間",
+   "domain": "測定",
+   "terms": [
+    "時刻",
+    "時間"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g3-02jikoku"
+   ]
+  },
+  {
+   "id": "math-3-length",
+   "subject": "算数",
+   "grade": 3,
+   "order": 8,
+   "slug": "length",
+   "name": "長さ",
+   "domain": "測定",
+   "terms": [
+    "km",
+    "まきじゃく"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g3-05nagasa"
+   ]
+  },
+  {
+   "id": "math-3-weight",
+   "subject": "算数",
+   "grade": 3,
+   "order": 9,
+   "slug": "weight",
+   "name": "重さ",
+   "domain": "測定",
+   "terms": [
+    "g",
+    "kg",
+    "はかり"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "math-3-circle",
+   "subject": "算数",
+   "grade": 3,
+   "order": 10,
+   "slug": "circle",
+   "name": "円と球",
+   "domain": "図形",
+   "terms": [
+    "円",
+    "球",
+    "半径",
+    "直径"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "math-3-triangles",
+   "subject": "算数",
+   "grade": 3,
+   "order": 11,
+   "slug": "triangles",
+   "name": "三角形と角",
+   "domain": "図形",
+   "terms": [
+    "二等辺三角形",
+    "正三角形"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "math-3-equations",
+   "subject": "算数",
+   "grade": 3,
+   "order": 12,
+   "slug": "equations",
+   "name": "□を使った式",
+   "domain": "数と計算",
+   "terms": [
+    "しかくを使った式"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "math-3-bar-graph",
+   "subject": "算数",
+   "grade": 3,
+   "order": 13,
+   "slug": "bar-graph",
+   "name": "表と棒グラフ",
+   "domain": "データの活用",
+   "terms": [
+    "ぼうグラフ",
+    "棒グラフ"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g3-06bougurahu"
+   ]
+  },
+  {
+   "id": "math-4-large-numbers",
+   "subject": "算数",
+   "grade": 4,
+   "order": 1,
+   "slug": "large-numbers",
+   "name": "大きい数（億・兆）",
+   "domain": "数と計算",
+   "terms": [
+    "億",
+    "兆"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g4-01ookiiiazu"
+   ]
+  },
+  {
+   "id": "math-4-division",
+   "subject": "算数",
+   "grade": 4,
+   "order": 2,
+   "slug": "division",
+   "name": "わり算の筆算",
+   "domain": "数と計算",
+   "terms": [
+    "わり算",
+    "ひっ算"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g4-03warizan",
+    "g4-06warihissan"
+   ]
+  },
+  {
+   "id": "math-4-round-numbers",
+   "subject": "算数",
+   "grade": 4,
+   "order": 3,
+   "slug": "round-numbers",
+   "name": "がい数",
+   "domain": "数と計算",
+   "terms": [
+    "およその数",
+    "四捨五入"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g4-07gaisu"
+   ]
+  },
+  {
+   "id": "math-4-order-of-operations",
+   "subject": "算数",
+   "grade": 4,
+   "order": 4,
+   "slug": "order-of-operations",
+   "name": "計算のきまり",
+   "domain": "数と計算",
+   "terms": [
+    "計算の順序"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g4-08keisan"
+   ]
+  },
+  {
+   "id": "math-4-decimals",
+   "subject": "算数",
+   "grade": 4,
+   "order": 5,
+   "slug": "decimals",
+   "name": "小数のしくみと計算",
+   "domain": "数と計算",
+   "terms": [
+    "小数のかけ算",
+    "小数のわり算"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g4-05.shousuhtml",
+    "g4-13shosu"
+   ]
+  },
+  {
+   "id": "math-4-fractions",
+   "subject": "算数",
+   "grade": 4,
+   "order": 6,
+   "slug": "fractions",
+   "name": "分数",
+   "domain": "数と計算",
+   "terms": [
+    "帯分数",
+    "仮分数"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "math-4-angles",
+   "subject": "算数",
+   "grade": 4,
+   "order": 7,
+   "slug": "angles",
+   "name": "角の大きさ",
+   "domain": "図形",
+   "terms": [
+    "角度",
+    "分度器"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g4-04kaku"
+   ]
+  },
+  {
+   "id": "math-4-parallel-perpendicular",
+   "subject": "算数",
+   "grade": 4,
+   "order": 8,
+   "slug": "parallel-perpendicular",
+   "name": "垂直・平行と四角形",
+   "domain": "図形",
+   "terms": [
+    "垂直",
+    "平行",
+    "台形",
+    "ひし形"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g4-09suichoku",
+    "g4-12suichoku"
+   ]
+  },
+  {
+   "id": "math-4-solids",
+   "subject": "算数",
+   "grade": 4,
+   "order": 9,
+   "slug": "solids",
+   "name": "直方体と立方体",
+   "domain": "図形",
+   "terms": [
+    "展開図"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g4-14chokuhoutai"
+   ]
+  },
+  {
+   "id": "math-4-area",
+   "subject": "算数",
+   "grade": 4,
+   "order": 10,
+   "slug": "area",
+   "name": "面積",
+   "domain": "図形",
+   "terms": [
+    "広さ",
+    "平方メートル"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g4-11menseki"
+   ]
+  },
+  {
+   "id": "math-4-line-graph",
+   "subject": "算数",
+   "grade": 4,
+   "order": 11,
+   "slug": "line-graph",
+   "name": "折れ線グラフ",
+   "domain": "データの活用",
+   "terms": [
+    "折れ線"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g4-02oresen"
+   ]
+  },
+  {
+   "id": "math-4-patterns",
+   "subject": "算数",
+   "grade": 4,
+   "order": 12,
+   "slug": "patterns",
+   "name": "変わり方調べ",
+   "domain": "変化と関係",
+   "terms": [
+    "ともなって変わる量"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g4-10kawarikata"
+   ]
+  },
+  {
+   "id": "math-5-integers-decimals",
+   "subject": "算数",
+   "grade": 5,
+   "order": 1,
+   "slug": "integers-decimals",
+   "name": "整数と小数",
+   "domain": "数と計算",
+   "terms": [
+    "小数のしくみ"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5-01seisu"
+   ]
+  },
+  {
+   "id": "math-5-decimal-calc",
+   "subject": "算数",
+   "grade": 5,
+   "order": 2,
+   "slug": "decimal-calc",
+   "name": "小数のかけ算・わり算",
+   "domain": "数と計算",
+   "terms": [
+    "小数の倍"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5-04kakezan",
+    "g5-05-1warizan",
+    "g5-05-2shousu"
+   ]
+  },
+  {
+   "id": "math-5-multiples-divisors",
+   "subject": "算数",
+   "grade": 5,
+   "order": 3,
+   "slug": "multiples-divisors",
+   "name": "偶数と奇数・倍数と約数",
+   "domain": "数と計算",
+   "terms": [
+    "倍数",
+    "約数",
+    "偶数",
+    "奇数"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5-08baisu"
+   ]
+  },
+  {
+   "id": "math-5-fractions",
+   "subject": "算数",
+   "grade": 5,
+   "order": 4,
+   "slug": "fractions",
+   "name": "分数と小数・分数のたし算ひき算",
+   "domain": "数と計算",
+   "terms": [
+    "通分",
+    "約分"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5-09-1bunsushousu",
+    "g5-10bunsu"
+   ]
+  },
+  {
+   "id": "math-5-volume",
+   "subject": "算数",
+   "grade": 5,
+   "order": 5,
+   "slug": "volume",
+   "name": "体積",
+   "domain": "図形",
+   "terms": [
+    "直方体の体積",
+    "かさ"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5-02rittai"
+   ]
+  },
+  {
+   "id": "math-5-congruence",
+   "subject": "算数",
+   "grade": 5,
+   "order": 6,
+   "slug": "congruence",
+   "name": "合同な図形",
+   "domain": "図形",
+   "terms": [
+    "合同"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5-06godo"
+   ]
+  },
+  {
+   "id": "math-5-angles",
+   "subject": "算数",
+   "grade": 5,
+   "order": 7,
+   "slug": "angles",
+   "name": "図形の角",
+   "domain": "図形",
+   "terms": [
+    "内角の和"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5-07zukeinokaku"
+   ]
+  },
+  {
+   "id": "math-5-area",
+   "subject": "算数",
+   "grade": 5,
+   "order": 8,
+   "slug": "area",
+   "name": "三角形・四角形の面積",
+   "domain": "図形",
+   "terms": [
+    "平行四辺形",
+    "台形の面積"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5-13menseki"
+   ]
+  },
+  {
+   "id": "math-5-polygons-circle",
+   "subject": "算数",
+   "grade": 5,
+   "order": 9,
+   "slug": "polygons-circle",
+   "name": "正多角形と円周",
+   "domain": "図形",
+   "terms": [
+    "円周率",
+    "円周"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5-17enshu"
+   ]
+  },
+  {
+   "id": "math-5-proportion-intro",
+   "subject": "算数",
+   "grade": 5,
+   "order": 10,
+   "slug": "proportion-intro",
+   "name": "比例の考え・変わり方",
+   "domain": "変化と関係",
+   "terms": [
+    "比例"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5-03kawarikata",
+    "g5-16kawarikata"
+   ]
+  },
+  {
+   "id": "math-5-average",
+   "subject": "算数",
+   "grade": 5,
+   "order": 11,
+   "slug": "average",
+   "name": "平均",
+   "domain": "データの活用",
+   "terms": [
+    "平均"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5-11ave"
+   ]
+  },
+  {
+   "id": "math-5-per-unit",
+   "subject": "算数",
+   "grade": 5,
+   "order": 12,
+   "slug": "per-unit",
+   "name": "単位量あたりの大きさ",
+   "domain": "変化と関係",
+   "terms": [
+    "速さ",
+    "人口密度"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5-12taniryo"
+   ]
+  },
+  {
+   "id": "math-5-ratio-percent",
+   "subject": "算数",
+   "grade": 5,
+   "order": 13,
+   "slug": "ratio-percent",
+   "name": "割合",
+   "domain": "変化と関係",
+   "terms": [
+    "割合",
+    "百分率",
+    "歩合",
+    "パーセント"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5-14wariai"
+   ]
+  },
+  {
+   "id": "math-5-pie-band-graph",
+   "subject": "算数",
+   "grade": 5,
+   "order": 14,
+   "slug": "pie-band-graph",
+   "name": "帯グラフと円グラフ",
+   "domain": "データの活用",
+   "terms": [
+    "円グラフ",
+    "帯グラフ"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5-15gurahu"
+   ]
+  },
+  {
+   "id": "math-6-symmetry",
+   "subject": "算数",
+   "grade": 6,
+   "order": 1,
+   "slug": "symmetry",
+   "name": "対称な図形",
+   "domain": "図形",
+   "terms": [
+    "線対称",
+    "点対称"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6-01taisyo"
+   ]
+  },
+  {
+   "id": "math-6-letters",
+   "subject": "算数",
+   "grade": 6,
+   "order": 2,
+   "slug": "letters",
+   "name": "文字と式",
+   "domain": "数と計算",
+   "terms": [
+    "x",
+    "文字式"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6-02moji"
+   ]
+  },
+  {
+   "id": "math-6-fraction-calc",
+   "subject": "算数",
+   "grade": 6,
+   "order": 3,
+   "slug": "fraction-calc",
+   "name": "分数のかけ算・わり算",
+   "domain": "数と計算",
+   "terms": [
+    "分数のかけ算",
+    "分数のわり算"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6-03bunsukakezan",
+    "g6-04bunsuwarizan"
+   ]
+  },
+  {
+   "id": "math-6-ratio",
+   "subject": "算数",
+   "grade": 6,
+   "order": 4,
+   "slug": "ratio",
+   "name": "比",
+   "domain": "変化と関係",
+   "terms": [
+    "比の値",
+    "等しい比"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6-05hi"
+   ]
+  },
+  {
+   "id": "math-6-scale-drawing",
+   "subject": "算数",
+   "grade": 6,
+   "order": 5,
+   "slug": "scale-drawing",
+   "name": "拡大図と縮図",
+   "domain": "図形",
+   "terms": [
+    "縮尺"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6-06kakudaizu"
+   ]
+  },
+  {
+   "id": "math-6-circle-area",
+   "subject": "算数",
+   "grade": 6,
+   "order": 6,
+   "slug": "circle-area",
+   "name": "円の面積",
+   "domain": "図形",
+   "terms": [
+    "円の面積"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6-08kakuchumenseki"
+   ]
+  },
+  {
+   "id": "math-6-prism-volume",
+   "subject": "算数",
+   "grade": 6,
+   "order": 7,
+   "slug": "prism-volume",
+   "name": "角柱と円柱の体積",
+   "domain": "図形",
+   "terms": [
+    "角柱",
+    "円柱"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6-09kakuchutaiseki"
+   ]
+  },
+  {
+   "id": "math-6-estimate",
+   "subject": "算数",
+   "grade": 6,
+   "order": 8,
+   "slug": "estimate",
+   "name": "およその面積と体積",
+   "domain": "図形",
+   "terms": [
+    "概形"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6-10oyoso"
+   ]
+  },
+  {
+   "id": "math-6-proportion",
+   "subject": "算数",
+   "grade": 6,
+   "order": 9,
+   "slug": "proportion",
+   "name": "比例と反比例",
+   "domain": "変化と関係",
+   "terms": [
+    "比例",
+    "反比例"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6-11hirei"
+   ]
+  },
+  {
+   "id": "math-6-data",
+   "subject": "算数",
+   "grade": 6,
+   "order": 10,
+   "slug": "data",
+   "name": "データの調べ方",
+   "domain": "データの活用",
+   "terms": [
+    "中央値",
+    "最頻値",
+    "度数分布"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6-07datasirabe",
+    "g6-12-2data"
+   ]
+  },
+  {
+   "id": "math-6-combinations",
+   "subject": "算数",
+   "grade": 6,
+   "order": 11,
+   "slug": "combinations",
+   "name": "並べ方と組み合わせ方",
+   "domain": "データの活用",
+   "terms": [
+    "場合の数"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6-12narabekata"
+   ]
+  },
+  {
+   "id": "sci-3-living-things",
+   "subject": "理科",
+   "grade": 3,
+   "order": 1,
+   "slug": "living-things",
+   "name": "身の回りの生物",
+   "domain": "生命",
+   "terms": [
+    "こん虫",
+    "昆虫",
+    "植物の育ち"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "sci-3-sun-ground",
+   "subject": "理科",
+   "grade": 3,
+   "order": 2,
+   "slug": "sun-ground",
+   "name": "太陽と地面の様子",
+   "domain": "地球",
+   "terms": [
+    "かげ",
+    "日なた"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "sci-3-wind-rubber",
+   "subject": "理科",
+   "grade": 3,
+   "order": 3,
+   "slug": "wind-rubber",
+   "name": "風とゴムの力の働き",
+   "domain": "エネルギー",
+   "terms": [
+    "風の力",
+    "ゴムの力"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "sci-3-light-sound",
+   "subject": "理科",
+   "grade": 3,
+   "order": 4,
+   "slug": "light-sound",
+   "name": "光と音の性質",
+   "domain": "エネルギー",
+   "terms": [
+    "光",
+    "音",
+    "鏡"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "sci-3-magnets",
+   "subject": "理科",
+   "grade": 3,
+   "order": 5,
+   "slug": "magnets",
+   "name": "磁石の性質",
+   "domain": "エネルギー",
+   "terms": [
+    "じしゃく",
+    "磁石"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "sci-3-circuit",
+   "subject": "理科",
+   "grade": 3,
+   "order": 6,
+   "slug": "circuit",
+   "name": "電気の通り道",
+   "domain": "エネルギー",
+   "terms": [
+    "豆電球",
+    "回路"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "sci-3-weight",
+   "subject": "理科",
+   "grade": 3,
+   "order": 7,
+   "slug": "weight",
+   "name": "物と重さ",
+   "domain": "粒子",
+   "terms": [
+    "ものの重さ",
+    "体積と重さ"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "sci-4-body-movement",
+   "subject": "理科",
+   "grade": 4,
+   "order": 1,
+   "slug": "body-movement",
+   "name": "人の体のつくりと運動",
+   "domain": "生命",
+   "terms": [
+    "ほね",
+    "きん肉",
+    "関節"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "sci-4-seasons-life",
+   "subject": "理科",
+   "grade": 4,
+   "order": 2,
+   "slug": "seasons-life",
+   "name": "季節と生物",
+   "domain": "生命",
+   "terms": [
+    "季節の生き物",
+    "へちま"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "sci-4-rainwater",
+   "subject": "理科",
+   "grade": 4,
+   "order": 3,
+   "slug": "rainwater",
+   "name": "雨水の行方と地面の様子",
+   "domain": "地球",
+   "terms": [
+    "雨水",
+    "しみこみ方"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "sci-4-weather",
+   "subject": "理科",
+   "grade": 4,
+   "order": 4,
+   "slug": "weather",
+   "name": "天気の様子",
+   "domain": "地球",
+   "terms": [
+    "気温",
+    "水のゆくえ"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "sci-4-moon-stars",
+   "subject": "理科",
+   "grade": 4,
+   "order": 5,
+   "slug": "moon-stars",
+   "name": "月と星",
+   "domain": "地球",
+   "terms": [
+    "星座",
+    "月の動き"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "sci-4-air-water",
+   "subject": "理科",
+   "grade": 4,
+   "order": 6,
+   "slug": "air-water",
+   "name": "空気と水の性質",
+   "domain": "粒子",
+   "terms": [
+    "とじこめた空気"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "sci-4-temperature",
+   "subject": "理科",
+   "grade": 4,
+   "order": 7,
+   "slug": "temperature",
+   "name": "金属・水・空気と温度",
+   "domain": "粒子",
+   "terms": [
+    "温まり方",
+    "すがたを変える水"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "sci-4-current",
+   "subject": "理科",
+   "grade": 4,
+   "order": 8,
+   "slug": "current",
+   "name": "電流の働き",
+   "domain": "エネルギー",
+   "terms": [
+    "かん電池",
+    "直列",
+    "並列",
+    "電流"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": []
+  },
+  {
+   "id": "sci-5-germination",
+   "subject": "理科",
+   "grade": 5,
+   "order": 1,
+   "slug": "germination",
+   "name": "植物の発芽と成長",
+   "domain": "生命",
+   "terms": [
+    "発芽",
+    "インゲンマメ"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5_u02"
+   ]
+  },
+  {
+   "id": "sci-5-flower-fruit",
+   "subject": "理科",
+   "grade": 5,
+   "order": 2,
+   "slug": "flower-fruit",
+   "name": "花から実へ",
+   "domain": "生命",
+   "terms": [
+    "受粉",
+    "結実",
+    "花のつくり"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5_u04"
+   ]
+  },
+  {
+   "id": "sci-5-fish-birth",
+   "subject": "理科",
+   "grade": 5,
+   "order": 3,
+   "slug": "fish-birth",
+   "name": "魚のたんじょう",
+   "domain": "生命",
+   "terms": [
+    "メダカ",
+    "卵の変化"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5_u03"
+   ]
+  },
+  {
+   "id": "sci-5-human-birth",
+   "subject": "理科",
+   "grade": 5,
+   "order": 4,
+   "slug": "human-birth",
+   "name": "人のたんじょう",
+   "domain": "生命",
+   "terms": [
+    "受精卵",
+    "胎児"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5_u08"
+   ]
+  },
+  {
+   "id": "sci-5-weather-change",
+   "subject": "理科",
+   "grade": 5,
+   "order": 5,
+   "slug": "weather-change",
+   "name": "天気の変化",
+   "domain": "地球",
+   "terms": [
+    "雲と天気"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5_u01"
+   ]
+  },
+  {
+   "id": "sci-5-typhoon",
+   "subject": "理科",
+   "grade": 5,
+   "order": 6,
+   "slug": "typhoon",
+   "name": "台風と天気の変化",
+   "domain": "地球",
+   "terms": [
+    "台風",
+    "防災"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5_u05"
+   ]
+  },
+  {
+   "id": "sci-5-running-water",
+   "subject": "理科",
+   "grade": 5,
+   "order": 7,
+   "slug": "running-water",
+   "name": "流れる水のはたらき",
+   "domain": "地球",
+   "terms": [
+    "川",
+    "しん食",
+    "たい積"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5_u06"
+   ]
+  },
+  {
+   "id": "sci-5-dissolution",
+   "subject": "理科",
+   "grade": 5,
+   "order": 8,
+   "slug": "dissolution",
+   "name": "物のとけ方",
+   "domain": "粒子",
+   "terms": [
+    "もののとけ方",
+    "溶解",
+    "水溶液の重さ",
+    "ミョウバン"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5_u07"
+   ]
+  },
+  {
+   "id": "sci-5-pendulum",
+   "subject": "理科",
+   "grade": 5,
+   "order": 9,
+   "slug": "pendulum",
+   "name": "ふりこのきまり",
+   "domain": "エネルギー",
+   "terms": [
+    "振り子",
+    "ふりこ"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5_u10"
+   ]
+  },
+  {
+   "id": "sci-5-electromagnet",
+   "subject": "理科",
+   "grade": 5,
+   "order": 10,
+   "slug": "electromagnet",
+   "name": "電流がうみ出す力",
+   "domain": "エネルギー",
+   "terms": [
+    "電磁石",
+    "電流がつくる磁力"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g5_u09"
+   ]
+  },
+  {
+   "id": "sci-6-combustion",
+   "subject": "理科",
+   "grade": 6,
+   "order": 1,
+   "slug": "combustion",
+   "name": "物の燃え方と空気",
+   "domain": "粒子",
+   "terms": [
+    "燃焼",
+    "ものの燃え方",
+    "酸素",
+    "二酸化炭素"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6_u01"
+   ]
+  },
+  {
+   "id": "sci-6-human-body",
+   "subject": "理科",
+   "grade": 6,
+   "order": 2,
+   "slug": "human-body",
+   "name": "動物のからだのはたらき",
+   "domain": "生命",
+   "terms": [
+    "人体",
+    "呼吸",
+    "消化",
+    "血液",
+    "心臓",
+    "肺"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6_u02"
+   ]
+  },
+  {
+   "id": "sci-6-plant-body",
+   "subject": "理科",
+   "grade": 6,
+   "order": 3,
+   "slug": "plant-body",
+   "name": "植物のからだのはたらき",
+   "domain": "生命",
+   "terms": [
+    "光合成",
+    "でんぷん",
+    "蒸散"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6_u03"
+   ]
+  },
+  {
+   "id": "sci-6-ecology",
+   "subject": "理科",
+   "grade": 6,
+   "order": 4,
+   "slug": "ecology",
+   "name": "生き物どうしのかかわり",
+   "domain": "生命",
+   "terms": [
+    "食物連鎖",
+    "生物と環境"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6_u04",
+    "g6_u11"
+   ]
+  },
+  {
+   "id": "sci-6-moon-sun",
+   "subject": "理科",
+   "grade": 6,
+   "order": 5,
+   "slug": "moon-sun",
+   "name": "月の形と太陽",
+   "domain": "地球",
+   "terms": [
+    "月の満ち欠け",
+    "月の形"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6_u05"
+   ]
+  },
+  {
+   "id": "sci-6-strata",
+   "subject": "理科",
+   "grade": 6,
+   "order": 6,
+   "slug": "strata",
+   "name": "大地のつくり",
+   "domain": "地球",
+   "terms": [
+    "地層",
+    "化石"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6_u06"
+   ]
+  },
+  {
+   "id": "sci-6-earth-change",
+   "subject": "理科",
+   "grade": 6,
+   "order": 7,
+   "slug": "earth-change",
+   "name": "変わり続ける大地",
+   "domain": "地球",
+   "terms": [
+    "火山",
+    "地震"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6_u07"
+   ]
+  },
+  {
+   "id": "sci-6-lever",
+   "subject": "理科",
+   "grade": 6,
+   "order": 8,
+   "slug": "lever",
+   "name": "てこのはたらき",
+   "domain": "エネルギー",
+   "terms": [
+    "てこ",
+    "支点",
+    "力点",
+    "作用点",
+    "てこの規則性",
+    "てこのきまり"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6_u08"
+   ]
+  },
+  {
+   "id": "sci-6-solution",
+   "subject": "理科",
+   "grade": 6,
+   "order": 9,
+   "slug": "solution",
+   "name": "水溶液の性質とはたらき",
+   "domain": "粒子",
+   "terms": [
+    "水溶液",
+    "リトマス紙",
+    "酸性",
+    "アルカリ性"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6_u10"
+   ]
+  },
+  {
+   "id": "sci-6-electricity-use",
+   "subject": "理科",
+   "grade": 6,
+   "order": 10,
+   "slug": "electricity-use",
+   "name": "電気と私たちのくらし",
+   "domain": "エネルギー",
+   "terms": [
+    "電気の利用",
+    "発電",
+    "蓄電"
+   ],
+   "curriculum": "H29",
+   "intro": null,
+   "legacyIds": [
+    "g6_u09"
+   ]
+  }
+ ]
+}

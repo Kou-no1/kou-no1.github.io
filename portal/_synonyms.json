@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "groups": [
+    {"id":"kanji","surfaces":["漢字","かんじ"]},
+    {"id":"print","surfaces":["プリント","ワークシート","印刷"],"mediaType":"print"},
+    {"id":"drill","surfaces":["ドリル","練習","れんしゅう"],"purpose":"practice"},
+    {"id":"review","surfaces":["復習","ふくしゅう","学び直し"],"purpose":"review"},
+    {"id":"experiment","surfaces":["実験","じっけん"],"purpose":"experiment"},
+    {"id":"video","surfaces":["動画","ビデオ"],"mediaType":"video"},
+    {"id":"app","surfaces":["アプリ"],"mediaType":"app"},
+    {"id":"ratio","surfaces":["割合","わりあい"],"narrower":["百分率","パーセント","歩合"]},
+    {"id":"lever","surfaces":["てこ","梃子"]},
+    {"id":"pendulum","surfaces":["ふりこ","振り子"]},
+    {"id":"dissolve","surfaces":["とけ方","溶け方","溶解"]},
+    {"id":"circuit","surfaces":["回路","かいろ"]},
+    {"id":"area","surfaces":["面積","めんせき"]},
+    {"id":"fraction","surfaces":["分数","ぶんすう"]},
+    {"id":"decimal","surfaces":["小数","しょうすう"]},
+    {"id":"kuku","surfaces":["九九","くく"]},
+    {"id":"math","surfaces":["算数","さんすう"],"subject":"算数"},
+    {"id":"science","surfaces":["理科","りか"],"subject":"理科"},
+    {"id":"japanese","surfaces":["国語","こくご"],"subject":"国語"},
+    {"id":"social","surfaces":["社会","しゃかい"],"subject":"社会"},
+    {"id":"english","surfaces":["外国語","英語","えいご"],"subject":"外国語"}
+  ],
+  "stopwords": ["の","と","を","で","に","用","向け","教材","学習"]
+}
