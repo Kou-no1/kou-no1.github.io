@@ -37,8 +37,7 @@ export function createEngine({ items, units, synonyms }) {
   const words = [...dict].filter(w => w.length >= 2 && !w.includes(" ")).sort((a, b) => b.length - a.length);
 
   function segment(chunk) {
-    // 入力途中でも、索引にそのままある語を辞書で分断しない。
-    if (dict.has(chunk) || index.some(d => scoreTerm(d, chunk) > 0)) return [chunk];
+    if (dict.has(chunk)) return [chunk];
     const out = []; let rest = "", i = 0;
     const flush = () => { if (rest && !stop.has(rest)) out.push(rest); rest = ""; };
     while (i < chunk.length) {
@@ -53,7 +52,7 @@ export function createEngine({ items, units, synonyms }) {
     return out;
   }
 
-  // ひらがな1〜2文字の語は、直前がひらがなの位置では一致させない（「してコピー」≠「てこ」）
+  // 短いひらがな語は、直前がひらがなの位置では一致させない（「してコピー」≠「てこ」）
   function contains(text, term) {
     const weak = /^[ぁ-ゖ]{1,2}$/.test(term);
     for (let p = text.indexOf(term); p !== -1; p = text.indexOf(term, p + 1))
@@ -70,7 +69,8 @@ export function createEngine({ items, units, synonyms }) {
       units: links.map(l => ({ grade: l.unit.grade, coverage: l.coverage, terms: [l.unit.name, ...l.unit.terms].map(normalize) })),
       description: normalize(item.description),
       subjects: item.subjects.map(normalize),
-      labels: [item.gradeLabel, ...(item.audiences ?? []).map(a => a + "向け")].map(normalize),
+      // 旧検索が対象にしていた項目（対象者・学年表示）
+      extra: normalize([...(item.audiences ?? []).map(a => a + "向け"), item.gradeLabel].join(" ")),
     };
   });
 
@@ -83,7 +83,8 @@ export function createEngine({ items, units, synonyms }) {
       if (u.terms.some(t => t === term || (term.length >= 2 && contains(t, term)))) best = Math.max(best, UNIT[u.coverage]);
     if (d.keywords.some(k => contains(k, term))) best = Math.max(best, 30);
     if (d.subjects.includes(term)) best = Math.max(best, 20);
-    if (contains(d.description, term) || d.labels.some(label => contains(label, term))) best = Math.max(best, 10);
+    if (contains(d.description, term)) best = Math.max(best, 10);
+    if (contains(d.extra, term)) best = Math.max(best, 5);
     return best;
   }
 
@@ -98,10 +99,12 @@ export function createEngine({ items, units, synonyms }) {
     return best;
   }
 
-  const titles = new Set(index.map(d => d.name));
+  // そのままどこかに含まれる語（タイトルの入力途中など）は分割しない
+  const literal = chunk => index.some(d => [d.name, d.description, d.extra, ...d.keywords].some(t => contains(t, chunk)));
   function parse(query) {
     const { rest, grades, stages } = extractGrades(normalize(query));
-    const tokens = titles.has(rest) ? [rest] : rest.split(" ").filter(Boolean).flatMap(segment).filter(t => !stop.has(t));
+    const tokens = index.some(d => d.name === rest) ? [rest]
+      : rest.split(" ").filter(Boolean).flatMap(c => literal(c) ? [c] : segment(c)).filter(t => !stop.has(t));
     return { tokens, grades, stages };
   }
 
