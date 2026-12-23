@@ -53,4 +53,37 @@ assert.deepEqual(live.parse("中学1年").grades, []);
 assert(ids(live, "小3 中1").includes("kotoba-no-tane"));
 assert(ids(live, "小5 割合").includes("math-portal"));
 assert(!ids(live, "てこ").includes("rubi-furi"));
-console.log("13 cases + generated catalog checks passed");
+
+// main c35d441 の home.js と同じ索引。新しい検索結果への追加は許容する。
+const legacyNormalize = text => text.normalize("NFKC").toLowerCase()
+  .replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60));
+const legacy = new Map(payload.items.map(item => {
+  const gradeNames = item.grades.flatMap(g => ["小" + g, "小学" + g + "年生", g + "年生"]);
+  const fields = [item.name, item.description, ...item.aliases, ...item.subjects,
+    ...item.audiences.map(a => a + "向け"), item.gradeLabel, ...gradeNames];
+  return [item.id, legacyNormalize(fields.join(" "))];
+}));
+const missing = [];
+for (const query of ["授業向け", "家庭向け", "先生向け", "学年指定なし", "幼児"]) {
+  const oldIds = [...legacy].filter(([, text]) => text.includes(legacyNormalize(query))).map(([id]) => id);
+  assert(oldIds.length > 0, query);
+  const actual = new Set(ids(live, query));
+  const lost = oldIds.filter(id => !actual.has(id));
+  console.log(query, oldIds.length, "legacy hits, missing", lost.length);
+  if (lost.length) missing.push([query, lost]);
+}
+let prefixes = 0;
+for (const { name, id } of published) {
+  const chars = Array.from(name);
+  for (let n = 2; n <= chars.length; n++) {
+    const prefix = chars.slice(0, n).join("");
+    prefixes++;
+    if (!ids(live, prefix).includes(id)) missing.push([prefix, id]);
+  }
+}
+for (const [q, id] of [["グラフ", "nawatobi-card"], ["しくみ", "denki-no-hoshi"]]) {
+  if (!ids(live, q).includes(id)) missing.push([q, id]);
+}
+console.log(prefixes, "prefixes,", missing.length, "regressions");
+assert.deepEqual(missing, []);
+console.log("13 cases + generated catalog and regression checks passed");

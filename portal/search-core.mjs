@@ -37,7 +37,8 @@ export function createEngine({ items, units, synonyms }) {
   const words = [...dict].filter(w => w.length >= 2 && !w.includes(" ")).sort((a, b) => b.length - a.length);
 
   function segment(chunk) {
-    if (dict.has(chunk)) return [chunk];
+    // 入力途中でも、索引にそのままある語を辞書で分断しない。
+    if (dict.has(chunk) || index.some(d => scoreTerm(d, chunk) > 0)) return [chunk];
     const out = []; let rest = "", i = 0;
     const flush = () => { if (rest && !stop.has(rest)) out.push(rest); rest = ""; };
     while (i < chunk.length) {
@@ -52,9 +53,9 @@ export function createEngine({ items, units, synonyms }) {
     return out;
   }
 
-  // 短いひらがな語は、直前がひらがなの位置では一致させない（「してコピー」≠「てこ」）
+  // ひらがな1〜2文字の語は、直前がひらがなの位置では一致させない（「してコピー」≠「てこ」）
   function contains(text, term) {
-    const weak = /^[ぁ-ゖ]{1,3}$/.test(term);
+    const weak = /^[ぁ-ゖ]{1,2}$/.test(term);
     for (let p = text.indexOf(term); p !== -1; p = text.indexOf(term, p + 1))
       if (!weak || p === 0 || !/[ぁ-ゖ]/.test(text[p - 1])) return true;
     return false;
@@ -69,6 +70,7 @@ export function createEngine({ items, units, synonyms }) {
       units: links.map(l => ({ grade: l.unit.grade, coverage: l.coverage, terms: [l.unit.name, ...l.unit.terms].map(normalize) })),
       description: normalize(item.description),
       subjects: item.subjects.map(normalize),
+      labels: [item.gradeLabel, ...(item.audiences ?? []).map(a => a + "向け")].map(normalize),
     };
   });
 
@@ -81,7 +83,7 @@ export function createEngine({ items, units, synonyms }) {
       if (u.terms.some(t => t === term || (term.length >= 2 && contains(t, term)))) best = Math.max(best, UNIT[u.coverage]);
     if (d.keywords.some(k => contains(k, term))) best = Math.max(best, 30);
     if (d.subjects.includes(term)) best = Math.max(best, 20);
-    if (contains(d.description, term)) best = Math.max(best, 10);
+    if (contains(d.description, term) || d.labels.some(label => contains(label, term))) best = Math.max(best, 10);
     return best;
   }
 
