@@ -96,15 +96,15 @@ export function createEngine({ items, units, synonyms }) {
     return best;
   }
 
+  const titles = new Set(index.map(d => d.name));
   function parse(query) {
     const { rest, grades, stages } = extractGrades(normalize(query));
-    const tokens = rest.split(" ").filter(Boolean).flatMap(segment).filter(t => !stop.has(t));
+    const tokens = titles.has(rest) ? [rest] : rest.split(" ").filter(Boolean).flatMap(segment).filter(t => !stop.has(t));
     return { tokens, grades, stages };
   }
 
-  function search(query, { ignoreGrades = false } = {}) {
+  function search(query) {
     const { tokens, grades, stages } = parse(query);
-    if (ignoreGrades) { grades.length = 0; stages.length = 0; }
     const hits = [];
     for (const d of index) {
       let score = 0, ok = true;

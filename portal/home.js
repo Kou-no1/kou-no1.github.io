@@ -1,4 +1,4 @@
-import { createEngine } from "./search-core.mjs";
+import { createEngine, extractGrades, normalize } from "./search-core.mjs";
 
 (() => {
   "use strict";
@@ -15,11 +15,33 @@ import { createEngine } from "./search-core.mjs";
 
   const engine = createEngine(catalog);
 
+  const list = document.querySelector("#catalog-list");
+  const byId = new Map(Array.from(cards, card => [card.dataset.materialId, card]));
+  const suggestions = document.createElement("div");
+  suggestions.dataset.relaxGrade = "";
+  suggestions.setAttribute("aria-live", "polite");
+  emptyResult.after(suggestions);
+  let composing = false;
+  fields.q.value = new URLSearchParams(location.search).get("q") ?? "";
+  fields.q.addEventListener("compositionstart", () => { composing = true; });
+  fields.q.addEventListener("compositionend", () => { composing = false; });
+
   function filter() {
+    if (composing) return;
     const subject = fields.subject.value;
     const grade = fields.grade.value;
     const audience = fields.audience.value;
-    const hits = new Set(engine.search(fields.q.value).map(hit => hit.id));
+    const ranked = engine.search(fields.q.value);
+    const hits = new Set(ranked.map(hit => hit.id));
+    const allowed = item => (!subject || item.subjects.includes(subject))
+      && (!audience || item.audiences.includes(audience));
+    // Match reading and tab order. Keep the original static NodeList for reset.
+    let next = list.firstElementChild;
+    for (const { id } of ranked) {
+      const card = byId.get(id);
+      if (card !== next) list.insertBefore(card, next);
+      next = card.nextElementSibling;
+    }
     let visible = 0;
     for (const card of cards) {
       const id = card.dataset.materialId;
@@ -29,10 +51,7 @@ import { createEngine } from "./search-core.mjs";
       const unspecified = grades.length === 0 || (!subject && item.subjectGrades
         && item.subjects.some(name => !item.subjectGrades[name]?.length));
       const gradeMatches = !grade || (grade === "unspecified" ? unspecified : grades.includes(Number(grade)));
-      const matches = (!subject || item.subjects.includes(subject))
-        && gradeMatches
-        && (!audience || item.audiences.includes(audience))
-        && hits.has(id);
+      const matches = allowed(item) && gradeMatches && hits.has(id);
       if (!matches && !card.hidden) {
         const demo = card.querySelector(".card-demo video");
         if (demo && !demo.paused) demo.pause();
@@ -42,6 +61,27 @@ import { createEngine } from "./search-core.mjs";
     }
     count.textContent = visible + "件の教材";
     emptyResult.hidden = visible !== 0;
+    suggestions.replaceChildren();
+    if (!visible) {
+      const { grades, stages, rest } = extractGrades(normalize(fields.q.value));
+      if (grade || grades.length || stages.length) {
+        const alternatives = engine.search(rest).filter(hit => allowed(items.get(hit.id)));
+        if (alternatives.length) {
+          const button = document.createElement("button");
+          button.type = "button";
+          button.textContent = "学年を外して" + alternatives.length + "件を見る";
+          button.addEventListener("click", () => {
+            fields.grade.value = "";
+            if (grades.length || stages.length) fields.q.value = rest;
+            showResults();
+          });
+          const preview = document.createElement("p");
+          preview.textContent = "学年を外した候補　" + alternatives.slice(0, 3)
+            .map(hit => items.get(hit.id).name).join("、");
+          suggestions.append(preview, button);
+        }
+      }
+    }
     for (const shortcut of document.querySelectorAll("[data-shortcut]")) {
       shortcut.setAttribute("aria-pressed", String(fields[shortcut.dataset.shortcut].value === shortcut.dataset.value));
     }
@@ -52,7 +92,9 @@ import { createEngine } from "./search-core.mjs";
     if (event.target.form === form && !event.isComposing) filter();
   }
   document.addEventListener("input", filterOnInput);
-  document.addEventListener("change", filterOnInput);
+  document.addEventListener("change", event => {
+    if (event.target !== fields.q) filterOnInput(event);
+  });
   document.addEventListener("compositionend", filterOnInput);
   function showResults() {
     filter();
