@@ -1,3 +1,5 @@
+import { createEngine } from "./search-core.mjs";
+
 (() => {
   "use strict";
 
@@ -11,25 +13,13 @@
   const emptyResult = document.querySelector("[data-filter-empty]");
   const status = document.querySelector("[data-portal-status]");
 
-  // Normalize full-width characters and katakana so both Japanese input modes work.
-  function normalize(text) {
-    return text.normalize("NFKC").toLowerCase().replace(/[ァ-ヶ]/g, kana =>
-      String.fromCharCode(kana.charCodeAt(0) - 0x60)
-    );
-  }
-
-  const index = new Map(catalog.items.map(item => {
-    const gradeNames = item.grades.flatMap(grade => ["小" + grade, "小学" + grade + "年生", grade + "年生"]);
-    const searchText = [item.name, item.description, ...item.aliases, ...item.subjects,
-      ...item.audiences.map(audience => audience + "向け"), item.gradeLabel, ...gradeNames];
-    return [item.id, normalize(searchText.join(" "))];
-  }));
+  const engine = createEngine(catalog);
 
   function filter() {
     const subject = fields.subject.value;
     const grade = fields.grade.value;
     const audience = fields.audience.value;
-    const words = normalize(fields.q.value).trim().split(/\s+/).filter(Boolean);
+    const hits = new Set(engine.search(fields.q.value).map(hit => hit.id));
     let visible = 0;
     for (const card of cards) {
       const id = card.dataset.materialId;
@@ -42,7 +32,7 @@
       const matches = (!subject || item.subjects.includes(subject))
         && gradeMatches
         && (!audience || item.audiences.includes(audience))
-        && words.every(word => index.get(id).includes(word));
+        && hits.has(id);
       if (!matches && !card.hidden) {
         const demo = card.querySelector(".card-demo video");
         if (demo && !demo.paused) demo.pause();
