@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "reviewedOn": "2026-12-17",
   "timeZone": "Asia/Tokyo",
   "items": [
@@ -180,7 +180,17 @@
           "junior": "銀行・税・経済循環を架空の条件で比べ、理由を説明しよう。",
           "senior": "単利と複利、返済、為替の変化を複数の立場から検討しよう。"
         }
-      }
+      },
+      "mediaTypes": [
+        "app",
+        "print"
+      ],
+      "purposes": [
+        "learn",
+        "explore"
+      ],
+      "keywords": [],
+      "units": []
     },
     {
       "id": "nawatobi-card",
@@ -290,7 +300,17 @@
           "middle": "わざを選んで、練習した日を残そう。",
           "upper": "回数のグラフを見て、次の練習の目あてを決めよう。"
         }
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "record"
+      ],
+      "keywords": [
+        "なわとび"
+      ],
+      "units": []
     },
     {
       "id": "keisan-no-hoshi",
@@ -391,7 +411,31 @@
           "middle": "かけ算とわり算をくり返し練習しよう。",
           "upper": "発展コースで、小数や分数の計算に挑戦しよう。"
         }
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "practice"
+      ],
+      "keywords": [
+        "計算",
+        "九九"
+      ],
+      "units": [
+        {
+          "unitId": "math-1-addition",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-1-subtraction",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-2-multiplication",
+          "coverage": "part"
+        }
+      ]
     },
     {
       "id": "todofuken",
@@ -490,7 +534,19 @@
           "middle": "県の形をよく見て、日本地図にはめよう。",
           "upper": "小4の復習に、まだ迷う都道府県の場所を確かめよう。"
         }
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "learn",
+        "practice"
+      ],
+      "keywords": [
+        "都道府県",
+        "地図"
+      ],
+      "units": []
     },
     {
       "id": "sekaiisan",
@@ -589,7 +645,18 @@
           "junior": "地理の調べ学習に。国や大陸ごとに遺産の分布を比べよう。",
           "senior": "地理の探究の入口に。世界遺産の分布を調べ、大円に沿った日本からの距離を比べよう。"
         }
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "explore"
+      ],
+      "keywords": [
+        "世界遺産",
+        "地球儀"
+      ],
+      "units": []
     },
     {
       "id": "kotoba-no-tane",
@@ -686,7 +753,22 @@
         "src": "/portal/assets/demos/kotoba-no-tane.mp4",
         "poster": "/portal/assets/demos/kotoba-no-tane.webp",
         "label": "「星」を選び、なぞり書きの用紙を作る従来の操作例（旧版画面）"
-      }
+      },
+      "mediaTypes": [
+        "app",
+        "print"
+      ],
+      "purposes": [
+        "practice",
+        "prep"
+      ],
+      "keywords": [
+        "漢字",
+        "筆順",
+        "漢字テスト",
+        "熟語"
+      ],
+      "units": []
     },
     {
       "id": "kanken",
@@ -814,7 +896,19 @@
           "upper": "https://manabitane.jp/kanken/?grade=6#/home",
           "junior": "https://manabitane.jp/kanken/?grade=4#/home"
         }
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "practice",
+        "review"
+      ],
+      "keywords": [
+        "漢字",
+        "漢検"
+      ],
+      "units": []
     },
     {
       "id": "yoyaku-navi",
@@ -888,7 +982,17 @@
           "upper": "「チャレンジ」の説明文を読んで、中心の考えをまとめよう。",
           "junior": "要約の基礎の復習に。説明文から要点を選び、100字ほどで書こう。"
         }
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "practice"
+      ],
+      "keywords": [
+        "要約"
+      ],
+      "units": []
     },
     {
       "id": "katachi-no-hoshi",
@@ -1019,7 +1123,18 @@
           "junior": "https://manabitane.jp/katachi-no-hoshi/#task/jr-similar",
           "senior": "https://manabitane.jp/katachi-no-hoshi/#unit/hs1"
         }
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "learn",
+        "experiment"
+      ],
+      "keywords": [
+        "図形"
+      ],
+      "units": []
     },
     {
       "id": "graph-no-tane",
@@ -1118,7 +1233,32 @@
           "junior": "グラフの読み書きの復習に。調査の目的に合うグラフを選び、数字を根拠に説明しよう。",
           "senior": "探究レポートの下準備に。集めた数値をグラフにして、調査条件と読み取れたことを整理しよう。"
         }
-      }
+      },
+      "mediaTypes": [
+        "app",
+        "print"
+      ],
+      "purposes": [
+        "learn",
+        "create"
+      ],
+      "keywords": [
+        "グラフ"
+      ],
+      "units": [
+        {
+          "unitId": "math-3-bar-graph",
+          "coverage": "core"
+        },
+        {
+          "unitId": "math-4-line-graph",
+          "coverage": "core"
+        },
+        {
+          "unitId": "math-5-pie-band-graph",
+          "coverage": "core"
+        }
+      ]
     },
     {
       "id": "rekishi-quiz",
@@ -1209,7 +1349,17 @@
           "upper": "小6の基本コースで、歴史に登場する人物を知ろう。",
           "junior": "日本史の基礎の復習に。小6の人物クイズで、人物とその仕事を結びつけよう。"
         }
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "practice"
+      ],
+      "keywords": [
+        "歴史"
+      ],
+      "units": []
     },
     {
       "id": "chizukigo",
@@ -1295,7 +1445,17 @@
         "uses": {
           "middle": "記号を見て名前を選んだら、名前から記号もさがそう。"
         }
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "practice"
+      ],
+      "keywords": [
+        "地図記号"
+      ],
+      "units": []
     },
     {
       "id": "shakai-journey",
@@ -1385,7 +1545,16 @@
           "upper": "産業・歴史・政治の駅で、地図や資料から答えを探そう。",
           "junior": "「中学」タブで地理・歴史・公民を選ぼう。資料を比べて、答えの根拠を考えよう。"
         }
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "practice",
+        "review"
+      ],
+      "keywords": [],
+      "units": []
     },
     {
       "id": "science-rpg",
@@ -1471,7 +1640,97 @@
           "upper": "5年・6年の単元を選んで、まちがえた問題に再挑戦しよう。",
           "junior": "小学校理科からの橋渡しに。研究を進めると、濃度や抵抗など「中学への橋」が開くよ。"
         }
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "practice",
+        "review"
+      ],
+      "keywords": [],
+      "units": [
+        {
+          "unitId": "sci-5-germination",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-5-flower-fruit",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-5-fish-birth",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-5-human-birth",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-5-weather-change",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-5-typhoon",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-5-running-water",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-5-dissolution",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-5-pendulum",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-5-electromagnet",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-6-combustion",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-6-human-body",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-6-plant-body",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-6-ecology",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-6-moon-sun",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-6-strata",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-6-earth-change",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-6-lever",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-6-solution",
+          "coverage": "part"
+        },
+        {
+          "unitId": "sci-6-electricity-use",
+          "coverage": "part"
+        }
+      ]
     },
     {
       "id": "tsukinokatachi",
@@ -1564,7 +1823,23 @@
         "stageUrls": {
           "junior": "https://manabitane.jp/tsukinokatachi/venus.html"
         }
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "experiment",
+        "explore"
+      ],
+      "keywords": [
+        "月の満ち欠け"
+      ],
+      "units": [
+        {
+          "unitId": "sci-6-moon-sun",
+          "coverage": "core"
+        }
+      ]
     },
     {
       "id": "detective-science",
@@ -1682,7 +1957,21 @@
           "upper": "5・6年の事件で、実験結果から結論を考えよう。",
           "junior": "中学校の事件や自由探究で、根拠と結論を整理しよう。"
         }
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "experiment",
+        "explore"
+      ],
+      "keywords": [],
+      "units": [
+        {
+          "unitId": "sci-6-lever",
+          "coverage": "part"
+        }
+      ]
     },
     {
       "id": "enotane",
@@ -1769,7 +2058,19 @@
           "middle": "水の量を変えて、色のこさを比べよう。",
           "upper": "構図のラボを試して、自分の絵の見せ方を工夫しよう。"
         }
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "learn",
+        "create"
+      ],
+      "keywords": [
+        "絵の具",
+        "鉛筆"
+      ],
+      "units": []
     },
     {
       "id": "recorder-quest",
@@ -1860,7 +2161,17 @@
           "middle": "ジャーマン式のソプラノリコーダーで、シ・ラ・ソを練習しよう。",
           "upper": "指づかいを確かめ、速度を変えて旋律を練習しよう。"
         }
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "practice"
+      ],
+      "keywords": [
+        "リコーダー"
+      ],
+      "units": []
     },
     {
       "id": "nawatobi-counter",
@@ -1938,7 +2249,17 @@
           "middle": "5分間の前とびに挑戦して、最後に端数を足そう。",
           "upper": "前とびの回数を記録して、前の練習と比べよう。"
         }
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "record"
+      ],
+      "keywords": [
+        "なわとび"
+      ],
+      "units": []
     },
     {
       "id": "ninda-do",
@@ -2030,7 +2351,18 @@
           "upper": "速さと正確さを確かめながら、言葉や文章を打とう。",
           "junior": "タイピングの基礎の復習に。キーボードで短文を打って、速さと正確さを確かめよう。"
         }
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "practice"
+      ],
+      "keywords": [
+        "タイピング",
+        "ローマ字"
+      ],
+      "units": []
     },
     {
       "id": "ufo-timer",
@@ -2092,7 +2424,17 @@
         "src": "/portal/assets/demos/ufo-timer.mp4",
         "poster": "/portal/assets/demos/ufo-timer.webp",
         "label": "3秒のタイマーを動かし、終了の宇宙船アニメーションを見る"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "classroom"
+      ],
+      "keywords": [
+        "タイマー"
+      ],
+      "units": []
     },
     {
       "id": "quiet-digits",
@@ -2156,7 +2498,18 @@
         "src": "/portal/assets/demos/quiet-digits.mp4",
         "poster": "/portal/assets/demos/quiet-digits.webp",
         "label": "ストップウォッチで時間を測り、表示を押して一時停止・再開する"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "classroom"
+      ],
+      "keywords": [
+        "タイマー",
+        "抽選"
+      ],
+      "units": []
     },
     {
       "id": "teacherchi",
@@ -2230,7 +2583,17 @@
         "src": "/portal/assets/demos/teacherchi.mp4",
         "poster": "/portal/assets/demos/teacherchi.webp",
         "label": "今日のミッションに印を付け、振り返りを記録して経験値を受け取る"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "record"
+      ],
+      "keywords": [
+        "研修"
+      ],
+      "units": []
     },
     {
       "id": "bingo",
@@ -2293,7 +2656,18 @@
         "src": "/portal/assets/demos/bingo.mp4",
         "poster": "/portal/assets/demos/bingo.webp",
         "label": "ビンゴの番号を抽選し、出た番号を履歴で確かめる"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "classroom"
+      ],
+      "keywords": [
+        "ビンゴ",
+        "抽選"
+      ],
+      "units": []
     },
     {
       "id": "flashcard-maker",
@@ -2369,7 +2743,18 @@
         "src": "/portal/assets/demos/flashcard-maker.mp4",
         "poster": "/portal/assets/demos/flashcard-maker.webp",
         "label": "フラッシュ型教材メーカーで九九を映し、答えを出して次の問題へ送る"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "present",
+        "prep"
+      ],
+      "keywords": [
+        "フラッシュカード"
+      ],
+      "units": []
     },
     {
       "id": "pdf",
@@ -2418,7 +2803,17 @@
           "url": "https://manabitane.jp/pdf/"
         }
       ],
-      "legacyGuideUrl": null
+      "legacyGuideUrl": null,
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "prep"
+      ],
+      "keywords": [
+        "PDF"
+      ],
+      "units": []
     },
     {
       "id": "masume",
@@ -2482,7 +2877,20 @@
         "src": "/portal/assets/demos/masume.mp4",
         "poster": "/portal/assets/demos/masume.webp",
         "label": "原稿用紙を選び、縦書きにしてタイトル入りの用紙を確認する"
-      }
+      },
+      "mediaTypes": [
+        "app",
+        "print"
+      ],
+      "purposes": [
+        "prep"
+      ],
+      "keywords": [
+        "漢字",
+        "原稿用紙",
+        "漢字マス"
+      ],
+      "units": []
     },
     {
       "id": "rubi-furi",
@@ -2547,7 +2955,18 @@
         "src": "/portal/assets/demos/rubi-furi.mp4",
         "poster": "/portal/assets/demos/rubi-furi.webp",
         "label": "入力した例文の漢字に読みを付け、確認欄と結果に表示する"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "prep"
+      ],
+      "keywords": [
+        "ふりがな",
+        "ルビ"
+      ],
+      "units": []
     },
     {
       "id": "activity-portal",
@@ -2616,7 +3035,17 @@
         "src": "/portal/assets/demos/activity-portal.mp4",
         "poster": "/portal/assets/demos/activity-portal.webp",
         "label": "「話を聞けない」を選び、声を使わないまねっこの実践手順を開く"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "classroom"
+      ],
+      "keywords": [
+        "学級づくり"
+      ],
+      "units": []
     },
     {
       "id": "ruby-transparent-generator",
@@ -2681,7 +3110,18 @@
         "src": "/portal/assets/demos/ruby-transparent-generator.mp4",
         "poster": "/portal/assets/demos/ruby-transparent-generator.webp",
         "label": "読み付きの「春の野原」を入力し、プレビューを確認して透過PNGを書き出す"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "prep"
+      ],
+      "keywords": [
+        "ふりがな",
+        "ルビ"
+      ],
+      "units": []
     },
     {
       "id": "undokai-scoreboard",
@@ -2742,7 +3182,17 @@
         "src": "/portal/assets/demos/undokai-scoreboard.mp4",
         "poster": "/portal/assets/demos/undokai-scoreboard.webp",
         "label": "玉入れの順位を入力し、赤組と白組の合計得点を大きく表示する"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "classroom"
+      ],
+      "keywords": [
+        "運動会"
+      ],
+      "units": []
     },
     {
       "id": "moji-no-tane",
@@ -2827,7 +3277,19 @@
         "src": "/portal/assets/demos/moji-no-tane-first-use-v2.mp4",
         "poster": "/portal/assets/demos/moji-no-tane-first-use-v2.webp",
         "label": "横線をなぞって確認し、ひらがな「あ」の筆順と形を練習する操作例"
-      }
+      },
+      "mediaTypes": [
+        "app",
+        "print"
+      ],
+      "purposes": [
+        "practice"
+      ],
+      "keywords": [
+        "ひらがな",
+        "カタカナ"
+      ],
+      "units": []
     },
     {
       "id": "kazoekata",
@@ -2935,7 +3397,18 @@
         "src": "/portal/assets/demos/kazoekata-first-use-v2.mp4",
         "poster": "/portal/assets/demos/kazoekata-first-use-v2.webp",
         "label": "鉛筆の数え方や魚の場面による助数詞の違いを見比べ、クイズで確かめる操作例（収録時点の画面）"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "learn",
+        "explore"
+      ],
+      "keywords": [
+        "数え方"
+      ],
+      "units": []
     },
     {
       "id": "kotoba-no-tatsujin",
@@ -3043,7 +3516,20 @@
         "src": "/portal/assets/demos/kotoba-no-tatsujin-first-use-v21.mp4",
         "poster": "/portal/assets/demos/kotoba-no-tatsujin-first-use-v21.webp",
         "label": "ことば図鑑で意味・例文・やさしい説明を読み、意味から言葉を選ぶクイズに取り組む操作例"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "learn",
+        "explore"
+      ],
+      "keywords": [
+        "ことわざ",
+        "四字熟語",
+        "慣用句"
+      ],
+      "units": []
     },
     {
       "id": "uchu-scale",
@@ -3146,7 +3632,18 @@
         "src": "/portal/assets/demos/uchu-scale-first-use-v2.mp4",
         "poster": "/portal/assets/demos/uchu-scale-first-use-v2.webp",
         "label": "地球と月、地球と木星を同じ縮尺で並べ、直径の比を確認する操作例"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "explore"
+      ],
+      "keywords": [
+        "宇宙",
+        "大きさ"
+      ],
+      "units": []
     },
     {
       "id": "manabi-no-mebae",
@@ -3202,7 +3699,17 @@
         "src": "/portal/assets/demos/manabi-no-mebae-first-use-v21.mp4",
         "poster": "/portal/assets/demos/manabi-no-mebae-first-use-v21.webp",
         "label": "8つの学びの庭から数あそびを選び、絵を数えて答え、親子で遊ぶ方法を確認する操作例"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "learn"
+      ],
+      "keywords": [
+        "幼児"
+      ],
+      "units": []
     },
     {
       "id": "english-station",
@@ -3282,7 +3789,18 @@
         "poster": "/portal/assets/demos/english-station-first-use-v2.webp",
         "label": "学年を選び、単語の絵と英語を見比べ、自分で確認して次の単語に進む操作例（収録時点の画面）"
       },
-      "changeSummary": "A37：4技能の練習、授業計画、家庭5分学習、イラスト付き活動と印刷用教材を追加。"
+      "changeSummary": "A37：4技能の練習、授業計画、家庭5分学習、イラスト付き活動と印刷用教材を追加。",
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "learn",
+        "practice"
+      ],
+      "keywords": [
+        "英語"
+      ],
+      "units": []
     },
     {
       "id": "denki-no-hoshi",
@@ -3368,7 +3886,27 @@
         "src": "/portal/assets/demos/denki-no-hoshi-first-use-v2.mp4",
         "poster": "/portal/assets/demos/denki-no-hoshi-first-use-v2.webp",
         "label": "小3の回路で電池と豆電球をつなぎ、比較実験室で電池のつなぎ方による違いを調べる操作例（収録時点の画面）"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "experiment"
+      ],
+      "keywords": [
+        "回路",
+        "豆電球"
+      ],
+      "units": [
+        {
+          "unitId": "sci-3-circuit",
+          "coverage": "core"
+        },
+        {
+          "unitId": "sci-4-current",
+          "coverage": "part"
+        }
+      ]
     },
     {
       "id": "kazu-no-scale",
@@ -3422,7 +3960,17 @@
         "src": "/portal/assets/demos/kazu-no-scale-first-use-v21.mp4",
         "poster": "/portal/assets/demos/kazu-no-scale-first-use-v21.webp",
         "label": "りんごを1個から10個、100個へ増やし、集める場合と一列に並べる場合を比較する操作例"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "explore"
+      ],
+      "keywords": [
+        "大きい数"
+      ],
+      "units": []
     },
     {
       "id": "blockseed",
@@ -3476,7 +4024,17 @@
         "src": "/portal/assets/demos/t-blockseed.mp4",
         "poster": "/portal/assets/demos/t-blockseed.webp",
         "label": "パタゴニアのプログラムで進む・右に回るを繰り返し、四角いルートを描く"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "create"
+      ],
+      "keywords": [
+        "プログラミング"
+      ],
+      "units": []
     },
     {
       "id": "kansatsu-garden",
@@ -3532,7 +4090,19 @@
         "src": "/portal/assets/demos/kansatsu-garden-first-use-v21.mp4",
         "poster": "/portal/assets/demos/kansatsu-garden-first-use-v21.webp",
         "label": "植物図鑑でヒマワリを調べ、架空の観察記録から成長グラフを確認する操作例"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "record",
+        "explore"
+      ],
+      "keywords": [
+        "植物",
+        "観察"
+      ],
+      "units": []
     },
     {
       "id": "keisan-flash",
@@ -3594,7 +4164,17 @@
         "src": "/portal/assets/demos/keisan-flash-first-use-v2.mp4",
         "poster": "/portal/assets/demos/keisan-flash-first-use-v2.webp",
         "label": "たし算の種類を選び、自分のペースで答えを確かめ、5問の練習結果を見る操作例"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "practice"
+      ],
+      "keywords": [
+        "計算"
+      ],
+      "units": []
     },
     {
       "id": "dokusho-no-tane",
@@ -3648,7 +4228,17 @@
         "src": "/portal/assets/demos/dokusho-no-tane-first-use-v21.mp4",
         "poster": "/portal/assets/demos/dokusho-no-tane-first-use-v21.webp",
         "label": "架空の本の名前・ページ数・感想を記録して、本棚と読書カレンダーを見る操作例"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "record"
+      ],
+      "keywords": [
+        "読書"
+      ],
+      "units": []
     },
     {
       "id": "form-no-tane",
@@ -3721,7 +4311,18 @@
         "src": "/portal/assets/demos/form-no-tane-first-use-v21.mp4",
         "poster": "/portal/assets/demos/form-no-tane-first-use-v21.webp",
         "label": "人物のいない見本動画を2本読み込み、同時再生・停止・コマ送りで比較する操作例"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "record"
+      ],
+      "keywords": [
+        "フォーム",
+        "動画分析"
+      ],
+      "units": []
     },
     {
       "id": "ijin-episode",
@@ -3785,7 +4386,17 @@
         "poster": "/portal/assets/demos/ijin-episode-first-use-v21.webp",
         "label": "紫式部を検索し、想像図とエピソードを確認して本文の文字を大きくする操作例（収録時点の画面）"
       },
-      "changeSummary": "検査済みの図鑑リビルドと授業用資料を本番公開。人物IDと既存学習記録を維持。"
+      "changeSummary": "検査済みの図鑑リビルドと授業用資料を本番公開。人物IDと既存学習記録を維持。",
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "explore"
+      ],
+      "keywords": [
+        "偉人"
+      ],
+      "units": []
     },
     {
       "id": "junbi-no-tane",
@@ -3851,7 +4462,18 @@
         "src": "/portal/assets/demos/junbi-no-tane-first-use-v2.mp4",
         "poster": "/portal/assets/demos/junbi-no-tane-first-use-v2.webp",
         "label": "準備する場面を選び、順番を変更して開始し、一つずつ完了にする操作例"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "record"
+      ],
+      "keywords": [
+        "持ち物",
+        "支度"
+      ],
+      "units": []
     },
     {
       "id": "kamakura-shugaku",
@@ -3914,7 +4536,18 @@
         "poster": "/portal/assets/demos/t-kamakura-shugaku.webp",
         "label": "班の予定に出発・到着時刻を入力し、予定の重なりを点検する"
       },
-      "changeSummary": "探究手帳・観察カードなどを備えた無料アプリの新版を公開。"
+      "changeSummary": "探究手帳・観察カードなどを備えた無料アプリの新版を公開。",
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "explore"
+      ],
+      "keywords": [
+        "鎌倉",
+        "修学旅行"
+      ],
+      "units": []
     },
     {
       "id": "kazu-no-tane",
@@ -3975,7 +4608,17 @@
         "src": "/portal/assets/demos/kazu-no-tane-first-use-v2.mp4",
         "poster": "/portal/assets/demos/kazu-no-tane-first-use-v2.webp",
         "label": "「いくつある？」で絵を一つずつタップして数え、答えを選ぶ操作例"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "learn"
+      ],
+      "keywords": [
+        "数あそび"
+      ],
+      "units": []
     },
     {
       "id": "dokkai-tanteidan",
@@ -4058,7 +4701,17 @@
           "label": "GitHub Pagesの配信成功",
           "url": "https://github.com/Kou-no1/dokkai-tanteidan/actions/runs/48920162519"
         }
-      ]
+      ],
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "practice"
+      ],
+      "keywords": [
+        "読解"
+      ],
+      "units": []
     },
     {
       "id": "taiiku-navi",
@@ -4149,7 +4802,18 @@
         "src": "/portal/assets/demos/t-taiiku-navi.mp4",
         "poster": "/portal/assets/demos/t-taiiku-navi.webp",
         "label": "マットの前転を選び、できたステップを記録する"
-      }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "learn",
+        "explore"
+      ],
+      "keywords": [
+        "体育"
+      ],
+      "units": []
     },
     {
       "id": "math-portal",
@@ -4232,6 +4896,255 @@
           "label": "GitHub Pagesの配信成功",
           "url": "https://github.com/Kou-no1/math-portal/actions/runs/48923163275"
         }
+      ],
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "learn",
+        "review",
+        "practice"
+      ],
+      "keywords": [
+        "算数"
+      ],
+      "units": [
+        {
+          "unitId": "math-1-numbers",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-1-addition",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-1-subtraction",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-1-clock",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-1-compare",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-1-shapes",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-1-data",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-2-graph",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-2-column-add-sub",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-2-large-numbers",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-2-multiplication",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-2-length",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-2-volume",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-2-time",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-2-quadrilaterals",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-2-boxes",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-2-fractions",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-3-multiplication",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-3-division",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-3-column-add-sub",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-3-time",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-3-length",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-3-bar-graph",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-4-large-numbers",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-4-division",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-4-round-numbers",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-4-order-of-operations",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-4-decimals",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-4-angles",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-4-parallel-perpendicular",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-4-solids",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-4-area",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-4-line-graph",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-4-patterns",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-5-integers-decimals",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-5-decimal-calc",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-5-multiples-divisors",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-5-fractions",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-5-volume",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-5-congruence",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-5-angles",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-5-area",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-5-polygons-circle",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-5-proportion-intro",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-5-average",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-5-per-unit",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-5-ratio-percent",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-5-pie-band-graph",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-6-symmetry",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-6-letters",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-6-fraction-calc",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-6-ratio",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-6-scale-drawing",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-6-circle-area",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-6-prism-volume",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-6-estimate",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-6-proportion",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-6-data",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-6-combinations",
+          "coverage": "part"
+        }
       ]
     },
     {
@@ -4310,7 +5223,18 @@
           "label": "GitHub Pagesの配信成功",
           "url": "https://github.com/Kou-no1/genso-no-hoshi/actions/runs/47968509331"
         }
-      ]
+      ],
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "explore"
+      ],
+      "keywords": [
+        "元素",
+        "周期表"
+      ],
+      "units": []
     },
     {
       "id": "shikumi-museum",
@@ -4400,7 +5324,24 @@
           "junior": "力・電気・光の学習に関連する一般化した模型を比べ、しくみと条件の関係を考えよう。",
           "senior": "身近な機械の仕組みを探究する入口として、モデルの前提と実物の違いを資料と比較しよう。"
         }
-      }
+      },
+      "mediaTypes": [
+        "app",
+        "print"
+      ],
+      "purposes": [
+        "explore"
+      ],
+      "keywords": [
+        "道具",
+        "しくみ"
+      ],
+      "units": [
+        {
+          "unitId": "sci-6-lever",
+          "coverage": "related"
+        }
+      ]
     },
     {
       "id": "inochi-no-chizu",
@@ -4490,7 +5431,18 @@
           "label": "Sites公開版の配信構成・検証条件",
           "url": "https://github.com/Kou-no1/inochi-no-chizu/blob/7e2847176adb118c29d33bf824e5bcb715b0aa35/docs/phase-100.md"
         }
-      ]
+      ],
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "explore"
+      ],
+      "keywords": [
+        "絶滅危惧種",
+        "生き物"
+      ],
+      "units": []
     },
     {
       "id": "karada-daibouken",
@@ -4576,6 +5528,21 @@
           "label": "本番配信・公開検査の成功",
           "url": "https://github.com/Kou-no1/karada-daibouken/actions/runs/50773800096"
         }
+      ],
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "explore"
+      ],
+      "keywords": [
+        "人体"
+      ],
+      "units": [
+        {
+          "unitId": "sci-6-human-body",
+          "coverage": "core"
+        }
       ]
     },
     {
@@ -4651,7 +5618,17 @@
           "label": "本番配信・公開検査の成功",
           "url": "https://github.com/Kou-no1/tsukumogami-tankentai/actions/runs/48972108651"
         }
-      ]
+      ],
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "explore"
+      ],
+      "keywords": [
+        "昔の道具"
+      ],
+      "units": []
     },
     {
       "id": "inochi-no-monosashi",
@@ -4724,6 +5701,22 @@
         {
           "label": "アイコンの出典",
           "url": "https://manabitane.jp/inochi-no-monosashi/assets/mark.svg"
+        }
+      ],
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "explore"
+      ],
+      "keywords": [
+        "受精卵",
+        "胎児"
+      ],
+      "units": [
+        {
+          "unitId": "sci-5-human-birth",
+          "coverage": "core"
         }
       ]
     }
