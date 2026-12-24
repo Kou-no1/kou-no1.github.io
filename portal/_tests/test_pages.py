@@ -91,3 +91,34 @@ class Generation(unittest.TestCase):
         for name in ("excluded", "pending", "other"):
             self.assertNotIn(name, html)
         self.assertIn("Sitemap: https://manabitane.jp/sitemap-units.xml", Path("robots.txt").read_text())
+
+    def test_direct_links(self):
+        from copy import deepcopy
+        from collections import Counter
+        counts = Counter()
+        approved = [dict(p, approved=True) for p in self.drafts]
+        output = pages.generate(self.units, self.items, approved)
+        for item in self.items:
+            for link in item["units"]:
+                if "url" not in link:
+                    continue
+                counts[item["id"]] += 1
+                unit = next(u for u in self.units if u["id"] == link["unitId"])
+                path = f'/units/{pages.DISCIPLINES[unit["subject"]]}/{unit["grade"]}/{unit["slug"]}/'
+                html = output[path]
+                self.assertIn('href="' + pages.esc(link["url"]) + '"', html)
+                self.assertIn("アプリを開く", html)  # other materials retain the normal entry
+                for extra in link.get("extraLinks", []):
+                    self.assertIn('href="' + pages.esc(extra["url"]) + '"', html)
+                    self.assertIn(">" + extra["label"] + "</a>", html)
+        self.assertEqual(counts, {"detective-science": 13, "inochi-no-monosashi": 1, "karada-daibouken": 1})
+        self.assertTrue(all(p["approved"] is False for p in self.drafts))
+        self.assertEqual(set(pages.generate(self.units, self.items, self.drafts)), {"/units/"})
+        for label in ("発芽の実験", "呼吸の実験", "成長の実験", "血液の通り道"):
+            self.assertIn(">" + label + "</a>", "".join(output.values()))
+        items = deepcopy(self.items)
+        link = next(u for i in items if i["id"] == "detective-science" for u in i["units"] if u.get("extraLinks"))
+        for invalid in ("http://example.org/", "javascript:alert(1)", "https://"):
+            link["extraLinks"][0]["url"] = invalid
+            with self.assertRaises(ValueError):
+                build.search_data(items)

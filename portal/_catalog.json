@@ -2029,11 +2029,13 @@
       "units": [
         {
           "unitId": "sci-6-lever",
-          "coverage": "part"
+          "coverage": "part",
+          "url": "https://manabitane.jp/detective-science/#sim=sim-lever"
         },
         {
           "unitId": "sci-5-pendulum",
-          "coverage": "part"
+          "coverage": "part",
+          "url": "https://manabitane.jp/detective-science/#sim=sim-pendulum"
         },
         {
           "unitId": "sci-4-air-water",
@@ -2045,7 +2047,8 @@
         },
         {
           "unitId": "sci-5-dissolution",
-          "coverage": "part"
+          "coverage": "part",
+          "url": "https://manabitane.jp/detective-science/#sim=sim-dissolve"
         },
         {
           "unitId": "sci-3-circuit",
@@ -2057,15 +2060,24 @@
         },
         {
           "unitId": "sci-5-electromagnet",
-          "coverage": "part"
+          "coverage": "part",
+          "url": "https://manabitane.jp/detective-science/#sim=sim-electromagnet"
         },
         {
           "unitId": "sci-6-solution",
-          "coverage": "part"
+          "coverage": "part",
+          "url": "https://manabitane.jp/detective-science/#sim=sim-indicator"
         },
         {
           "unitId": "sci-5-germination",
-          "coverage": "part"
+          "coverage": "part",
+          "url": "https://manabitane.jp/detective-science/#sim=sim-germination",
+          "extraLinks": [
+            {
+              "label": "成長の実験",
+              "url": "https://manabitane.jp/detective-science/#sim=sim-growth"
+            }
+          ]
         },
         {
           "unitId": "sci-3-magnets",
@@ -2073,7 +2085,8 @@
         },
         {
           "unitId": "sci-6-combustion",
-          "coverage": "part"
+          "coverage": "part",
+          "url": "https://manabitane.jp/detective-science/#sim=sim-combustion"
         },
         {
           "unitId": "sci-4-temperature",
@@ -2081,23 +2094,34 @@
         },
         {
           "unitId": "sci-6-moon-sun",
-          "coverage": "part"
+          "coverage": "part",
+          "url": "https://manabitane.jp/detective-science/#sim=sim-moon-phase"
         },
         {
           "unitId": "sci-6-plant-body",
-          "coverage": "part"
+          "coverage": "part",
+          "url": "https://manabitane.jp/detective-science/#sim=sim-leaf-starch"
         },
         {
           "unitId": "sci-6-strata",
-          "coverage": "part"
+          "coverage": "part",
+          "url": "https://manabitane.jp/detective-science/#sim=sim-strata"
         },
         {
           "unitId": "sci-5-running-water",
-          "coverage": "part"
+          "coverage": "part",
+          "url": "https://manabitane.jp/detective-science/#sim=sim-river-process"
         },
         {
           "unitId": "sci-6-human-body",
-          "coverage": "part"
+          "coverage": "part",
+          "url": "https://manabitane.jp/detective-science/#sim=sim-breathing",
+          "extraLinks": [
+            {
+              "label": "血液の通り道",
+              "url": "https://manabitane.jp/detective-science/#sim=sim-circulation"
+            }
+          ]
         },
         {
           "unitId": "sci-3-weight",
@@ -2109,7 +2133,8 @@
         },
         {
           "unitId": "sci-5-weather-change",
-          "coverage": "part"
+          "coverage": "part",
+          "url": "https://manabitane.jp/detective-science/#sim=sim-weather-record"
         }
       ]
     },
@@ -5689,7 +5714,8 @@
       "units": [
         {
           "unitId": "sci-6-human-body",
-          "coverage": "core"
+          "coverage": "core",
+          "url": "https://manabitane.jp/karada-daibouken/#/atlas-tour"
         }
       ]
     },
@@ -5864,7 +5890,8 @@
       "units": [
         {
           "unitId": "sci-5-human-birth",
-          "coverage": "core"
+          "coverage": "core",
+          "url": "https://manabitane.jp/inochi-no-monosashi/?stage=uterus"
         }
       ]
     },
