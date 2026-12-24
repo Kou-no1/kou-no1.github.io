@@ -214,6 +214,14 @@ def card(item, *, in_catalog, demo=None):
         <div class="card-meta"><span>{subject}</span><span>{grades}</span></div><h3>{name}</h3><p class="card-description">{escape(item["description"])}</p>
         <p class="audience">{audiences}</p><div class="card-actions">{launch_link(item)}{guide_link(item)}</div>{legacy}'''
     demo_class = ""
+    if in_catalog:
+        content = f'''<div class="result-info">
+          <div class="result-title">{icon}<h3>{name}</h3></div>
+          <div class="card-meta"><span>{grades}</span><span>{subject}</span></div>
+          <div class="card-actions">{launch_link(item)}{guide_link(item)}</div>{legacy}
+          <p class="card-description">{escape(item["description"])}</p>
+          <div class="card-top"><span class="audience">{audiences}</span><button type="button" class="favorite-button" data-enhance data-favorite="{material_id}" aria-pressed="false" aria-label="{name}をお気に入りに登録"><i class="bookmark" aria-hidden="true"></i><span data-favorite-label>お気に入り</span></button></div>
+        </div>'''
     if demo:
         demo_class = " has-demo"
         content = f'<div class="card-main">{content.strip()}</div>{demo_player(demo)}'
