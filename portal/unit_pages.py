@@ -88,10 +88,27 @@ def generate(units, items, pages):
             dest = urlsplit(target)
             if not note.strip() or dest.scheme != "https" or not dest.hostname:
                 raise ValueError(f'{u["id"]}: check note and URL for {item["id"]}')
+            unit_link = next(link for link in item["units"] if link["unitId"] == u["id"])
+            label_by_fragment = {
+                "sim=sim-germination": "発芽の実験",
+                "sim=sim-breathing": "呼吸の実験",
+                "/atlas-tour": "全身模型を開く",
+            }
+            button = "アプリを開く"
+            if unit_link.get("url"):
+                button = label_by_fragment.get(dest.fragment, "この実験を開く")
+                if dest.query == "stage=uterus":
+                    button = "子宮の中を開く"
+            extra = []
+            for link in unit_link.get("extraLinks", []):
+                address = urlsplit(link["url"])
+                if address.scheme != "https" or not address.hostname or not link["label"].strip():
+                    raise ValueError(f'{u["id"]}: invalid extra link')
+                extra.append(f'<a class="open" href="{esc(link["url"])}" aria-label="{esc(item["name"])}：{esc(link["label"])}">{esc(link["label"])}</a>')
             name = esc(item["name"])
             label = "主な教材" if coverage == "core" else "この単元を含む教材"
             cards.append(f'<article><small>{label}</small><h2>{name}</h2><p>{esc(note)}</p>'
-                         f'<a class="open" href="{esc(target)}" aria-label="{name}のアプリを開く">アプリを開く</a></article>')
+                         f'<div class="unit-actions"><a class="open" href="{esc(target)}" aria-label="{name}：{esc(button)}">{esc(button)}</a>{"".join(extra)}</div></article>')
         others = links(path, u["grade"])
         body = '<div class="cards">' + ''.join(cards) + '</div>'
         if others:

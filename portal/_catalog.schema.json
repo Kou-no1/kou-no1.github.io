@@ -146,6 +146,27 @@
         "url": {
          "type": "string",
          "pattern": "^https://"
+        },
+        "extraLinks": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "required": [
+           "label",
+           "url"
+          ],
+          "additionalProperties": false,
+          "properties": {
+           "label": {
+            "type": "string",
+            "minLength": 1
+           },
+           "url": {
+            "type": "string",
+            "pattern": "^https://"
+           }
+          }
+         }
         }
        }
       }

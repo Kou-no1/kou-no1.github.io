@@ -13,3 +13,5 @@ article, li { display: flex; flex-direction: column; padding: 20px; background: 
 article h2 { margin: 4px 0; }
 small { color: #126247; font-weight: bold; }
 .open { margin-top: auto; background: #2147aa; color: white; align-self: start; padding: 10px 18px; border-radius: 9px; text-decoration: none; }
+.unit-actions { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px; }
+.unit-actions .open { margin-top: 0; }

@@ -290,8 +290,14 @@ def search_data(items):
             if key not in known or key in seen:
                 raise ValueError(f'{item["id"]}: invalid or duplicate unit {key}')
             seen.add(key)
-            if "url" in link:
-                value = link["url"]
+            extra = link.get("extraLinks", [])
+            if not isinstance(extra, list) or any(
+                not isinstance(x, dict) or set(x) != {"label", "url"}
+                or not isinstance(x["label"], str) or not x["label"].strip()
+                for x in extra
+            ):
+                raise ValueError(f'{item["id"]}: invalid extra links')
+            for value in ([link["url"]] if "url" in link else []) + [x["url"] for x in extra]:
                 if not isinstance(value, str) or not value.startswith("https://") or not urlsplit(value).hostname or re.search(r"\s", value):
                     raise ValueError(f'{item["id"]}: invalid HTTPS unit URL')
     return {"items": items, "units": units, "synonyms": synonyms}
