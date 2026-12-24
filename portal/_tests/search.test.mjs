@@ -9,13 +9,16 @@ assert.equal(catalog.schemaVersion, 2);
 const published = catalog.items.filter(i => i.status === "published" && i.review === "eligible");
 const drafts = read(here("./drafts.fixture.json")).items;
 const make = items => createEngine({ items, units: read(here("../_units.json")).units, synonyms: read(here("../_synonyms.json")) });
-const pub = make(published), all = make([...published, ...drafts]);
+const pub = make(published), all = make([...published, ...drafts.filter(d => !published.some(i => i.id === d.id))]);
 const ids = (e, q) => e.search(q).map(h => h.id);
 const cases = [
   // [検索エンジン, クエリ, 含むべきID, 含んではいけないID]
   [pub, "漢字プリント", ["kotoba-no-tane", "masume"], []],
   [pub, "小3 漢字プリント", ["kotoba-no-tane"], []],
   [pub, "小３　漢字ぷりんと", ["kotoba-no-tane"], []],
+  [pub, "小5 割合", ["wariai-lab"], []],
+  [pub, "割合", ["wariai-lab"], []],
+  [pub, "パーセント", ["wariai-lab"], []],
   [all, "小5 割合", ["wariai-lab", "math-portal"], []],
   [all, "五年生のわりあい", ["wariai-lab"], []],
   [all, "5年 ワリアイ", ["wariai-lab"], []],

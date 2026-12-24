@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewedOn": "2026-12-17",
+  "reviewedOn": "2026-12-24",
   "timeZone": "Asia/Tokyo",
   "items": [
     {
@@ -5865,6 +5865,109 @@
         {
           "unitId": "sci-5-human-birth",
           "coverage": "core"
+        }
+      ]
+    },
+    {
+      "id": "wariai-lab",
+      "name": "ぴったり！わりあいラボ",
+      "description": "液体をそそいだり、テープをのばしたりして、割合を体で確かめます。",
+      "subjects": [
+        "算数"
+      ],
+      "grades": [
+        4,
+        5,
+        6
+      ],
+      "gradeScope": "specified",
+      "gradeLabel": "小4〜6",
+      "audiences": [
+        "家庭",
+        "授業",
+        "先生"
+      ],
+      "appUrl": "https://manabitane.jp/wariai-lab/",
+      "guideUrl": null,
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/wariai-lab/apple-touch-icon.png",
+          "alt": "ぴったり！わりあいラボのアイコン",
+          "sourceUrl": "https://manabitane.jp/wariai-lab/apple-touch-icon.png"
+        }
+      ],
+      "aliases": [
+        "割合",
+        "百分率",
+        "歩合",
+        "パーセント",
+        "比",
+        "濃度",
+        "割引"
+      ],
+      "publishedOn": "2026-12-21",
+      "updatedOn": "2026-12-24",
+      "changeSummary": "テープの操作案内（2-1・2-4）と音声初期化を改善。",
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "evidence": [
+        {
+          "label": "公開教材",
+          "url": "https://manabitane.jp/wariai-lab/"
+        },
+        {
+          "label": "2026-12-21 初回配信・検査成功",
+          "url": "https://github.com/Kou-no1/wariai-lab/actions/runs/50727498675"
+        },
+        {
+          "label": "2026-12-24 最新main配信・実ファイル照合成功",
+          "url": "https://github.com/Kou-no1/wariai-lab/actions/runs/51472777437"
+        },
+        {
+          "label": "家庭・授業での使い方、端末内保存と教材の内容",
+          "url": "https://github.com/Kou-no1/wariai-lab/blob/003fcd57a8b57c59a22731725603554abc1b1a98/README.md"
+        }
+      ],
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "student": {
+        "stages": [
+          "upper"
+        ],
+        "description": "液体をそそいだり、テープをのばしたりして、割合をたしかめよう。",
+        "uses": {
+          "upper": "何％になるか予想して、図を動かして答えをたしかめよう。"
+        }
+      },
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "learn",
+        "experiment",
+        "practice"
+      ],
+      "keywords": [
+        "割合",
+        "百分率",
+        "歩合",
+        "パーセント",
+        "比",
+        "濃度",
+        "割引"
+      ],
+      "units": [
+        {
+          "unitId": "math-5-ratio-percent",
+          "coverage": "core"
+        },
+        {
+          "unitId": "math-6-ratio",
+          "coverage": "part"
         }
       ]
     }
