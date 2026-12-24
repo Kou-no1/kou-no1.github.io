@@ -424,3 +424,9 @@ footer { background: #f0efe7; border-top: 1px solid var(--line); margin-top: cla
   .result-info .card-actions { gap: 6px 12px; }
   .result-info .card-actions .launch { padding-inline: 12px; }
 }
+.catalog-filters label { min-width: 0; max-width: 100%; }
+.catalog-filters select[name="unit"] { width: min(100%, 24rem); }
+.refine summary { overflow-wrap: anywhere; }
+@media (max-width: 720px) {
+  .catalog-filters label:has([name="unit"]) { grid-column: 1 / -1; }
+}
