@@ -1,6 +1,10 @@
 """Generate the static GitHub Pages directories from the reviewed material catalog."""
 
 import json
+if __package__:
+    from . import unit_pages
+else:
+    import unit_pages
 import re
 from datetime import date
 from html import escape
@@ -293,7 +297,15 @@ def search_data(items):
     return {"items": items, "units": units, "synonyms": synonyms}
 
 
-def homepage_and_manifest(items, demos):
+def unit_output(items):
+    units = json.loads((PORTAL / "_units.json").read_text(encoding="utf-8"))["units"]
+    pages = json.loads((PORTAL / "_unit-pages.json").read_text(encoding="utf-8"))
+    return unit_pages.generate(units, items, pages)
+
+
+def homepage_and_manifest(items, demos, output=None):
+    if output is None:
+        output = unit_output(items)
     quick = sorted((i for i in items if i.get("quickOrder") is not None), key=lambda i: i["quickOrder"])
     seasonal = sorted((i for i in items if i.get("seasonalFeature")), key=lambda i: i["seasonalFeature"]["priority"])
     recommended = [i for i in items if i["recommended"]]
@@ -320,6 +332,7 @@ def homepage_and_manifest(items, demos):
                      '<p>家庭での学び方を、保護者向けの教材案内で紹介しています。</p><a class="how" href="https://manabitane.jp/guide/">教材案内を見る</a></div></article>')
     template = Template((PORTAL / "_home.html").read_text(encoding="utf-8"))
     homepage = template.substitute(
+        units_link='<a class="how" href="/units/">単元一覧から探す</a>' if len(output) > 1 else "",
         quick_shelf=quick_shelf,
         seasonal_features="\n".join(feature(i, True) for i in seasonal),
         seasonal_fallback=default_panel,
@@ -431,7 +444,9 @@ if __name__ == "__main__":
     data = json.loads((PORTAL / "_catalog.json").read_text(encoding="utf-8"))
     items = published_items(data)
     demos = collect_demos(data, items)
-    homepage, manifest = homepage_and_manifest(items, demos)
+    output = unit_output(items)
+    homepage, manifest = homepage_and_manifest(items, demos, output)
+    unit_pages.write(PORTAL.parent, output)
     student_page = build_student_page(items, demos)
     (PORTAL.parent / "index.html").write_text(homepage, encoding="utf-8")
     (PORTAL / "demo-media.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
