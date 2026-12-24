@@ -1,0 +1,33 @@
+<!doctype html><meta charset="utf-8"><title>Catalog history check</title>
+<pre id="result">Pending</pre>
+<iframe title="catalog" width="375" height="812"></iframe>
+<script>
+const frame = document.querySelector("iframe");
+const result = document.querySelector("#result");
+const load = () => new Promise(resolve => frame.addEventListener("load", resolve, {once:true}));
+const check = (ok, message) => { if (!ok) throw Error(message); };
+async function test() {
+  const ready = load();
+  frame.src = "/index.html?grade=6&subject=理科&unit=sci-6-lever&q=てこ";
+  await ready;
+  const win = frame.contentWindow;
+  const field = key => win.document.querySelector('#material-search').elements[key];
+  const count = () => win.document.querySelectorAll("#catalog-list [data-material-id]:not([hidden])").length;
+  check(count() === 3 && field("unit").value === "sci-6-lever", "initial URL");
+  const initial = win.location.href;
+  field("purpose").value = "experiment";
+  field("purpose").dispatchEvent(new win.Event("change", {bubbles:true}));
+  check(count() === 1 && win.location.search.includes("purpose=experiment"), "combine");
+  const loaded = load();
+  win.location.reload();
+  await loaded;
+  check(field("purpose").value === "experiment" && count() === 1, "reload");
+  const popped = new Promise(resolve => win.addEventListener("popstate", resolve, {once:true}));
+  win.history.back();
+  await popped;
+  check(win.location.href === initial && !field("purpose").value && count() === 3, "back");
+  check(win.document.documentElement.scrollWidth <= win.innerWidth, "mobile overflow");
+  result.textContent = "History passed";
+}
+test().catch(error => { result.textContent = String(error); });
+</script>

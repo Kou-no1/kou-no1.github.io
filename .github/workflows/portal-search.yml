@@ -30,3 +30,10 @@ jobs:
       - run: python3 portal/build.py
       - run: git diff --exit-code -- index.html learn/index.html portal/demo-media.json
       - run: node portal/_tests/search.test.mjs portal/_catalog.json
+      - run: node portal/_tests/filters.test.mjs
+      - run: python3 -m unittest discover -s portal/_tests
+      - name: Check generated unit pages including new files
+        run: |
+          git diff --exit-code -- units/ sitemap-units.xml robots.txt
+          test -z "$(git ls-files --others --exclude-standard -- units/ sitemap-units.xml)"
+      - run: python3 portal/_tests/check-browser.py
