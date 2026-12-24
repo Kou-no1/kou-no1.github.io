@@ -1,6 +1,6 @@
 export const purposes = {
   learn: "学ぶ", practice: "練習する", review: "復習する", experiment: "実験する",
-  explore: "調べる", create: "作る", record: "記録する", present: "発表する",
+  explore: "調べる", create: "作る", record: "記録する", present: "授業で提示する",
   prep: "授業の準備をする", classroom: "学級で使う"
 };
 export const keys = ["q", "grade", "subject", "unit", "purpose", "audience"];

@@ -18,7 +18,7 @@
 
 ## 小5　天気の変化（未承認）
 
-朝から午後にかけて、雲の量と雨の降り方はどう変わるでしょうか。
+雲の量や動きに注目すると、これからの天気をどう予想できるでしょうか。
 
 - **リカ・クエスト**　雲と天気の関係や、天気の予想についての問題を解きます。　根拠 [science-RPG/data/curriculum.js](https://github.com/Kou-no1/science-RPG/blob/ee90b277c1631624d0fe5c4101272d140615bec9/data/curriculum.js) g5_u01
 - **理科捜査局**　架空の3日間の記録から、9時・12時・15時の気温、雲の量、雨の有無を読み取ります。　根拠 [detective-science/index.html](https://github.com/Kou-no1/detective-science/blob/728f03d0a17a09b4e34b9d8f4cb725e30aca77fd/index.html) L2839–2840 天気の変化
@@ -39,7 +39,7 @@
 
 ## 小5　ふりこのきまり（未承認）
 
-ふりこが1往復する時間は、糸の長さやおもりの重さでどう変わるでしょう。
+ふりこが1往復する時間は、ふりこの長さ、おもりの重さ、ふれはばのうち、何を変えると変わるでしょう。
 
 - **リカ・クエスト**　ふりこが1往復する時間についての問題を解きます。　根拠 [science-RPG/data/curriculum.js](https://github.com/Kou-no1/science-RPG/blob/ee90b277c1631624d0fe5c4101272d140615bec9/data/curriculum.js) g5_u10
 - **理科捜査局**　小さく振れるふりこの模型で、長さやおもりの質量を変えて周期を比べます。　根拠 [detective-science/index.html](https://github.com/Kou-no1/detective-science/blob/728f03d0a17a09b4e34b9d8f4cb725e30aca77fd/index.html) L2060 周期
@@ -54,7 +54,7 @@
 
 ## 小6　物の燃え方と空気（未承認）
 
-ろうそくが燃え続ける条件を、空気の供給に注目して考えましょう。
+ろうそくが燃え続けるには、空気がどのように入れかわればよいでしょうか。
 
 - **リカ・クエスト**　物が燃え続ける条件と、燃える前後の空気の変化を確かめます。　根拠 [science-RPG/data/curriculum.js](https://github.com/Kou-no1/science-RPG/blob/ee90b277c1631624d0fe5c4101272d140615bec9/data/curriculum.js) g6_u01
 - **理科捜査局**　空気の供給を変えた仮想の観察記録を使い、同じろうそくの燃え方を比べます。　根拠 [detective-science/index.html](https://github.com/Kou-no1/detective-science/blob/728f03d0a17a09b4e34b9d8f4cb725e30aca77fd/index.html) L2154–2155 燃焼
