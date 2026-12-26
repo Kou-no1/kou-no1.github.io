@@ -50,6 +50,19 @@ nav {
   font-size: 1rem;
 }
 
+/* 区切りは次の項目と一緒に折り返す。 */
+nav [aria-hidden] { display: none; }
+nav [aria-hidden] + * {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+nav [aria-hidden] + a { align-items: center; }
+nav [aria-hidden] + *::before {
+  content: "›" / "";
+  color: #172d43;
+}
+
 h1, h2, p, ul { margin: 0; }
 h1, h2 { line-height: 1.4; text-wrap: balance; }
 h1, li a { word-break: keep-all; text-wrap: balance; }
@@ -89,13 +102,14 @@ small { font-size: .875rem; color: #126247; font-weight: bold; }
 .open {
   justify-content: center;
   padding: 8px 16px;
+  background: #2147aa;
+  color: white;
   border: 2px solid #2147aa;
   border-radius: 8px;
   font-weight: bold;
   text-decoration: none;
 }
 
-article:first-child .open:first-child { background: #2147aa; color: white; }
 .open:hover, header a:hover { text-decoration: underline; }
 
 ul { list-style: none; gap: 16px; }
@@ -105,7 +119,9 @@ li a {
   padding: 8px 16px;
   background: white;
   border-radius: 8px;
+  text-decoration: none;
 }
+li a:hover { background: #e8efff; }
 
 @media (min-width: 600px) {
   header, main { padding-inline: 32px; }
