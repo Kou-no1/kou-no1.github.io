@@ -12,9 +12,9 @@
   padding: clamp(23px,3vw,42px) 0;
 }
 .intro-copy h1 {
-  margin-bottom: 6px;
+  margin-bottom: 12px;
   font-size: clamp(2.65rem,4.35vw,4.15rem);
-  line-height: 1.22;
+  line-height: 1.4;
   letter-spacing: -.08em;
 }
 .intro-copy h1 em { color: var(--blue); font-style: normal; }
@@ -49,7 +49,7 @@
 .stage-options button {
   position: relative;
   min-width: 0;
-  min-height: 51px;
+  min-height: 48px;
   padding: 6px 8px;
   border: 0;
   border-right: 1px solid var(--line);
@@ -67,24 +67,28 @@
   top: 16px;
   right: 0;
   min-width: 70px;
-  min-height: 44px;
+  min-height: 48px;
   border: 1px solid var(--line-strong);
   font-size: .9rem;
 }
 .stage-options [data-stage-filter="all"][aria-pressed="true"] { border-color: var(--ink); background: var(--ink); }
 .learn-filters {
-  display: grid;
-  grid-template-columns: minmax(140px,18%) minmax(0,1fr) auto auto;
+  display: flex;
+  flex-wrap: wrap;
   align-items: end;
-  gap: 8px 12px;
-  padding: 14px 16px;
+  gap: 8px;
+  padding: 16px;
   background: #edf0eb;
 }
-.learn-filters label { display: grid; gap: 3px; min-width: 0; color: var(--ink); font-size: .86rem; font-weight: 700; }
-.learn-filters select,.query-box { min-width: 0; width: 100%; height: 46px; border: 1px solid var(--line-strong); border-radius: 2px; background-color: var(--surface); }
+.learn-filters label { display: grid; gap: 4px; min-width: 0; color: var(--ink); font-size: .86rem; font-weight: 700; }
+/* 教科名7文字と矢印の幅を確保し、余裕がなければ行を分ける。 */
+.subject-field { flex: 1 0 calc(9em + 48px); }
+.query-field { flex: 4 0 calc(8em + 48px); }
+.learn-filters select,.query-box { min-width: 0; width: 100%; min-height: 48px; border: 1px solid var(--line-strong); border-radius: 2px; background-color: var(--surface); }
 .learn-filters select {
   appearance: none;
-  padding: 4px 28px 4px 10px;
+  padding: 4px 32px 4px 8px;
+  line-height: 1.5;
   font-size: 1rem;
   font-weight: 500;
   background-image: linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);
@@ -95,10 +99,10 @@
 .query-box { display: flex; align-items: center; }
 .query-box:focus-within { outline: 2px solid var(--blue); outline-offset: 1px; }
 .query-box .magnify { margin-right: 1px; }
-.query-box input { min-width: 0; width: 100%; height: 44px; padding: 5px 10px; border: 0; border-radius: 2px; background: transparent; font-size: 1rem; font-weight: 450; }
+.query-box input { min-width: 0; width: 100%; min-height: 46px; padding: 4px 8px; line-height: 1.5; border: 0; border-radius: 2px; background: transparent; font-size: 1rem; font-weight: 450; }
 .query-box input:focus-visible { outline-offset: -2px; }
 .query-box input::placeholder { color: #526070; }
-.find-button,.clear-button { min-height: 46px; padding-inline: 16px; border-radius: 2px; font-size: .91rem; font-weight: 750; }
+.find-button,.clear-button { min-height: 48px; padding-inline: 16px; border-radius: 2px; font-size: .91rem; font-weight: 750; }
 .find-button { border: 1px solid var(--blue); background: var(--blue); color: white; }
 .find-button:hover { background: var(--blue-deep); }
 .clear-button { border: 0; background: transparent; color: var(--blue); text-decoration: underline; text-underline-offset: .22em; }
@@ -124,7 +128,7 @@
 .student-card h3 { font-size: clamp(1.09rem,1.45vw,1.38rem); line-height: 1.45; }
 .student-subject { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: .82rem; font-weight: 700; }
 .student-subject::before { content: ""; width: 10px; height: 4px; background: var(--accent,var(--blue)); }
-.student-description { margin: 10px 0 0; font-size: 1rem; line-height: 1.65; }
+.student-description { margin: 8px 0 0; font-size: 1.125rem; line-height: 1.7; }
 .student-stages,.student-uses { padding: 0; list-style: none; }
 .student-stages { display: flex; flex-wrap: wrap; gap: 4px 6px; margin: 12px 0 0; align-items: center; }
 .student-stages li { padding: 1px 6px; background: #eeeee6; color: #384858; font-size: .81rem; line-height: 1.6; }
@@ -136,9 +140,9 @@
 .stage-help summary { width: fit-content; min-height: 44px; padding-block: 9px; color: var(--blue-deep); font-size: .9rem; font-weight: 700; }
 .stage-help summary:hover { text-decoration: underline; text-underline-offset: .2em; }
 .stage-help .student-uses { margin-top: 2px; }
-.stage-help:not([hidden]) ~ .card-actions { padding-top: 2px; }
 .stage-launch { display: inline-flex; min-height: 44px; align-items: center; font-weight: 700; }
-.student-card .card-actions { margin: 0; padding-top: 10px; }
+.student-card .card-actions { margin: 0; padding-top: 12px; row-gap: 8px; }
+.student-card .launch { min-height: 48px; font-size: 1.125rem; }
 .learn-footer { display: flex; align-items: center; justify-content: space-between; gap: 8px 24px; flex-wrap: wrap; padding-block: 20px; }
 .learn-footer strong { color: var(--ink); font-size: 1.25rem; }
 .learn-footer nav { display: flex; align-items: center; gap: 0 16px; flex-wrap: wrap; }
@@ -148,6 +152,10 @@
   .intro-copy h1 { font-size: clamp(2.2rem,5.55vw,3.1rem); }
   .student-grid { grid-template-columns: 1fr; }
   .student-card.has-demo { grid-template-columns: minmax(0,1fr) clamp(116px,23%,175px); }
+}
+@media (width < 840px) {
+  .subject-field { flex-basis: 100%; }
+  .find-button { flex: 1 0 auto; }
 }
 @media (max-width: 680px) {
   .learn-head nav a { font-size: clamp(.82rem,3.45vw,.92rem); }
@@ -161,29 +169,31 @@
   .hero-launch { font-size: .88rem; }
   .hero-launch img { width: 27px; height: 27px; }
   .stage-picker { padding: 8px 0 12px; }
-  .stage-picker h2 { margin-bottom: 5px; font-size: 1.16rem; }
+  .stage-picker h2 { margin-bottom: 8px; font-size: 1.16rem; }
   .stage-options { grid-template-columns: repeat(3,minmax(0,1fr)); }
-  .stage-options button { min-height: 44px; padding: 5px 4px; font-size: .87rem; }
+  .stage-options button { padding: 4px; font-size: .87rem; }
   .stage-options [data-stage-filter="all"] { top: 8px; min-width: 62px; }
   .stage-options [data-stage-filter="middle"] { border-right: 0; }
   .stage-options [data-stage-filter="upper"],.stage-options [data-stage-filter="junior"],.stage-options [data-stage-filter="senior"] { border-top: 1px solid var(--line); }
-  .learn-filters { grid-template-columns: minmax(82px,.8fr) minmax(0,1.3fr) auto; gap: 5px; padding: 8px; }
+  .learn-filters { padding: 8px; }
   .learn-filters label { font-size: .8rem; }
-  .find-button { padding-inline: 9px; }
-  .clear-button { grid-column: 1/-1; justify-self: end; min-height: 44px; padding-inline: 5px; }
+  .find-button { padding-inline: 8px; }
+  .clear-button { margin-left: auto; padding-inline: 8px; }
   .query-box .magnify { display: none; }
   .query-box input { padding-inline: 7px; }
   .learn-results { margin-top: 19px; }
   .results-heading { padding-bottom: 6px; }
   .results-heading h2 { font-size: 1.26rem; }
   #learn-count { font-size: .83rem; }
-  .student-card { padding: 14px 0; }
+  .student-card { padding: 12px 0; }
   .student-card.has-demo { grid-template-columns: minmax(0,1fr) clamp(100px,28%,140px); column-gap: 9px; }
   .student-card-heading { gap: 7px; }
   .student-card-heading img { width: 37px; height: 37px; border-radius: 6px; }
   .student-card h3 { font-size: 1.07rem; }
-  .student-description { margin-top: 6px; }
-  .student-card .card-actions { padding-top: 8px; }
+}
+@media (width < 600px) {
+  .student-card .card-demo { grid-row: 1; }
+  .has-demo .student-description { grid-column: 1/-1; }
 }
 @media (max-width: 350px) {
   .intro-copy h1 { font-size: 1.6rem; }
