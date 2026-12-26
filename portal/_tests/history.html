@@ -27,6 +27,72 @@ async function test() {
   await popped;
   check(win.location.href === initial && !field("purpose").value && count() === 3, "back");
   check(win.document.documentElement.scrollWidth <= win.innerWidth, "mobile overflow");
+
+  const doc = () => frame.contentDocument;
+  const get = selector => doc().querySelector(selector);
+  const toggle = () => get("#catalog-toggle");
+  const list = () => get("#catalog-list");
+  const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
+  async function visit(url) {
+    const loaded = load();
+    frame.src = url;
+    await loaded;
+  }
+  await visit("/index.html");
+  const total = list().children.length;
+  const order = () => Array.from(list().children, card => card.dataset.materialId).join(",");
+  const initialOrder = order();
+  check(total > 0 && list().hidden && !toggle().hidden && toggle().textContent === total + "件をすべて見る", "closed by default");
+  check(toggle().offsetHeight >= 44 && toggle().getAttribute("aria-controls") === list().id && toggle().getAttribute("aria-expanded") === "false", "accessible toggle");
+  check(doc().documentElement.scrollHeight <= 5000, "initial height");
+  toggle().click();
+  check(!list().hidden && count() === total && toggle().getAttribute("aria-expanded") === "true" && toggle().textContent === "一覧を閉じる", "expand");
+  toggle().click();
+  check(list().hidden && doc().activeElement === get("#catalog-title"), "collapse and focus");
+  field("q").value = "小5 割合";
+  field("q").dispatchEvent(new win.Event("input", {bubbles:true}));
+  check(!list().hidden && toggle().hidden && !get('[data-material-id="wariai-lab"]').hidden, "search");
+  get("[data-filter-reset]").click();
+  await wait(10);
+  check(list().hidden && !toggle().hidden, "clear search");
+  field("subject").value = "理科";
+  field("subject").dispatchEvent(new win.Event("change", {bubbles:true}));
+  check(!list().hidden && toggle().hidden && count() > 0 && count() < total, "subject");
+  get(".catalog-nav a[href='#catalog']").click();
+  check(!field("subject").value && !list().hidden && order() === initialOrder && count() === total, "all link clears filters");
+  toggle().click();
+  get(".recommended a[href='#catalog']").click();
+  check(!list().hidden && count() === total, "recommended link");
+  await visit("/index.html?direct#catalog");
+  check(!list().hidden && count() === total, "direct fragment");
+
+  // Navigate to a local stand-in; never launch a production app in CI.
+  async function roundTrip(selector, closed) {
+    const links = doc().querySelectorAll(selector);
+    const index = Math.floor(links.length / 2);
+    const link = links[index];
+    link.scrollIntoView({block:"center"});
+    const before = link.getBoundingClientRect().top;
+    const left = load();
+    link.click();
+    await left;
+    const returned = load();
+    win.history.back();
+    await returned;
+    await wait(150);
+    check(list().hidden === closed, "return disclosure " + selector);
+    const after = doc().querySelectorAll(selector)[index].getBoundingClientRect().top;
+    check(Math.abs(after - before) < 3, "return position " + selector + " " + before + " -> " + after);
+  }
+  await visit("/index.html?return");
+  toggle().click();
+  await roundTrip("#catalog-list a.launch", false);
+  await roundTrip("#catalog-list a.how", false);
+  toggle().click();
+  await roundTrip(".recommended a.launch", true);
+  frame.setAttribute("sandbox", "allow-same-origin");
+  await visit("/index.html?no-script");
+  check(list().offsetHeight > 0 && count() === total && !toggle().offsetHeight, "no JavaScript");
   result.textContent = "History passed";
 }
 test().catch(error => { result.textContent = String(error); });

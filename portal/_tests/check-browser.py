@@ -1,6 +1,7 @@
 """Serve only the catalog under test; no production traffic or browser packages."""
 import functools
 import http.server
+import re
 import shutil
 import subprocess
 import tempfile
@@ -14,6 +15,11 @@ with tempfile.TemporaryDirectory() as tmp:
                  "portal/catalog-filters.mjs", "portal/search-core.mjs"]:
         (root / file).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(file, root / file)
+    # Keep app/guide navigation and history tests entirely on the fixture server.
+    home = root / "index.html"
+    home.write_text(re.sub(r'(<a class="(?:launch|how)"[^>]* href=")https://', r'\1/away.html?dest=', home.read_text()))
+    (root / "away.html").write_text("<title>Test destination</title>")
+
     class Handler(http.server.SimpleHTTPRequestHandler):
         def log_message(self, *args):
             pass
@@ -28,4 +34,4 @@ with tempfile.TemporaryDirectory() as tmp:
                                 check=True, text=True, stdout=subprocess.PIPE, timeout=60)
         server.shutdown()
         assert '<pre id="result">History passed</pre>' in chrome.stdout, chrome.stdout[:400]
-        print("375px URL, selection, reload, back passed")
+        print("375px URL, selection, reload, disclosure and return navigation passed")
