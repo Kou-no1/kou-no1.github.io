@@ -21,6 +21,11 @@
   <meta name="theme-color" content="#faf8ef">
   <link rel="icon" type="image/svg+xml" href="/portal/assets/brand.svg">
   <link rel="stylesheet" href="/portal/styles.css">
+  <script>
+    // Keep server-rendered cards available without JS, including when the module fails.
+    document.documentElement.classList.add("catalog-loading");
+    window.addEventListener("load", () => document.documentElement.classList.remove("catalog-loading"));
+  </script>
   <script defer src="/portal/recent-launch.js"></script>
   <script type="module" src="/portal/home.js"></script>
   <script defer src="/portal/hero-video.js"></script>
@@ -264,7 +269,7 @@
       </ul>
     </details>
   </section>
-  <section class="catalog" id="catalog" tabindex="-1" aria-labelledby="catalog-title"><div class="section-heading"><h2 id="catalog-title">全教材一覧</h2><span role="status" aria-live="polite" data-filter-count>58件の教材</span></div>
+  <section class="catalog" id="catalog" tabindex="-1" aria-labelledby="catalog-title"><div class="section-heading"><h2 id="catalog-title" tabindex="-1">全教材一覧</h2><span role="status" aria-live="polite" data-filter-count>58件の教材</span></div>
     <details class="refine" data-enhance><summary>学年・教科・単元・目的で絞り込む</summary>
     <div class="catalog-filters">
       <label>学年<select name="grade" form="material-search"><option value="">すべての学年</option><option value="1">小学1年</option><option value="2">小学2年</option><option value="3">小学3年</option><option value="4">小学4年</option><option value="5">小学5年</option><option value="6">小学6年</option><option value="unspecified">学年指定なし</option></select></label>
@@ -276,6 +281,7 @@
     </div>
     </details>
     <p class="empty" data-filter-empty hidden>条件に合う教材がありません。キーワードや絞り込み条件を変えてみてください。</p>
+    <button type="button" id="catalog-toggle" aria-controls="catalog-list" aria-expanded="false" hidden>58件をすべて見る</button>
     <div id="catalog-list" class="card-grid">
       <article class="material-card has-demo" data-tone="map" data-material-id="kodomo-keizai-city">
 <div class="card-main"><div class="result-info">

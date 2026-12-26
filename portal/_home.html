@@ -21,6 +21,11 @@
   <meta name="theme-color" content="#faf8ef">
   <link rel="icon" type="image/svg+xml" href="/portal/assets/brand.svg">
   <link rel="stylesheet" href="/portal/styles.css">
+  <script>
+    // Keep server-rendered cards available without JS, including when the module fails.
+    document.documentElement.classList.add("catalog-loading");
+    window.addEventListener("load", () => document.documentElement.classList.remove("catalog-loading"));
+  </script>
   <script defer src="/portal/recent-launch.js"></script>
   <script type="module" src="/portal/home.js"></script>
   <script defer src="/portal/hero-video.js"></script>
@@ -93,7 +98,7 @@ $update_rows
     </ul>
 $update_archive
   </section>
-  <section class="catalog" id="catalog" tabindex="-1" aria-labelledby="catalog-title"><div class="section-heading"><h2 id="catalog-title">全教材一覧</h2><span role="status" aria-live="polite" data-filter-count>${total}件の教材</span></div>
+  <section class="catalog" id="catalog" tabindex="-1" aria-labelledby="catalog-title"><div class="section-heading"><h2 id="catalog-title" tabindex="-1">全教材一覧</h2><span role="status" aria-live="polite" data-filter-count>${total}件の教材</span></div>
     ${units_link}<details class="refine" data-enhance><summary>学年・教科・単元・目的で絞り込む</summary>
     <div class="catalog-filters">
       <label>学年<select name="grade" form="material-search"><option value="">すべての学年</option>$grade_options</select></label>
@@ -105,6 +110,7 @@ $update_archive
     </div>
     </details>
     <p class="empty" data-filter-empty hidden>$empty_text</p>
+    <button type="button" id="catalog-toggle" aria-controls="catalog-list" aria-expanded="false" hidden>${total}件をすべて見る</button>
     <div id="catalog-list" class="card-grid">
 $all_cards
     </div>

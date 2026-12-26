@@ -17,6 +17,31 @@ import { createEngine, extractGrades, normalize } from "./search-core.mjs";
   const engine = createEngine(catalog);
 
   const list = document.querySelector("#catalog-list");
+  const toggle = document.querySelector("#catalog-toggle");
+  const title = document.querySelector("#catalog-title");
+  let expanded = false;
+  function displayList(filtered) {
+    if (filtered) expanded = false;
+    toggle.hidden = filtered;
+    toggle.setAttribute("aria-expanded", String(expanded));
+    toggle.textContent = expanded ? "一覧を閉じる" : cards.length + "件をすべて見る";
+    list.hidden = !filtered && !expanded;
+    if (list.hidden) {
+      for (const video of list.querySelectorAll("video")) {
+        if (!video.paused) video.pause();
+      }
+    }
+  }
+  toggle.addEventListener("click", () => {
+    expanded = !expanded;
+    displayList(false);
+    history.replaceState({ ...history.state, catalogOpen: expanded }, "");
+    if (!expanded) {
+      title.focus({ preventScroll: true });
+      collection.scrollIntoView({ block: "start", behavior: "instant" });
+    }
+  });
+
   const byId = new Map(Array.from(cards, card => [card.dataset.materialId, card]));
   const suggestions = document.createElement("div");
   suggestions.dataset.relaxGrade = "";
@@ -27,6 +52,7 @@ import { createEngine, extractGrades, normalize } from "./search-core.mjs";
   const state = () => Object.fromEntries(keys.map(k => [k, fields[k].value]));
   let typing = false;
   function restore() {
+    expanded = history.state?.catalogOpen ?? (location.hash === "#catalog");
     const saved = readFilters(new URL(location.href));
     for (const key of ["q", "subject", "grade", "audience"]) fields[key].value = saved[key];
     typing = false;
@@ -39,11 +65,15 @@ import { createEngine, extractGrades, normalize } from "./search-core.mjs";
   }
   function apply(isTyping = false) {
     if (composing) return;
+    expanded = false;
     filter();
-    const next = resultUrl(location.href, state());
+    const url = new URL(resultUrl(location.href, state()));
+    if (url.hash === "#catalog") url.hash = "";
+    const next = url.href;
     if (next !== location.href) {
       history[typing && isTyping ? "replaceState" : "pushState"](null, "", next);
     }
+    if (history.state?.catalogOpen) history.replaceState({ ...history.state, catalogOpen: false }, "");
     typing = isTyping;
   }
   window.addEventListener("popstate", restore);
@@ -78,7 +108,8 @@ import { createEngine, extractGrades, normalize } from "./search-core.mjs";
       if (matches) visible++;
     }
     const term = fields.q.value.trim();
-    document.querySelector("#catalog-title").textContent = term ? "「" + term + "」の検索結果" : "全教材一覧";
+    displayList(Boolean(term || labels.length));
+    title.textContent = term ? "「" + term + "」の検索結果" : "全教材一覧";
     count.textContent = visible + "件の教材";
     emptyResult.hidden = visible !== 0;
     suggestions.replaceChildren();
@@ -230,7 +261,17 @@ import { createEngine, extractGrades, normalize } from "./search-core.mjs";
   document.addEventListener("click", event => {
     const control = event.target.closest("a, button");
     if (!control || event.defaultPrevented || event.button !== 0) return;
-    if (control.matches("[data-shortcut]")) {
+    if (control.matches('a[href="#catalog"]')) {
+      if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+      event.preventDefault();
+      const url = new URL(resultUrl(location.href, {}));
+      url.hash = "catalog";
+      history[url.href === location.href ? "replaceState" : "pushState"]({ catalogOpen: true }, "", url);
+      restore();
+      panel.open = false;
+      collection.focus({ preventScroll: true });
+      collection.scrollIntoView({ block: "start", behavior: "instant" });
+    } else if (control.matches("[data-shortcut]")) {
       event.preventDefault();
       fields[control.dataset.shortcut].value = control.dataset.value;
       showResults();
@@ -266,7 +307,38 @@ import { createEngine, extractGrades, normalize } from "./search-core.mjs";
     filter();
     updateSeason();
   }
-  window.addEventListener("pageshow", () => { restore(); resume(); });
+  // Anchor to the clicked link: adding a recent app can change the height above it.
+  document.addEventListener("click", event => {
+    const link = event.target.closest("a[href]");
+    if (!link || event.defaultPrevented || link.getAttribute("href").startsWith("#")) return;
+    const section = ["#catalog", ".recommended", ".updates", "#recent", "#favorites", ".hero"]
+      .find(selector => link.closest(selector));
+    if (!section) return;
+    const position = {
+      section,
+      archive: document.querySelector(".update-archive")?.open,
+      href: link.href,
+      top: link.getBoundingClientRect().top,
+      y: scrollY,
+      panel: panel.open
+    };
+    history.replaceState({ ...history.state, catalogOpen: expanded, position }, "");
+  });
+  window.addEventListener("pageshow", event => {
+    restore();
+    resume();
+    const position = history.state?.position;
+    if (!position || (!event.persisted && performance.getEntriesByType("navigation")[0]?.type !== "back_forward")) return;
+    panel.open = position.panel;
+    const archive = document.querySelector(".update-archive");
+    if (archive) archive.open = position.archive;
+    requestAnimationFrame(() => {
+      const links = document.querySelector(position.section)?.querySelectorAll("a") ?? [];
+      const link = Array.from(links).find(a => a.href === position.href && a.offsetHeight);
+      const top = link ? scrollY + link.getBoundingClientRect().top - position.top : position.y;
+      window.scrollTo({ top, behavior: "instant" });
+    });
+  });
   document.addEventListener("visibilitychange", () => {
     if (document.visibilityState === "visible") resume();
   });
@@ -275,6 +347,7 @@ import { createEngine, extractGrades, normalize } from "./search-core.mjs";
   refreshSaved(true);
   updateSeason();
   document.documentElement.classList.add("js");
+  document.documentElement.classList.remove("catalog-loading");
   initCatalogNav();
 
   function initCatalogNav() {
