@@ -153,7 +153,7 @@
   .student-grid { grid-template-columns: 1fr; }
   .student-card.has-demo { grid-template-columns: minmax(0,1fr) clamp(116px,23%,175px); }
 }
-@media (width < 840px) {
+@media (width < 600px) {
   .subject-field { flex-basis: 100%; }
   .find-button { flex: 1 0 auto; }
 }
@@ -192,8 +192,11 @@
   .student-card h3 { font-size: 1.07rem; }
 }
 @media (width < 600px) {
-  .student-card .card-demo { grid-row: 1; }
-  .has-demo .student-description { grid-column: 1/-1; }
+  .student-card .card-demo { grid-row: 1 / span 2; }
+  .has-demo .student-stages { grid-column: 1; grid-row: 2; align-self: start; margin-top: 8px; }
+  .has-demo .student-description { grid-column: 1 / -1; grid-row: 3; }
+  .has-demo .stage-help,.has-demo .student-card-main > .student-uses { grid-row: 4; }
+  .has-demo .card-actions { grid-row: 5; }
 }
 @media (max-width: 350px) {
   .intro-copy h1 { font-size: 1.6rem; }

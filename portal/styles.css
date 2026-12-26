@@ -82,16 +82,27 @@ body > header { background: var(--surface); border-bottom: 1px solid var(--line)
 .lead-composition::after { content: ""; z-index: -1; background: var(--lead-shade); }
 .hero-motion-stop { position: absolute; right: .5rem; top: .5rem; min-height: 32px; padding: .3rem .55rem; border: 1px solid rgb(255 248 233 / 65%); border-radius: 4px; background: rgb(10 24 34 / 88%); color: var(--lead-ivory); font-size: .75rem; cursor: pointer; }
 .hero-motion-stop:focus-visible { outline-color: var(--lead-ivory); }
+/* 再生中だけ、右上の停止ボタンにラベルが重ならない幅を確保する。 */
+.lead-composition:has(.hero-motion-stop:not([hidden])) .label { padding-inline-end: calc(6em + 24px); }
 .label { font-size: .88rem; font-weight: 750; letter-spacing: .065em; }
-.hero-main h1 { max-inline-size: 79%; margin-top: .24em; color: inherit; font-size: var(--lead-type); line-height: 1.5; letter-spacing: -.06em; }
+.hero-main h1 { container-type: inline-size; max-inline-size: 79%; margin-top: .24em; color: inherit; font-size: var(--lead-type); line-height: 1.17; letter-spacing: -.06em; }
 .hero-main h1 span { display: inline-block; }
+@container (width < 11em) {
+  .hero-main h1 span + span { margin-block-start: .32em; }
+}
 @media (forced-colors: active) {
   .dewdrop-frame,.lead-composition::after { display: none; }
 }
-.search-form { min-height: 54px; padding: 4px; border: 2px solid var(--ink); background: white; box-shadow: 3px 3px 0 #c8cedb; }
+.search-form { container-type: inline-size; min-height: 54px; padding: 4px; border: 2px solid var(--ink); background: white; box-shadow: 3px 3px 0 #c8cedb; }
 .search-form:focus-within { border-color: var(--blue); }
 .search-form input { min-height: 44px; min-width: 0; flex: 1; padding: 8px 12px; border: 0; background: transparent; color: var(--ink); }
 .search-form input::placeholder { color: #526070; opacity: 1; }
+/* 拡大時、入力前の案内が一行に入らない場合は二行分を確保する。 */
+@container (width < 20em) {
+  .search-form input { min-height: calc(2.9em + 8px); }
+  .search-form input:placeholder-shown { padding: 8px 4px 1.25em; }
+  .search-form input::placeholder { white-space: normal; line-height: 1.25; }
+}
 .search-form input:focus-visible { outline: 2px solid var(--blue); outline-offset: -2px; }
 .search-form button,.launch { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 17px; border: 1px solid var(--blue); background: var(--blue); color: white; font-size: .94rem; font-weight: 700; text-align: center; text-decoration: none; line-height: 1.45; }
 .search-form button { min-width: 76px; align-self: stretch; }
