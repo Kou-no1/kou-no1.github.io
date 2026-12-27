@@ -112,8 +112,10 @@ class Generation(unittest.TestCase):
                     self.assertIn('href="' + pages.esc(extra["url"]) + '"', html)
                     self.assertIn(">" + extra["label"] + "</a>", html)
         self.assertEqual(counts, {"detective-science": 13, "inochi-no-monosashi": 1, "karada-daibouken": 1})
-        self.assertTrue(all(p["approved"] is False for p in self.drafts))
-        self.assertEqual(set(pages.generate(self.units, self.items, self.drafts)), {"/units/"})
+        unpublished = [dict(p, approved=False) for p in self.drafts]
+        self.assertEqual(set(pages.generate(self.units, self.items, unpublished)), {"/units/"})
+        current = pages.generate(self.units, self.items, self.drafts)
+        self.assertEqual(len(current), 1 + sum(p["approved"] is True for p in self.drafts))
         for label in ("発芽の実験", "呼吸の実験", "成長の実験", "血液の通り道"):
             self.assertIn(">" + label + "</a>", "".join(output.values()))
         items = deepcopy(self.items)
