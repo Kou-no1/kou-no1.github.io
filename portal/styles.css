@@ -90,11 +90,8 @@ body > header { background: var(--surface); border-bottom: 1px solid var(--line)
   background: var(--lead-night); color: var(--lead-ivory); font-size: 1rem; line-height: 1.5; cursor: pointer;
 }
 .label { font-size: .88rem; font-weight: 750; letter-spacing: .065em; }
-.hero-main h1 { container-type: inline-size; max-inline-size: 79%; margin-top: .24em; color: inherit; font-size: var(--lead-type); line-height: 1.17; letter-spacing: -.06em; }
+.hero-main h1 { max-inline-size: 79%; margin-top: .24em; color: inherit; font-size: var(--lead-type); line-height: 1.17; letter-spacing: -.06em; }
 .hero-main h1 span { display: inline-block; }
-@container (width < 11em) {
-  .hero-main h1 span + span { margin-block-start: .32em; }
-}
 @media (forced-colors: active) {
   .dewdrop-frame,.lead-composition::after { display: none; }
 }
