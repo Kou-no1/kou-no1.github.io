@@ -81,7 +81,7 @@
       ],
       "publishedOn": "2026-12-11",
       "updatedOn": "2026-12-13",
-      "changeSummary": "教材ごとに正しい販売ページを案内できるようにしました。",
+      "changeSummary": "販売準備中の教材3種の案内を整えました。学習の内容は同じです。",
       "seasonalFeature": null,
       "recommended": true,
       "status": "published",
@@ -5747,7 +5747,7 @@
       ],
       "publishedOn": "2026-12-12",
       "updatedOn": null,
-      "changeSummary": "アルバムで、まだ見つけていない道具だけを探せます。",
+      "changeSummary": "妖怪の記憶を取り戻しながら、昔の道具と暮らしを調べられます。",
       "student": {
         "stages": [
           "middle",
@@ -5837,7 +5837,7 @@
       ],
       "publishedOn": "2026-12-17",
       "updatedOn": null,
-      "changeSummary": "人とメダカの赤ちゃんが、どこで育つかを比べられます。",
+      "changeSummary": "受精卵から誕生までの育ちを、週ごとにたどって観察できます。",
       "student": {
         "stages": [
           "upper"
