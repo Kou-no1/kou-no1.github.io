@@ -5620,7 +5620,7 @@
     {
       "id": "karada-daibouken",
       "name": "からだ大探検",
-      "description": "3Dの全身模型を回して、肺や心臓、胃の位置を観察。消化管や血管の中を進みながら、食べ物や血液がどこを通るかを確かめられます。",
+      "description": "3Dの全身模型を回して、肺や心臓、胃の位置を観察。消化管や血管の中を進みながら、食べ物や血液がどこを通るかを確かめられます。腕を曲げ伸ばしして、筋肉が縮んだりゆるんだりする様子を3Dで観察できます。",
       "subjects": [
         "理科"
       ],
@@ -5655,8 +5655,8 @@
         "からだのつくり"
       ],
       "publishedOn": "2026-12-12",
-      "updatedOn": "2026-12-21",
-      "changeSummary": "消化管や血管を進むと、今いる場所と通った道が左下の模型に映ります。",
+      "updatedOn": "2026-12-26",
+      "changeSummary": "腕を曲げ伸ばしして、2つの筋肉の変化を3Dで比べられます。",
       "student": {
         "stages": [
           "upper",
@@ -5687,7 +5687,7 @@
       "evidence": [
         {
           "label": "公開した版のソース",
-          "url": "https://github.com/Kou-no1/karada-daibouken/blob/a1a3912dbcff771ad236e9de66e361dd3ed8152c/README.md"
+          "url": "https://github.com/Kou-no1/karada-daibouken/blob/3c73da147e0442f78398f5fde99c5dcad4a61932/README.md"
         },
         {
           "label": "公開ページ（HTTPS・実行ファイル照合）",
@@ -5699,7 +5699,7 @@
         },
         {
           "label": "本番配信・公開検査の成功",
-          "url": "https://github.com/Kou-no1/karada-daibouken/actions/runs/50773800096"
+          "url": "https://github.com/Kou-no1/karada-daibouken/actions/runs/51962940789"
         }
       ],
       "mediaTypes": [

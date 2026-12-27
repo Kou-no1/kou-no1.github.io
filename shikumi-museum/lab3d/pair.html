@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ふたつのノック｜しくみ解剖ミュージアム</title>
+<link rel="stylesheet" href="knock.css">
+<style>
+.wrap{max-width:780px}
+main.wrap{padding:16px 0 36px}
+header a{display:inline-block;padding:12px 0}
+.board{background:#102c46;color:white;border-radius:22px;padding:14px 4%;margin:14px auto 10px}
+.board svg{display:block;width:100%;max-height:134px}
+.board h2{display:flex;justify-content:space-between;align-items:center;font-size:clamp(.92em,3vw,1.18em)}
+.board span{color:#96efda}
+.board h2:nth-of-type(2){padding-top:12px;border-top:1px solid #507088}
+#hint{padding-top:8px;font-weight:750;color:var(--green);min-height:3em}
+.actions{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px;margin:8px 0}
+.actions button{padding:6px 3px}
+#both{background:var(--yellow);font-size:1.15em;min-height:58px;border-color:#ce9524}
+#count{font-size:.92em;font-weight:700;white-space:nowrap}
+#prompt{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding-bottom:10px}
+#prompt b{width:100%}
+#prompt button[aria-pressed=true]{background:#064f4b;color:white}
+#access{display:flex;gap:6px;flex-wrap:wrap}
+#source{font-size:.91em}
+@media(max-height:500px){header{display:block}}
+@media(max-width:480px){.board{padding:12px 3%}.actions{gap:4px}header .wrap{font-size:.85em}.actions button{font-size:.89em}#both{font-size:1em}#prompt button{padding:6px 10px}}
+</style>
+<script defer src="../card-access.js"></script>
+<script type="module" src="pair.mjs"></script>
+<body>
+<header><div class="wrap"><strong>しくみ解剖ミュージアム</strong><a href="knock.html">ボールペンを3Dで見る</a></div></header>
+<main class="wrap">
+<div class="heading"><h1>ふたつのノック</h1><span id="count"></span></div>
+<p>点線はペンの出口。しんの先を見てね。</p>
+<div class="board">
+<h2>ボールペン<span id="ball"></span></h2>
+<svg viewBox="0 0 612 120" id="upper" aria-hidden="true"></svg>
+<h2>シャープペンシル<span id="lead"></span></h2>
+<svg viewBox="0 0 612 120" id="lower" aria-hidden="true"></svg>
+</div>
+<div class="actions"><button id="both">いっしょにおす</button><button id="step">コマ送り</button><button id="reset">はじめに</button></div>
+<div role="status" aria-atomic="true" id="report"><p id="hint"></p><p id="result"></p></div>
+<div id="prompt" hidden><b>２回目、はなすとひっこむのは？</b>
+<button>ボールペン</button><button>シャープペンシル</button><button>両方</button></div>
+<details><summary>しんをつかむのはどこ？</summary>
+<p>下の金色のつめは「チャック」。しんをつかんで前へ送るよ。つめが開いたとき、先にある緑の「しんもどり止め」がしんを支えるよ。</p>
+<p>上のオレンジ色の車は「回転子」。回るたびに、ばねでもどるしんの止まる場所がかわるよ。</p></details>
+<details><summary>見やすさ・読み上げ</summary><div id="access"><button id="listen">今のようすを読む</button></div><p id="speech" role="status"></p></details>
+<details><summary>おとなの方へ</summary><p>芯が入った状態からの４回を比べる拡大模式図です。実際の長さや送り量とは異なります。回転カム式と一般的な後端ノック式の一例で、チャックリングや復帰ばねなど一部の部品と、芯のわずかな引き戻しを省略しました。予想は任意で、保存・採点しません。実物は分解せず、外から観察してください。</p>
+<p id="source">参考　日本筆記具工業会「シャープペンシルを知る・しくみ」、MONOist「ノック式ボールペン」の仕組み</p></details>
+<p><a style="display:inline-block;padding:12px" href="nib.html">玉とインクを3Dで見る</a> <a style="display:inline-block;padding:12px" href="nib.html#pencil">しん送りを3Dで見る</a></p><footer>まなびたね　／　試験公開・模式図</footer>
+</main></body></html>
