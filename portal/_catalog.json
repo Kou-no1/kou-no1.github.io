@@ -81,7 +81,7 @@
       ],
       "publishedOn": "2026-12-11",
       "updatedOn": "2026-12-13",
-      "changeSummary": "RC89：3商品の販売設定を一元化し、記事URLや添付版の取り違えを防止。最新販売状況は各教材ページで案内。",
+      "changeSummary": "販売準備中の教材3種の案内を整えました。学習の内容は同じです。",
       "seasonalFeature": null,
       "recommended": true,
       "status": "published",
@@ -240,7 +240,7 @@
       ],
       "publishedOn": "2026-12-02",
       "updatedOn": "2026-12-02",
-      "changeSummary": "跳び方のお手本へのリンクを追加。",
+      "changeSummary": "カードから、なわとびの跳び方のお手本を開けます。",
       "seasonalFeature": {
         "name": "冬",
         "months": [
@@ -369,7 +369,7 @@
       ],
       "publishedOn": "2026-10-05",
       "updatedOn": "2026-12-27",
-      "changeSummary": "旧URLでも同じ内容で遊べるようになりました。記録はURLごとに別なので、続きはいつものURLから開いてください。",
+      "changeSummary": "旧URLでも遊べるようになりました（記録はURLごとに別です）。",
       "seasonalFeature": null,
       "recommended": true,
       "status": "published",
@@ -514,7 +514,7 @@
       ],
       "publishedOn": null,
       "updatedOn": "2026-12-08",
-      "changeSummary": "公開用の図鑑素材と配信ファイルを更新。",
+      "changeSummary": "図鑑で富岡製糸場や小樽のイラストを見られます。",
       "seasonalFeature": null,
       "recommended": true,
       "status": "published",
@@ -622,7 +622,7 @@
       ],
       "publishedOn": "2026-12-03",
       "updatedOn": "2026-12-08",
-      "changeSummary": "世界遺産テーマパーク、絶景シネマ、オリジナルツアーを追加・強化。",
+      "changeSummary": "行きたい世界遺産を選んで、自分だけのツアーを作れます。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -744,7 +744,7 @@
       ],
       "publishedOn": null,
       "updatedOn": "2026-12-11",
-      "changeSummary": "v0.63：全教育漢字1,026字の筆順図鑑、4,812語の教材、学年別10コース、誤答だけの別文復習・解説付きプリントを公開。",
+      "changeSummary": "小学校で習う漢字1,026字の書き順を図鑑で確かめられます。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -856,7 +856,7 @@
       ],
       "publishedOn": null,
       "updatedOn": "2026-12-12",
-      "changeSummary": "学習ナビと復習導線を更新。準1級・1級の上級学習ページも公開。",
+      "changeSummary": "保留にした問題が多くても、ほかの復習問題が表示されます。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -1078,7 +1078,7 @@
       ],
       "publishedOn": "2026-10-05",
       "updatedOn": "2026-12-12",
-      "changeSummary": "v0.28：新しいヒーロー動画とホームのデザインを統合し、既存の学習入口・記録を維持。",
+      "changeSummary": "最初の画面に新しい動画が加わり、学習記録も引き続き使えます。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -1213,7 +1213,7 @@
       ],
       "publishedOn": "2026-09-09",
       "updatedOn": "2026-09-09",
-      "changeSummary": "表とグラフの調査計画画面を更新。",
+      "changeSummary": "時間ごとの変化を調べる前に、測る間隔を確認できます。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -1433,7 +1433,7 @@
       ],
       "publishedOn": null,
       "updatedOn": "2026-12-07",
-      "changeSummary": "まちづくりで置いた地図記号の削除確認と、公式サイトへのリンクを追加。",
+      "changeSummary": "まちに置いた地図記号を消す前に、確認の画面が出ます。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -1634,7 +1634,7 @@
       ],
       "publishedOn": null,
       "updatedOn": "2026-11-21",
-      "changeSummary": "主人公リツの立ち姿を更新。",
+      "changeSummary": "主人公リツの立ち姿を描き直し、ひざとブーツの位置をそろえました。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -1868,7 +1868,7 @@
       ],
       "publishedOn": "2026-11-30",
       "updatedOn": "2026-12-01",
-      "changeSummary": "発展教材「金星の満ち欠け」に字幕付きの操作案内を追加。",
+      "changeSummary": "金星の満ち欠けを調べるとき、操作の手順を字幕で読めます。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -1979,7 +1979,7 @@
       ],
       "publishedOn": null,
       "updatedOn": "2026-12-12",
-      "changeSummary": "v0.50.0を公開。267事件・64単元・77図鑑・30実験、総合捜査4件と自由探究ノート30件。",
+      "changeSummary": "30の実験に挑戦し、自由探究ノートに調べたことをまとめられます。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -2211,7 +2211,7 @@
       ],
       "publishedOn": "2026-10-22",
       "updatedOn": null,
-      "changeSummary": "図工の69レッスンを公開。",
+      "changeSummary": "図工の69レッスンで、描き方をアニメで見てから画材で試せます。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -2314,7 +2314,7 @@
       ],
       "publishedOn": "2026-09-11",
       "updatedOn": "2026-09-27",
-      "changeSummary": "楽譜の表示とキーボード操作を改善。",
+      "changeSummary": "楽譜が画面に収まり、キーで操作するときに選んだ位置が保たれます。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -2504,7 +2504,7 @@
       ],
       "publishedOn": null,
       "updatedOn": "2026-11-22",
-      "changeSummary": "ホーム画面からの起動とオフライン練習に対応。",
+      "changeSummary": "ホーム画面から開いて、ネットにつながらないときも練習できます。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -2750,7 +2750,7 @@
       ],
       "publishedOn": null,
       "updatedOn": "2026-12-10",
-      "changeSummary": "先生っち v2.18.1：6分野のオリジナルキャラクター画像を追加。",
+      "changeSummary": "6つの分野に、それぞれのキャラクターの絵が加わりました。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -2907,7 +2907,7 @@
       ],
       "publishedOn": "2026-11-30",
       "updatedOn": "2026-11-30",
-      "changeSummary": "教材を示すカードのアイコンを追加。",
+      "changeSummary": "ブラウザーのタブに、カードを重ねた絵の目印が付きました。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -3357,7 +3357,7 @@
       ],
       "publishedOn": "2026-10-26",
       "updatedOn": "2026-10-26",
-      "changeSummary": "得点の入力や集計を説明する使い方ガイドを追加。",
+      "changeSummary": "得点の入れ方や集計のしかたを、ガイドで確認できます。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -3434,7 +3434,7 @@
       ],
       "publishedOn": "2026-12-03",
       "updatedOn": null,
-      "changeSummary": "文字のなぞり書きと入学準備コースを公開。",
+      "changeSummary": "入学準備のコースで、文字をなぞって書く練習ができます。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -3527,7 +3527,7 @@
       ],
       "publishedOn": "2026-12-03",
       "updatedOn": "2026-12-12",
-      "changeSummary": "v2.7：475の物の名前を維持し、確認済み写真207点・図解100点・文章45点と復習記録を公開。",
+      "changeSummary": "写真や図を見ながら、身近な物の数え方を復習できます。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -3648,7 +3648,7 @@
       ],
       "publishedOn": "2026-12-03",
       "updatedOn": "2026-12-08",
-      "changeSummary": "冒険の行き先のイラスト表示と、続きから始める案内を改善。",
+      "changeSummary": "冒険の行き先を絵で確認し、続きから始められます。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -3777,7 +3777,7 @@
       ],
       "publishedOn": "2026-12-04",
       "updatedOn": "2026-12-04",
-      "changeSummary": "局所銀河群と、ハッブル宇宙望遠鏡の観測図鑑を追加。",
+      "changeSummary": "ハッブル宇宙望遠鏡が観測した天体を図鑑で調べられます。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -3991,7 +3991,7 @@
         "poster": "/portal/assets/demos/english-station-first-use-v2.webp",
         "label": "学年を選び、単語の絵と英語を見比べ、自分で確認して次の単語に進む操作例（収録時点の画面）"
       },
-      "changeSummary": "A37：4技能の練習、授業計画、家庭5分学習、イラスト付き活動と印刷用教材を追加。",
+      "changeSummary": "家で5分間、英語を練習できる活動が加わりました。",
       "mediaTypes": [
         "app"
       ],
@@ -4083,7 +4083,7 @@
           "senior": "高校物理のコースで回路のはたらきを確かめよう。"
         }
       },
-      "changeSummary": "v1.0.0を公開。回路・比較実験・図鑑・発明工房を収録する正式版。",
+      "changeSummary": "電気の回路を作って、実験の結果を比べられます。",
       "demo": {
         "src": "/portal/assets/demos/denki-no-hoshi-first-use-v2.mp4",
         "poster": "/portal/assets/demos/denki-no-hoshi-first-use-v2.webp",
@@ -4516,7 +4516,7 @@
           "senior": "自分の動画を見比べて、動きの変化を確かめよう。"
         }
       },
-      "changeSummary": "カメラ・保存動画1本の分析・保存動画2本の比較を選べる入口を追加。",
+      "changeSummary": "最初の画面で、カメラ撮影や保存した動画2本の見比べを選べます。",
       "demo": {
         "src": "/portal/assets/demos/form-no-tane-first-use-v21.mp4",
         "poster": "/portal/assets/demos/form-no-tane-first-use-v21.webp",
@@ -4596,7 +4596,7 @@
         "poster": "/portal/assets/demos/ijin-episode-first-use-v21.webp",
         "label": "紫式部を検索し、想像図とエピソードを確認して本文の文字を大きくする操作例（収録時点の画面）"
       },
-      "changeSummary": "検査済みの図鑑リビルドと授業用資料を本番公開。人物IDと既存学習記録を維持。",
+      "changeSummary": "歴史上の人物を比べるワークシートを印刷できます。",
       "mediaTypes": [
         "app"
       ],
@@ -4667,7 +4667,7 @@
         ],
         "description": "あさの じゅんびや もちものを、ひとつずつ たしかめよう。"
       },
-      "changeSummary": "大人向けの記録に手順の詳細を残し、プロフィールと時間制限なしの操作を改善。",
+      "changeSummary": "大人向けの記録で、子どもが取り組んだ手順を見返せます。",
       "demo": {
         "src": "/portal/assets/demos/junbi-no-tane-first-use-v2.mp4",
         "poster": "/portal/assets/demos/junbi-no-tane-first-use-v2.webp",
@@ -4746,7 +4746,7 @@
         "poster": "/portal/assets/demos/t-kamakura-shugaku.webp",
         "label": "班の予定に出発・到着時刻を入力し、予定の重なりを点検する"
       },
-      "changeSummary": "探究手帳・観察カードなどを備えた無料アプリの新版を公開。",
+      "changeSummary": "鎌倉で気づいたことを探究手帳に書き、旅の後に振り返れます。",
       "mediaTypes": [
         "app"
       ],
@@ -4813,7 +4813,7 @@
         ],
         "description": "えを かぞえて、おなじ かずや おおい ほうを みつけよう。"
       },
-      "changeSummary": "表紙のサイコロの目を修正し、イラストを更新。",
+      "changeSummary": "表紙のサイコロの絵で、目の数の誤りを直しました。",
       "demo": {
         "src": "/portal/assets/demos/kazu-no-tane-first-use-v2.mp4",
         "poster": "/portal/assets/demos/kazu-no-tane-first-use-v2.webp",
@@ -4864,7 +4864,7 @@
       ],
       "publishedOn": "2026-12-10",
       "updatedOn": "2026-12-12",
-      "changeSummary": "rc.54：学年別・受験向けの学習ルートと取り組みの進み具合を改善。",
+      "changeSummary": "学年や受験に合わせて学ぶ順番を選び、進み具合を確認できます。",
       "student": {
         "stages": [
           "lower",
@@ -4958,7 +4958,7 @@
       ],
       "publishedOn": null,
       "updatedOn": "2026-12-12",
-      "changeSummary": "v55a：学年別ナビと目的別の運動学習・授業支援を整備し、配信資材の版混在を修正。",
+      "changeSummary": "学年や目的から、取り組みたい運動を探せます。",
       "student": {
         "stages": [
           "lower",
@@ -5059,7 +5059,7 @@
       ],
       "publishedOn": null,
       "updatedOn": "2026-12-12",
-      "changeSummary": "6学年の統合入口、目的別の学習ナビと補助教材・使い方ガイドを更新。",
+      "changeSummary": "小学校6学年の算数から、学年や目的に合う学習を選べます。",
       "student": {
         "stages": [
           "lower",
@@ -5386,7 +5386,7 @@
       ],
       "publishedOn": "2026-12-08",
       "updatedOn": null,
-      "changeSummary": "118元素図鑑・バーチャル研究所・調べ学習教材を含む公開試用版。",
+      "changeSummary": "周期表から調べたい元素を選び、118種類の元素図鑑を読めます。",
       "student": {
         "stages": [
           "upper",
@@ -5486,7 +5486,7 @@
       ],
       "publishedOn": "2026-12-12",
       "updatedOn": null,
-      "changeSummary": "V1.0.0を公開。30展示・102部品、5入門活動、6つの活用コース、児童用と解答付き観察ワーク60面。",
+      "changeSummary": "30の展示で、イラストを見ながら観察ワークに取り組めます。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -5588,7 +5588,7 @@
       ],
       "publishedOn": "2026-12-12",
       "updatedOn": null,
-      "changeSummary": "v0.21.0：図鑑200項目・出典付き写真77項目と写真の比較研究室を公開。",
+      "changeSummary": "写真を並べて、生き物の姿の違いを見比べられます。",
       "student": {
         "stages": [
           "early",
@@ -5693,7 +5693,7 @@
       ],
       "publishedOn": "2026-12-12",
       "updatedOn": "2026-12-26",
-      "changeSummary": "腕を曲げ伸ばしして、2つの筋肉の変化を3Dで比べられるようになりました。骨だけの表示や、腕をのばしたときの形との比較もできます。全身模型では心臓の拍動・呼吸・血液の流れを同時に動かせます。",
+      "changeSummary": "腕を曲げ伸ばしして、2つの筋肉の変化を3Dで比べられます。",
       "student": {
         "stages": [
           "upper",
@@ -5784,7 +5784,7 @@
       ],
       "publishedOn": "2026-12-12",
       "updatedOn": null,
-      "changeSummary": "公開試用版 v1.0.0-rc.120。全四章・終章、24の道具の記憶、136画像、授業・印刷教材。",
+      "changeSummary": "妖怪の記憶を取り戻しながら、昔の道具と暮らしを調べられます。",
       "student": {
         "stages": [
           "middle",
@@ -5874,7 +5874,7 @@
       ],
       "publishedOn": "2026-12-17",
       "updatedOn": null,
-      "changeSummary": "受精卵から誕生までの8つの節目、子宮の中の観察、動物4種との比較、12枚の成長図鑑を公開。",
+      "changeSummary": "受精卵から誕生までの育ちを、週ごとにたどって観察できます。",
       "student": {
         "stages": [
           "upper"
@@ -5972,7 +5972,7 @@
       ],
       "publishedOn": "2026-12-21",
       "updatedOn": "2026-12-24",
-      "changeSummary": "テープの操作案内（2-1・2-4）と音声初期化を改善。",
+      "changeSummary": "割合のテープをどう動かすか、画面の案内で確かめられます。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",

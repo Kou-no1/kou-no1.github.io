@@ -118,6 +118,10 @@ def run_case(browser, base_url, name, width=390, mode="viewport"):
             check(page.get_by_role("button", name="動きを止める").is_visible(), "Missing stop control")
             check(page.evaluate("""() => {
               const control = document.querySelector('[data-hero-stop]').getBoundingClientRect();
+              const hero = document.querySelector('.lead-composition').getBoundingClientRect();
+              const search = document.querySelector('#material-search').getBoundingClientRect();
+              if (control.width < 44 || control.height < 44 ||
+                  control.top < hero.bottom + 8 || control.bottom > search.top - 8) return false;
               return [...document.querySelectorAll('.lead-copy .label, .lead-copy h1')].every(element => {
                 const range = document.createRange();
                 range.selectNodeContents(element);
@@ -125,7 +129,7 @@ def run_case(browser, base_url, name, width=390, mode="viewport"):
                   text.width === 0 || text.height === 0 || text.right <= control.left ||
                   text.left >= control.right || text.bottom <= control.top || text.top >= control.bottom);
               });
-            }"""), "Stop control overlaps hero text")
+            }"""), "Check stop control size, spacing and hero text overlap")
             expected = "manabitane-cinematic-hero-mobile.mp4" if width <= 680 else "manabitane-cinematic-hero.mp4"
             source = page.locator(VIDEO).evaluate("video => video.currentSrc")
             check(source.endswith(expected), f"Wrong video rendition: {source}")
