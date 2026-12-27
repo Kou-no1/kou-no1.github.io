@@ -1,10 +1,10 @@
 {
   "appId": "S58",
-  "version": "1.1.0-rc.7",
+  "version": "1.1.0-rc.8",
   "build": 1,
   "sourceRepository": "Kou-no1/shikumi-museum",
-  "sourceCommit": "5335934e3998f16138e9217f4d46784119b346f6",
-  "qaRun": 52089958678,
+  "sourceCommit": "041bde14e6de22292de02fb1d9b2e5a413ef0208",
+  "qaRun": 52099657389,
   "files": 143,
   "route": "/shikumi-museum/",
   "instructionalVideoCount": 0,

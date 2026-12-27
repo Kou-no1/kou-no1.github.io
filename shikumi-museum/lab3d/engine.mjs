@@ -1,10 +1,10 @@
 // Manabitane 3D Engine candidate. Rendering only: no answer, save, or lesson logic.
 export async function mountEngine({host,build,onSelect,onFailure,quality='low',profile=null,appearance=null}){
- const T=await import('./vendor/three.module.min.js');
+ const T=await import('./runtime3d/three.module.min.js');
  if(T.REVISION!=='180')throw new Error('Unexpected runtime revision');
  const studio=appearance==='nib';
  let roomModule;
- if(studio){try{roomModule=await import('./vendor/RoomEnvironment.js');}catch{/* Optional appearance; retain the original 3D. */}}
+ if(studio){try{roomModule=await import('./runtime3d/RoomEnvironment.js');}catch{/* Optional appearance; retain the original 3D. */}}
  const renderer=new T.WebGLRenderer({antialias:quality==='standard',alpha:!!profile,powerPreference:'low-power'});
  const ratio=Math.min(devicePixelRatio||1,quality==='standard'?1.5:1);
  renderer.setPixelRatio(ratio);renderer.setClearColor(0xeef3f6,profile?0:1);
