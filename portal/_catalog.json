@@ -5625,9 +5625,10 @@
         "理科"
       ],
       "grades": [
+        4,
         6
       ],
-      "gradeLabel": "小6・中学（発展）・家庭での観察",
+      "gradeLabel": "小4・小6・中学（発展）・家庭での観察",
       "audiences": [
         "家庭",
         "授業"
@@ -5659,11 +5660,13 @@
       "changeSummary": "腕を曲げ伸ばしして、2つの筋肉の変化を3Dで比べられます。",
       "student": {
         "stages": [
+          "middle",
           "upper",
           "junior"
         ],
         "description": "食べ物や血液はどこを通るかな？ 3Dの体の中に入って、矢印を追いかけよう。",
         "uses": {
+          "middle": "ひじを曲げる前に、どちらの筋肉が縮むか予想してから、腕の模型で確かめよう。",
           "upper": "食べ物が胃の次にどこへ進むか予想して、消化管の中で確かめよう。",
           "junior": "血管の中を進み、肺と筋肉で血液が酸素をどう受け渡すか説明しよう。"
         }
@@ -5712,6 +5715,10 @@
         "人体"
       ],
       "units": [
+        {
+          "unitId": "sci-4-body-movement",
+          "coverage": "core"
+        },
         {
           "unitId": "sci-6-human-body",
           "coverage": "core",
