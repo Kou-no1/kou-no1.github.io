@@ -5905,7 +5905,7 @@
     {
       "id": "wariai-lab",
       "name": "ぴったり！わりあいラボ",
-      "description": "液体をそそいだり、テープをのばしたりして、割合を体で確かめます。",
+      "description": "液体をそそいだり、テープをのばしたりして、割合を体で確かめます。テープ図を使う練習問題つき。",
       "subjects": [
         "算数"
       ],
@@ -5941,8 +5941,8 @@
         "割引"
       ],
       "publishedOn": "2026-12-21",
-      "updatedOn": "2026-12-24",
-      "changeSummary": "割合のテープをどう動かすか、画面の案内で確かめられます。",
+      "updatedOn": "2026-12-26",
+      "changeSummary": "練習問題200問と、問題一覧『たねの ひろば』を追加しました。",
       "seasonalFeature": null,
       "recommended": false,
       "status": "published",
@@ -5959,6 +5959,10 @@
         {
           "label": "2026-12-24 最新main配信・実ファイル照合成功",
           "url": "https://github.com/Kou-no1/wariai-lab/actions/runs/51472777437"
+        },
+        {
+          "label": "2026-12-26 練習200問と問題一覧の本番配信・検査成功",
+          "url": "https://github.com/Kou-no1/wariai-lab/actions/runs/51964188873"
         },
         {
           "label": "家庭・授業での使い方、端末内保存と教材の内容",
