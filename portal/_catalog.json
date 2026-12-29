@@ -5717,7 +5717,13 @@
       "units": [
         {
           "unitId": "sci-4-body-movement",
-          "coverage": "core"
+          "coverage": "core",
+          "extraLinks": [
+            {
+              "label": "腕の3D模型を開く",
+              "url": "https://manabitane.jp/karada-daibouken/#/atlas-tour/muscle"
+            }
+          ]
         },
         {
           "unitId": "sci-6-human-body",
