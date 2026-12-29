@@ -5662,9 +5662,10 @@
         "理科"
       ],
       "grades": [
+        4,
         6
       ],
-      "gradeLabel": "小6・中学（発展）・家庭での観察",
+      "gradeLabel": "小4・小6・中学（発展）・家庭での観察",
       "audiences": [
         "家庭",
         "授業"
@@ -5696,11 +5697,13 @@
       "changeSummary": "腕を曲げ伸ばしして、2つの筋肉の変化を3Dで比べられます。",
       "student": {
         "stages": [
+          "middle",
           "upper",
           "junior"
         ],
         "description": "食べ物や血液はどこを通るかな？ 3Dの体の中に入って、矢印を追いかけよう。",
         "uses": {
+          "middle": "ひじを曲げる前に、どちらの筋肉が縮むか予想してから、腕の模型で確かめよう。",
           "upper": "食べ物が胃の次にどこへ進むか予想して、消化管の中で確かめよう。",
           "junior": "血管の中を進み、肺と筋肉で血液が酸素をどう受け渡すか説明しよう。"
         }
@@ -5749,6 +5752,10 @@
         "人体"
       ],
       "units": [
+        {
+          "unitId": "sci-4-body-movement",
+          "coverage": "core"
+        },
         {
           "unitId": "sci-6-human-body",
           "coverage": "core",
@@ -6032,6 +6039,116 @@
         {
           "unitId": "math-6-ratio",
           "coverage": "part"
+        }
+      ]
+    },
+    {
+      "id": "rika-lab",
+      "name": "ふしぎの実験室",
+      "description": "予想してから条件を変え、結果をくらべる理科の仮想実験室。30の実験があり、小4「金属の温まり方」では温度計と加熱する場所を動かして、熱の伝わる順番を観察できます。",
+      "subjects": [
+        "理科"
+      ],
+      "grades": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeLabel": "小3～6（中学以上の実験もあります）",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/rika-lab/",
+      "guideUrl": "https://manabitane.jp/guide/rika-lab/",
+      "aliases": [
+        "理科実験",
+        "仮想実験",
+        "実験シミュレーション",
+        "金属の温まり方",
+        "熱の伝わり方",
+        "ふりこ",
+        "てこ",
+        "もののとけ方"
+      ],
+      "publishedOn": "2026-12-29",
+      "updatedOn": null,
+      "changeSummary": "金属の温まり方の実験が加わり、温度計を動かして熱の伝わる順番を調べられます。",
+      "student": {
+        "stages": [
+          "middle",
+          "upper"
+        ],
+        "description": "よそうして、条件を変えて、ためしてみよう。学年の表示を見て実験を選んでね。",
+        "uses": {
+          "middle": "金属の棒を温めて、どの温度計が先に40℃になるか調べよう。",
+          "upper": "ふりこや、てこ、もののとけ方で、条件を1つだけ変えてくらべよう。"
+        }
+      },
+      "gradeScope": "specified",
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/catalog-sync/rika-lab.png",
+          "alt": "ふしぎの実験室のアイコン",
+          "sourceUrl": "https://manabitane.jp/rika-lab/icon-512.png"
+        }
+      ],
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "evidence": [
+        {
+          "label": "公開した版のソース",
+          "url": "https://github.com/Kou-no1/rika-lab/blob/3320b9792b3444a47f7cc200d28483d68ddb0fd9/README.md"
+        },
+        {
+          "label": "公開ページ",
+          "url": "https://manabitane.jp/rika-lab/"
+        },
+        {
+          "label": "アイコンの出典",
+          "url": "https://manabitane.jp/rika-lab/icon-512.png"
+        }
+      ],
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "experiment",
+        "explore"
+      ],
+      "keywords": [
+        "実験",
+        "予想",
+        "条件",
+        "熱",
+        "温度"
+      ],
+      "units": [
+        {
+          "unitId": "sci-4-temperature",
+          "coverage": "core"
+        },
+        {
+          "unitId": "sci-5-pendulum",
+          "coverage": "core",
+          "url": "https://manabitane.jp/rika-lab/"
+        },
+        {
+          "unitId": "sci-5-dissolution",
+          "coverage": "core",
+          "url": "https://manabitane.jp/rika-lab/"
+        },
+        {
+          "unitId": "sci-6-lever",
+          "coverage": "core",
+          "url": "https://manabitane.jp/rika-lab/"
         }
       ]
     }

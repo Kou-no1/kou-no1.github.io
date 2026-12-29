@@ -111,7 +111,7 @@ class Generation(unittest.TestCase):
                 for extra in link.get("extraLinks", []):
                     self.assertIn('href="' + pages.esc(extra["url"]) + '"', html)
                     self.assertIn(">" + extra["label"] + "</a>", html)
-        self.assertEqual(counts, {"detective-science": 13, "inochi-no-monosashi": 1, "karada-daibouken": 1})
+        self.assertEqual(counts, {"detective-science": 13, "inochi-no-monosashi": 1, "karada-daibouken": 1, "rika-lab": 3})
         unpublished = [dict(p, approved=False) for p in self.drafts]
         self.assertEqual(set(pages.generate(self.units, self.items, unpublished)), {"/units/"})
         current = pages.generate(self.units, self.items, self.drafts)
