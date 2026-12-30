@@ -1,5 +1,14 @@
 [
   {
+    "unitId": "sci-4-body-movement",
+    "intro": "ひじを曲げるとき、腕の内側と外側のどちらの筋肉が縮むでしょうか。",
+    "materialNotes": {
+      "karada-daibouken": "まず予想してから、腕の3D模型でひじをゆっくり曲げてみましょう。「のばしたときの形とくらべる」を押して、内側と外側の筋肉の長さや太さがどう変わるか確かめましょう。",
+      "science-rpg": "骨や筋肉の働きについての問題で、模型を見て分かったことを確かめましょう。"
+    },
+    "approved": true
+  },
+  {
     "unitId": "sci-5-germination",
     "intro": "種から根が出るときと、芽が出たあとでは、必要な条件は同じでしょうか。",
     "materialNotes": {
