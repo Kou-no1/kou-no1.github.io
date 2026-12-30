@@ -192,7 +192,10 @@ T2の提供資料 enrichment.json と T8 の照合結果。学年は portal/_uni
 
 ## 公式サイト内の既存対応
 
-- keisan-no-hoshi の math-1-addition、math-1-subtraction、math-2-multiplication は [公式ガイド](../../guide/keisan-no-hoshi/index.html) のたし算・ひき算・九九。別所有者のためガイドでの照合に限る。
+- keisan-no-hoshi の math-1-addition、math-1-subtraction、math-2-multiplication は [公式ガイド](../../guide/keisan-no-hoshi/index.html) のたし算・ひき算・九九。公開版 `57e2da0` で以下の範囲を追加確認。いずれも単元の一部に対応する。
+  - math-3-division は[あまりの有無と2桁÷1桁](https://github.com/manabitane/keisan-no-hoshi/blob/57e2da0255023e59d497f2b6dddae894bfa060b0/src/data/planets.ts)。筆算の操作は含まない。
+  - math-3-decimals、math-4-decimals は[小数の加減と整数をかける・整数でわる計算](https://github.com/manabitane/keisan-no-hoshi/blob/57e2da0255023e59d497f2b6dddae894bfa060b0/src/data/numericAreas.ts)。
+  - math-3-fractions、math-4-fractions、math-5-fractions は[同分母・異分母の分数の加減](https://github.com/manabitane/keisan-no-hoshi/blob/57e2da0255023e59d497f2b6dddae894bfa060b0/src/game-engine/questions/numeric.ts)。分数の乗除は含まない。
 - shikumi-museum の sci-6-lever は [力の実験](../../shikumi-museum/force-lab.js) のてこ。関連教材のため related を維持。
 
 ## rika-lab（公開カタログ外）

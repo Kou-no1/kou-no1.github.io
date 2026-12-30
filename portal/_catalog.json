@@ -315,7 +315,7 @@
     {
       "id": "keisan-no-hoshi",
       "name": "けいさんのほし",
-      "description": "たし算から九九、小数・分数まで。練習したい計算の星を選んで挑戦できます。",
+      "description": "たし算・ひき算・九九・わり算・小数・分数の6つの星から、練習したい計算を選べます。",
       "subjects": [
         "算数"
       ],
@@ -323,11 +323,12 @@
         1,
         2,
         3,
+        4,
         5,
         6
       ],
       "gradeScope": "specified",
-      "gradeLabel": "小1〜3中心・小5・6発展",
+      "gradeLabel": "小1〜6",
       "audiences": [
         "家庭",
         "授業"
@@ -367,15 +368,15 @@
         "わりざん"
       ],
       "publishedOn": "2026-10-05",
-      "updatedOn": null,
-      "changeSummary": "小数や分数など、6つの星から選んで計算を練習できます。",
+      "updatedOn": "2026-12-27",
+      "changeSummary": "旧URLでも遊べるようになりました（記録はURLごとに別です）。",
       "seasonalFeature": null,
       "recommended": true,
       "status": "published",
       "review": "eligible",
       "evidence": [
         {
-          "label": "公開先、家庭利用、端末内記録、旧版との使い分け",
+          "label": "家庭利用・端末内記録の案内（公開先統一前）",
           "url": "https://github.com/Kou-no1/kou-no1.github.io/blob/55dd05fb13491b24a8cc5a4655ae552957d49b52/guide/keisan-no-hoshi/index.html"
         },
         {
@@ -383,12 +384,24 @@
           "url": "https://github.com/manabitane/keisan-no-hoshi/blob/31249ccd95692ff0c1fe9b00ca6470ca2b9388d0/docs/SPEC.md"
         },
         {
-          "label": "授業での計算練習用の教材名・利用場面。既存リンクは旧版",
+          "label": "授業での利用場面と旧URLへのリンク",
           "url": "https://manabitane.jp/apli_portal/"
         },
         {
           "label": "現行URLでの最初の配信成功",
           "url": "https://api.github.com/repos/manabitane/keisan-no-hoshi/deployments/6856460186/statuses"
+        },
+        {
+          "label": "旧URLへの同一内容の配信（正本のビルド番号を確認）",
+          "url": "https://github.com/Kou-no1/math-planet/blob/2a8442214bd94e8c43cb0984dc5d7ef7e41937b9/pwa-cache-report.json"
+        },
+        {
+          "label": "わり算の出題範囲",
+          "url": "https://github.com/manabitane/keisan-no-hoshi/blob/57e2da0255023e59d497f2b6dddae894bfa060b0/src/data/planets.ts"
+        },
+        {
+          "label": "小数・分数の出題範囲",
+          "url": "https://github.com/manabitane/keisan-no-hoshi/blob/57e2da0255023e59d497f2b6dddae894bfa060b0/src/data/numericAreas.ts"
         }
       ],
       "quickLabel": "けいさん",
@@ -408,8 +421,8 @@
         "description": "れんしゅうしたい計算の星へ出発！ たし算や九九、小数や分数の問題にちょうせんしよう。",
         "uses": {
           "lower": "たし算やひき算、九九の星をえらぼう。",
-          "middle": "かけ算とわり算をくり返し練習しよう。",
-          "upper": "発展コースで、小数や分数の計算に挑戦しよう。"
+          "middle": "あまりのあるわり算や、小数のたし算・ひき算を練習しよう。",
+          "upper": "分数の星で、分母のちがう分数のたし算・ひき算に挑戦しよう。"
         }
       },
       "mediaTypes": [
@@ -433,6 +446,30 @@
         },
         {
           "unitId": "math-2-multiplication",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-3-division",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-3-decimals",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-3-fractions",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-4-decimals",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-4-fractions",
+          "coverage": "part"
+        },
+        {
+          "unitId": "math-5-fractions",
           "coverage": "part"
         }
       ]
@@ -6008,6 +6045,116 @@
         {
           "unitId": "math-6-ratio",
           "coverage": "part"
+        }
+      ]
+    },
+    {
+      "id": "rika-lab",
+      "name": "ふしぎの実験室",
+      "description": "予想してから条件を変え、結果をくらべる理科の仮想実験室。30の実験があり、小4「金属の温まり方」では温度計と加熱する場所を動かして、熱の伝わる順番を観察できます。",
+      "subjects": [
+        "理科"
+      ],
+      "grades": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "gradeLabel": "小3～6（中学以上の実験もあります）",
+      "audiences": [
+        "家庭",
+        "授業"
+      ],
+      "appUrl": "https://manabitane.jp/rika-lab/",
+      "guideUrl": "https://manabitane.jp/guide/rika-lab/",
+      "aliases": [
+        "理科実験",
+        "仮想実験",
+        "実験シミュレーション",
+        "金属の温まり方",
+        "熱の伝わり方",
+        "ふりこ",
+        "てこ",
+        "もののとけ方"
+      ],
+      "publishedOn": "2026-12-29",
+      "updatedOn": null,
+      "changeSummary": "金属の温まり方の実験が加わり、温度計を動かして熱の伝わる順番を調べられます。",
+      "student": {
+        "stages": [
+          "middle",
+          "upper"
+        ],
+        "description": "よそうして、条件を変えて、ためしてみよう。学年の表示を見て実験を選んでね。",
+        "uses": {
+          "middle": "金属の棒を温めて、どの温度計が先に40℃になるか調べよう。",
+          "upper": "ふりこや、てこ、もののとけ方で、条件を1つだけ変えてくらべよう。"
+        }
+      },
+      "gradeScope": "specified",
+      "images": [
+        {
+          "kind": "icon",
+          "path": "/portal/assets/catalog-sync/rika-lab.png",
+          "alt": "ふしぎの実験室のアイコン",
+          "sourceUrl": "https://manabitane.jp/rika-lab/icon-512.png"
+        }
+      ],
+      "seasonalFeature": null,
+      "recommended": false,
+      "status": "published",
+      "review": "eligible",
+      "quickLabel": null,
+      "quickOrder": null,
+      "legacyGuideUrl": null,
+      "evidence": [
+        {
+          "label": "公開した版のソース",
+          "url": "https://github.com/Kou-no1/rika-lab/blob/3320b9792b3444a47f7cc200d28483d68ddb0fd9/README.md"
+        },
+        {
+          "label": "公開ページ",
+          "url": "https://manabitane.jp/rika-lab/"
+        },
+        {
+          "label": "アイコンの出典",
+          "url": "https://manabitane.jp/rika-lab/icon-512.png"
+        }
+      ],
+      "mediaTypes": [
+        "app"
+      ],
+      "purposes": [
+        "experiment",
+        "explore"
+      ],
+      "keywords": [
+        "実験",
+        "予想",
+        "条件",
+        "熱",
+        "温度"
+      ],
+      "units": [
+        {
+          "unitId": "sci-4-temperature",
+          "coverage": "core"
+        },
+        {
+          "unitId": "sci-5-pendulum",
+          "coverage": "core",
+          "url": "https://manabitane.jp/rika-lab/"
+        },
+        {
+          "unitId": "sci-5-dissolution",
+          "coverage": "core",
+          "url": "https://manabitane.jp/rika-lab/"
+        },
+        {
+          "unitId": "sci-6-lever",
+          "coverage": "core",
+          "url": "https://manabitane.jp/rika-lab/"
         }
       ]
     }
