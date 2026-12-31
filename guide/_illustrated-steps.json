@@ -784,10 +784,10 @@
         },
         {
           "path": "/guide/assets/steps/wariai-lab/03.webp",
-          "alt": "20cmの赤いリボンと、その2倍の青いリボンを表すテープ図",
+          "alt": "20cmの緑のリボンと、その2倍のオレンジのリボンを表すテープ図",
           "width": 1064,
           "height": 600,
-          "sha256": "87062d254ec87acc106186d81ac179300668e5f4a2f66089d903e1f832541acb"
+          "sha256": "871cc0fcfc458c7ffc4607421e894efb3cb33889417f81b153595a6fb7d05f6e"
         }
       ]
     }
