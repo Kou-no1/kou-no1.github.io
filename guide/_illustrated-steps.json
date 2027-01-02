@@ -764,6 +764,32 @@
         "vtt": "edb33608d0076ab6a6696dea7bc2037cebfbac75dbc11132d45939474bb55f74",
         "webp": "39cd66dd51d05b3ca30b6dc51cd81255817c8056035166c3754545e09bf03bae"
       }
+    },
+    "wariai-lab": {
+      "source": "https://manabitane.jp/wariai-lab/",
+      "steps": [
+        {
+          "path": "/guide/assets/steps/wariai-lab/01.webp",
+          "alt": "緑の4目盛りを見本に、オレンジのリボンを2倍にのばす画面",
+          "width": 1064,
+          "height": 600,
+          "sha256": "b95385fb7f52b6eb21880252b5683e2a11bfc668a5f7273137af64b6887c2635"
+        },
+        {
+          "path": "/guide/assets/steps/wariai-lab/02.webp",
+          "alt": "たねの ひろばで「1-1 2ばい」の練習を選ぶ画面",
+          "width": 1064,
+          "height": 600,
+          "sha256": "f8a321590397243c061ee841ac7a615fe563f29a7e7fe4f13f985433e564a85d"
+        },
+        {
+          "path": "/guide/assets/steps/wariai-lab/03.webp",
+          "alt": "20cmの緑のリボンと、その2倍のオレンジのリボンを表すテープ図",
+          "width": 1064,
+          "height": 600,
+          "sha256": "871cc0fcfc458c7ffc4607421e894efb3cb33889417f81b153595a6fb7d05f6e"
+        }
+      ]
     }
   },
   "acceptance": {
